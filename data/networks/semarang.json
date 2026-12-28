@@ -1,0 +1,47 @@
+{
+"schemaVersion":2,
+"id":"semarang",
+"city":{"local":"Semarang","pl":"Semarang","pt":"Semarang","ro":"Semarang","sk":"Semarang","sv":"Semarang","ar":"سمارانغ","bg":"Семаранг","el":"Σεμαράνγκ","fa":"سمارانگ","fr":"Semarang","he":"סמראנג","it":"Semarang","ja":"スマラン","ko":"스마랑","ru":"Семаранг","sr":"Семаранг","tr":"Semarang","uk":"Семаранг","zh":"三寶壟","en":"Semarang","cs":"Semarang","da":"Semarang","de":"Semarang","es":"Semarang","fi":"Semarang","hr":"Semarang","hu":"Semarang","nb":"Semarang","nl":"Semarang"},
+"country":"ID",
+"timezone":"Asia/Jakarta",
+"population":1694740,
+"names":{"local":"Semarang"},
+"aliases":[],
+"center":[110.50532,-7.02818],
+"operators":[
+{"id":"kai","name":"KAI"}
+],
+"lines":[
+{"id":"ks","ref":"KS","names":{"local":"Kedungsepur"},"mode":"commuter","status":"open","color":"#292853","style":"solid","operatorId":"kai","sourceIds":["osm:r18024336"]}
+],
+"stations":[
+{"id":"r-n14394874189","names":{"local":"Weleri"},"altNames":[],"coord":[110.06972,-6.970766],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n14394874189","coord":[110.07021,-6.970946]},{"id":"r-n14394874195","coord":[110.069229,-6.970587]}],"interchangeSec":180,"interchangeBasis":"estimated","sourceIds":["osm:n14394874189","osm:n14394874195"]},
+{"id":"r-n12165236109","names":{"local":"Kalibodri"},"altNames":[],"coord":[110.148571,-6.973634],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n12165236109","coord":[110.147704,-6.973782]},{"id":"r-n6059939786","coord":[110.149437,-6.973486]}],"interchangeSec":251,"interchangeBasis":"estimated","sourceIds":["osm:n12165236109","osm:n6059939786"]},
+{"id":"r-n11581451977","names":{"local":"Kaliwungu"},"altNames":[],"coord":[110.254851,-6.959582],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n11581451977","coord":[110.255197,-6.959809]},{"id":"r-n12165236186","coord":[110.254504,-6.959356]}],"interchangeSec":158,"interchangeBasis":"estimated","sourceIds":["osm:n11581451977","osm:n12165236186"]},
+{"id":"r-n12165237416","names":{"local":"Mangkang"},"altNames":[],"coord":[110.302242,-6.970816],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n12165237416","coord":[110.302694,-6.970926]},{"id":"r-n12165237418","coord":[110.301789,-6.970707]}],"interchangeSec":168,"interchangeBasis":"estimated","sourceIds":["osm:n12165237416","osm:n12165237418"]},
+{"id":"r-n12165237451","names":{"local":"Jerakah"},"altNames":[],"coord":[110.362296,-6.980306],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n12165237451","coord":[110.36295,-6.980522]},{"id":"r-n12165237455","coord":[110.361641,-6.98009]}],"interchangeSec":213,"interchangeBasis":"estimated","sourceIds":["osm:n12165237451","osm:n12165237455"]},
+{"id":"r-n12165389171","names":{"local":"Semarang Poncol"},"altNames":[],"coord":[110.415042,-6.972602],"status":"open","code":"SMC","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n12165389171","coord":[110.414043,-6.973355]},{"id":"r-n5012002526","coord":[110.41604,-6.971849]}],"interchangeSec":327,"interchangeBasis":"estimated","sourceIds":["osm:n12165389171","osm:n5012002526"]},
+{"id":"r-n3601766453","names":{"local":"Semarang Tawang"},"altNames":[],"coord":[110.428446,-6.963498],"status":"open","code":"SMT","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n3601766453","coord":[110.429641,-6.962276]},{"id":"r-n5012002599","coord":[110.42725,-6.96472]}],"interchangeSec":419,"interchangeBasis":"estimated","sourceIds":["osm:n3601766453","osm:n5012002599"]},
+{"id":"r-n12169384691","names":{"local":"Alastua"},"altNames":[],"coord":[110.476023,-6.984728],"status":"open","code":"ATA","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n12169384691","coord":[110.475625,-6.984341]},{"id":"r-n12169384692","coord":[110.476422,-6.985115]}],"interchangeSec":187,"interchangeBasis":"estimated","sourceIds":["osm:n12169384691","osm:n12169384692"]},
+{"id":"r-n12169384689","names":{"local":"Brumbung"},"altNames":[],"coord":[110.521693,-7.025078],"status":"open","code":"BBG","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n12169384689","coord":[110.521015,-7.024387]},{"id":"r-n12169384690","coord":[110.522371,-7.025769]}],"interchangeSec":270,"interchangeBasis":"estimated","sourceIds":["osm:n12169384689","osm:n12169384690"]},
+{"id":"r-n12229778029","names":{"local":"Gubug"},"altNames":[],"coord":[110.66947,-7.060989],"status":"open","code":"GUB","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n12229778029","coord":[110.669808,-7.061179]},{"id":"r-n12229778030","coord":[110.669132,-7.0608]}],"interchangeSec":153,"interchangeBasis":"estimated","sourceIds":["osm:n12229778029","osm:n12229778030"]},
+{"id":"r-n12250905377","names":{"local":"Karangjati"},"altNames":[],"coord":[110.778934,-7.10131],"status":"open","code":"KGT","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n12250905377","coord":[110.779241,-7.101441]},{"id":"r-n12250905378","coord":[110.778627,-7.101178]}],"interchangeSec":142,"interchangeBasis":"estimated","sourceIds":["osm:n12250905377","osm:n12250905378"]},
+{"id":"r-n12250905372","names":{"local":"Sedadi"},"altNames":[],"coord":[110.848675,-7.140677],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n12250905372","coord":[110.848986,-7.140845]},{"id":"r-n1266240038","coord":[110.848363,-7.140509]}],"interchangeSec":146,"interchangeBasis":"estimated","sourceIds":["osm:n12250905372","osm:n1266240038"]},
+{"id":"r-n12250905375","names":{"local":"Ngrombo"},"altNames":[],"coord":[110.897367,-7.145178],"status":"open","code":"NBO","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n12250905375"]},
+{"id":"r-n12250905376","names":{"local":"Ngrombo"},"altNames":[],"coord":[110.901199,-7.14534],"status":"open","code":"NBO","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n12250905376"]}
+],
+"services":[
+{"id":"ks.1","lineId":"ks","stations":"0,1,2,3,4,5,6,7,8,9,10,11,13","status":"open","headsign":"Ngrombo","sourceIds":["osm:r18024334"]},
+{"id":"ks.2","lineId":"ks","stations":"12,11,10,9,8,7,6,5,4,3,2,1,0","status":"open","headsign":"Weleri","sourceIds":["osm:r18024335"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"ks":"0,1,485,8915,0;1,2,622,11931,0;2,3,327,5448,0;3,4,388,6788,0;4,5,352,5999,0;5,6,162,1811,0;6,7,396,6958,0;7,8,386,6749,0;8,9,854,17032,0;9,10,674,13073,0;10,11,482,8862,0;11,13,348,5902,0;12,11,328,5479,0;11,10,482,8862,0;10,9,674,13073,0;9,8,854,17032,0;8,7,386,6749,0;7,6,396,6958,0;6,5,162,1811,0;5,4,352,5999,0;4,3,388,6788,0;3,2,327,5448,0;2,1,622,11931,0;1,0,485,8915,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","14 of 14 stations have no step-free access information."],"updated":"2026-12-25"}
+}

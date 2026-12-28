@@ -1,0 +1,39 @@
+{
+"schemaVersion":2,
+"id":"solingen",
+"city":{"local":"Solingen","en":"Solingen"},
+"country":"DE",
+"timezone":"Europe/Berlin",
+"population":164359,
+"names":{"local":"Solingen"},
+"aliases":[],
+"center":[7.11946,51.1939],
+"operators":[
+{"id":"bergische-museumsbahnen-e-v","name":"Bergische Museumsbahnen e.V."}
+],
+"lines":[
+{"id":"bmb","ref":"BMB","names":{"local":"Bergische Museumsbahnen"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"bergische-museumsbahnen-e-v","heritage":true,"sourceIds":["osm:r5578979"]}
+],
+"stations":[
+{"id":"t-n440934729","names":{"local":"Kohlfurther Brücke"},"altNames":[],"coord":[7.111456,51.191381],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n440934729"]},
+{"id":"t-n1044901800","names":{"local":"Schulkohlfurth"},"altNames":["Schulkohlfurt"],"coord":[7.116253,51.188073],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1044901800"]},
+{"id":"t-n440934603","names":{"local":"Petrikshammer"},"altNames":[],"coord":[7.116624,51.191342],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n440934603"]},
+{"id":"t-n440934614","names":{"local":"Friedrichshammer"},"altNames":[],"coord":[7.120316,51.196565],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n440934614"]},
+{"id":"t-n440934631","names":{"local":"Kaltenbach"},"altNames":[],"coord":[7.126619,51.199294],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n440934631"]},
+{"id":"t-n440934643","names":{"local":"Greuel"},"altNames":[],"coord":[7.125505,51.196765],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n440934643"]}
+],
+"services":[
+{"id":"bmb.1","lineId":"bmb","stations":"0,1,2,3,4,5","status":"open","headsign":"Greuel","sourceIds":["osm:r5578979"]},
+{"id":"bmb.2","lineId":"bmb","stations":"5,4,3,2,1,0","status":"open","sourceIds":["osm:r5578979#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"bmb":"0,1,104,590,0;1,2,82,392,0;2,3,109,638,0;3,4,101,569,0;4,5,76,341,0;5,4,76,341,0;4,3,101,569,0;3,2,109,638,0;2,1,82,392,0;1,0,104,590,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","6 of 6 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

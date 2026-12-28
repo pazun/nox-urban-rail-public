@@ -1,0 +1,47 @@
+{
+"schemaVersion":2,
+"id":"paine",
+"city":{"local":"Paine","sv":"Paine","en":"Paine"},
+"country":"CL",
+"timezone":"America/Santiago",
+"population":72759,
+"names":{"local":"Paine"},
+"aliases":[],
+"center":[-70.72455,-33.81534],
+"operators":[
+{"id":"efe-central","name":"EFE Central"}
+],
+"lines":[
+{"id":"mtr","ref":"MTR","names":{"local":"Tren Rancagua – Estación Central"},"mode":"commuter","status":"open","color":"#56ae35","style":"solid","operatorId":"efe-central","sourceIds":["osm:r14217249"]}
+],
+"stations":[
+{"id":"r-n6528513561","names":{"local":"Alameda"},"altNames":[],"coord":[-70.679125,-33.45227],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n6528513561","coord":[-70.679146,-33.452269]},{"id":"r-n6528513562","coord":[-70.679103,-33.452272]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n6528513561","osm:n6528513562"]},
+{"id":"r-n5213406941","names":{"local":"San Bernardo"},"altNames":[],"coord":[-70.697923,-33.595004],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n5213406941","ref":"1","coord":[-70.697945,-33.595005]},{"id":"r-n5213406942","ref":"2","coord":[-70.697901,-33.595002]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n5213406941","osm:n5213406942"]},
+{"id":"r-n1830803417","names":{"local":"Buin Zoo"},"altNames":[],"coord":[-70.724527,-33.713445],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n1830803417","coord":[-70.724547,-33.713442]},{"id":"r-n265608306","coord":[-70.724507,-33.713448]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n1830803417","osm:n265608306"]},
+{"id":"r-n5213447509","names":{"local":"Buin"},"altNames":[],"coord":[-70.728434,-33.732366],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n5213447509","coord":[-70.728456,-33.732363]},{"id":"r-n5213447510","coord":[-70.728413,-33.732368]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n5213447509","osm:n5213447510"]},
+{"id":"r-n308151569","names":{"local":"Linderos"},"altNames":[],"coord":[-70.734848,-33.763486],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n308151569","coord":[-70.734826,-33.763489]},{"id":"r-n5215345940","coord":[-70.734869,-33.763483]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n308151569","osm:n5215345940"]},
+{"id":"r-n308151333","names":{"local":"Paine"},"altNames":[],"coord":[-70.743593,-33.816032],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n308151333","coord":[-70.743558,-33.816032]},{"id":"r-n7385889044","coord":[-70.743628,-33.816031]}],"interchangeSec":120,"interchangeBasis":"estimated","wikidata":"Q5844035","sourceIds":["osm:n308151333","osm:n7385889044"]},
+{"id":"r-n9794504602","names":{"local":"Hospital"},"altNames":[],"coord":[-70.745705,-33.867919],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n9794504602","coord":[-70.74573,-33.868089]},{"id":"r-n9796090660","coord":[-70.745681,-33.867748]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n9794504602","osm:n9796090660"]},
+{"id":"r-n9794504603","names":{"local":"San Francisco"},"altNames":[],"coord":[-70.713253,-33.976746],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n9794504603","coord":[-70.713303,-33.976995]},{"id":"r-n9796090659","coord":[-70.713203,-33.976497]}],"interchangeSec":126,"interchangeBasis":"estimated","sourceIds":["osm:n9794504603","osm:n9796090659"]},
+{"id":"r-n1571545993","names":{"local":"Graneros"},"altNames":[],"coord":[-70.725089,-34.065787],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n1571545993","coord":[-70.725039,-34.06579]},{"id":"r-n9794504604","coord":[-70.725139,-34.065783]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n1571545993","osm:n9794504604"]},
+{"id":"r-n9794504605","names":{"local":"Rancagua"},"altNames":[],"coord":[-70.75298,-34.170343],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n9794504605","coord":[-70.753011,-34.170338]},{"id":"r-n9796090656","coord":[-70.752948,-34.170347]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n9794504605","osm:n9796090656"]}
+],
+"services":[
+{"id":"mtr.1","lineId":"mtr","stations":"0,1,2,3,4,5,6,7,8,9","status":"open","headsign":"Rancagua","platforms":["","1","","","","","","","",""],"sourceIds":["osm:r14217248"]},
+{"id":"mtr.2","lineId":"mtr","stations":"9,8,7,6,5,4,3,2,1,0","status":"open","headsign":"Alameda","platforms":["","","","","","","","","2",""],"sourceIds":["osm:r14219794"]},
+{"id":"mtr.3","lineId":"mtr","stations":"@0:0:7","status":"open","headsign":"Hospital","platforms":["","1","","","","",""],"sourceIds":["osm:r22283711"]},
+{"id":"mtr.4","lineId":"mtr","stations":"@1:3:10","status":"open","headsign":"Alameda","platforms":["","","","","","2",""],"sourceIds":["osm:r22283712"]},
+{"id":"mtr.5","lineId":"mtr","stations":"@0:0:6","status":"open","headsign":"Paine","platforms":["","1","","","",""],"sourceIds":["osm:r22283713"]},
+{"id":"mtr.6","lineId":"mtr","stations":"@1:4:10","status":"open","headsign":"Alameda","platforms":["","","","","2",""],"sourceIds":["osm:r22283714"]}
+],
+"segments":{"codes":[["estimated","osm-duration"]],"lines":{
+"mtr":"0,1,763,16032,0;1,2,666,13762,0;2,3,166,2135,0;3,4,226,3511,0;4,5,329,5900,0;5,6,323,5784,0;6,7,638,13113,0;7,8,503,9974,0;8,9,587,11908,0;9,8,587,11908,0;8,7,503,9974,0;7,6,638,13113,0;6,5,323,5784,0;5,4,329,5900,0;4,3,226,3511,0;3,2,166,2135,0;2,1,666,13762,0;1,0,763,16032,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","10 of 10 stations have no step-free access information."],"updated":"2026-12-25"}
+}

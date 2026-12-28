@@ -1,0 +1,39 @@
+{
+"schemaVersion":2,
+"id":"reus",
+"city":{"local":"Reus","en":"Reus","es":"Reus","nl":"Reus","sv":"Reus (kommunhuvudort)"},
+"country":"ES",
+"timezone":"Europe/Madrid",
+"population":103477,
+"names":{"local":"Reus"},
+"aliases":[],
+"center":[1.16956,41.19407],
+"operators":[
+{"id":"renfe","name":"Renfe"}
+],
+"lines":[
+{"id":"rt1","ref":"RT1","names":{"local":"Tarragona - la Plana-Picamoixons"},"mode":"commuter","status":"open","color":"#2dc3b4","style":"solid","operatorId":"renfe","openingHours":"Mo-Su,PH 05:40-20:51","sourceIds":["osm:r5866193"]}
+],
+"stations":[
+{"id":"r-n1030655305","names":{"local":"Tarragona"},"altNames":[],"coord":[1.253478,41.111453],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n1030655305","coord":[1.253459,41.11147]},{"id":"r-n46911086","coord":[1.253496,41.111437]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n1030655305","osm:n46911086"]},
+{"id":"r-n2102157666","names":{"local":"Vila-seca"},"altNames":[],"coord":[1.150679,41.112835],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n2102157666","coord":[1.15067,41.112819]},{"id":"r-n2102157671","coord":[1.150687,41.11285]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n2102157666","osm:n2102157671"]},
+{"id":"r-n7206954518","names":{"local":"Reus","ar":"ريوس"},"altNames":[],"coord":[1.100032,41.160668],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n7206954518","ref":"2","coord":[1.100047,41.160656]},{"id":"r-n7206954519","ref":"1;3","coord":[1.100018,41.160679]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n7206954518","osm:n7206954519"]},
+{"id":"r-n4042255738","names":{"local":"la Selva del Camp"},"altNames":[],"coord":[1.14422,41.211743],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4042255738"]},
+{"id":"r-n4042255736","names":{"local":"Alcover"},"altNames":[],"coord":[1.174303,41.261578],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4042255736"]},
+{"id":"r-n619526341","names":{"local":"la Plana - Picamoixons"},"altNames":[],"coord":[1.194664,41.30615],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n619526341"]}
+],
+"services":[
+{"id":"rt1.1","lineId":"rt1","stations":"0,1,2,3,4,5","status":"open","headsign":"la Plana-Picamoixons","platforms":["","","1;3","","",""],"sourceIds":["osm:r3673829"]},
+{"id":"rt1.2","lineId":"rt1","stations":"5,4,3,2,1,0","status":"open","headsign":"Tarragona","platforms":["","","","2","",""],"sourceIds":["osm:r5866194"]}
+],
+"segments":{"codes":[["estimated","osm-duration"]],"lines":{
+"rt1":"0,1,569,8709,0;1,2,584,8959,0;2,3,594,9174,0;3,4,437,6288,0;4,5,395,5509,0;5,4,395,5509,0;4,3,437,6288,0;3,2,594,9174,0;2,1,584,8959,0;1,0,569,8709,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","6 of 6 stations have no step-free access information."],"updated":"2026-12-25"}
+}

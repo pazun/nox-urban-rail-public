@@ -1,0 +1,50 @@
+{
+"schemaVersion":2,
+"id":"kenosha",
+"city":{"local":"Kenosha","sk":"Kenosha","sv":"Kenosha","tr":"Kenosha","zh":"基諾沙","ja":"ケノーシャ","de":"Kenosha","en":"Kenosha","hu":"Kenosha","pl":"Kenosha","ru":"Кеноша","sr":"Кеноша","uk":"Кеноша","ar":"كينوشا","cs":"Kenosha","da":"Kenosha","el":"Κενόσα","es":"Kenosha","fa":"کنوشا","fi":"Kenosha","fr":"Kenosha","he":"קנושה","it":"Kenosha","ko":"커노샤","nb":"Kenosha","nl":"Kenosha","pt":"Kenosha","ro":"Kenosha"},
+"country":"US",
+"timezone":"America/Chicago",
+"population":99858,
+"names":{"local":"Kenosha"},
+"aliases":[],
+"center":[-87.81794,42.58591],
+"operators":[
+{"id":"kenosha-area-transit","name":"Kenosha Area Transit"}
+],
+"lines":[
+{"id":"kenosha-streetcar","ref":"Kenosha Streetcar","names":{"local":"Kenosha Streetcar"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"kenosha-area-transit","loop":true,"sourceIds":["osm:r1647145"]}
+],
+"stations":[
+{"id":"t-n1156132858","names":{"local":"Celebration Place"},"altNames":[],"coord":[-87.809973,42.587099],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1156132858"]},
+{"id":"t-n1156132911","names":{"local":"54th Street & 2nd Avenue"},"altNames":[],"coord":[-87.814001,42.587587],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1156132911"]},
+{"id":"t-n1156132839","names":{"local":"54th Street & 3rd Avenue"},"altNames":[],"coord":[-87.815444,42.587414],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1156132839"]},
+{"id":"t-n1156132894","names":{"local":"54th Street & 4th Avenue"},"altNames":[],"coord":[-87.816649,42.587268],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1156132894"]},
+{"id":"t-n1156132875","names":{"local":"54th Street & 5th Avenue"},"altNames":[],"coord":[-87.817863,42.587121],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1156132875"]},
+{"id":"t-n1156132819","names":{"local":"54th Street & 6th Avenue"},"altNames":[],"coord":[-87.819262,42.586948],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1156132819"]},
+{"id":"t-n3143142094","names":{"local":"54th Street & 8th Avenue"},"altNames":[],"coord":[-87.821395,42.586644],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3143142094"]},
+{"id":"t-n3143142060","names":{"local":"11th Avenue & 54th Street"},"altNames":[],"coord":[-87.824922,42.58588],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3143142060"]},
+{"id":"t-n3143142049","names":{"local":"11th Avenue & 56th Street"},"altNames":[],"coord":[-87.824624,42.584506],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3143142049"]},
+{"id":"t-n1156132826","names":{"local":"56th Street & 10th Avenue"},"altNames":[],"coord":[-87.823533,42.584386],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1156132826"]},
+{"id":"t-n1156132896","names":{"local":"56th Street & 8th Avenue"},"altNames":[],"coord":[-87.821143,42.584687],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1156132896"]},
+{"id":"t-n1156132822","names":{"local":"56th Street & 7th Avenue"},"altNames":[],"coord":[-87.820036,42.58482],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1156132822"]},
+{"id":"t-n1156132879","names":{"local":"56th Street & 6th Avenue"},"altNames":[],"coord":[-87.818721,42.584978],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1156132879"]},
+{"id":"t-n1156132910","names":{"local":"56th Street & 5th Avenue"},"altNames":[],"coord":[-87.817514,42.585123],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1156132910"]},
+{"id":"t-n1156132861","names":{"local":"56th Street & 4th Avenue"},"altNames":[],"coord":[-87.816301,42.585272],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1156132861"]},
+{"id":"t-n1156132837","names":{"local":"56th Street & 3rd Avenue"},"altNames":[],"coord":[-87.815096,42.585417],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1156132837"]},
+{"id":"t-n1156132859","names":{"local":"56th Street & 2nd Avenue"},"altNames":[],"coord":[-87.813898,42.585561],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1156132859"]},
+{"id":"t-n1156132895","names":{"local":"56th Street & 1st Avenue"},"altNames":[],"coord":[-87.812633,42.585716],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1156132895"]}
+],
+"services":[
+{"id":"kenosha-streetcar.1","lineId":"kenosha-streetcar","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,0","status":"open","headsign":"Celebration Place","sourceIds":["osm:r1647145"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"kenosha-streetcar":"0,1,78,364,0;1,2,51,120,0;2,3,49,100,0;3,4,49,101,0;4,5,51,116,0;5,6,58,178,0;6,7,74,323,0;7,8,55,155,0;8,9,49,101,0;9,10,60,199,0;10,11,48,92,0;11,12,50,109,0;12,13,49,100,0;13,14,49,101,0;14,15,49,100,0;15,16,49,99,0;16,17,50,105,0;17,0,73,313,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","18 of 18 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

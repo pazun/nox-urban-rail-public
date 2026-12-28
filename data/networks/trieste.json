@@ -1,0 +1,45 @@
+{
+"schemaVersion":2,
+"id":"trieste",
+"city":{"local":"Trieste","en":"Trieste"},
+"country":"IT",
+"timezone":"Europe/Rome",
+"population":204338,
+"names":{"local":"Trieste"},
+"aliases":[],
+"center":[13.78277,45.66886],
+"operators":[
+{"id":"tpl-fvg","name":"TPL FVG"}
+],
+"lines":[
+{"id":"tram-2","ref":"2","names":{"local":"Tram 2"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"tpl-fvg","sourceIds":["osm:r12897646"]}
+],
+"stations":[
+{"id":"t-n301230246","names":{"local":"Opicina"},"altNames":[],"coord":[13.787147,45.686485],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q135410540","sourceIds":["osm:n301230246"]},
+{"id":"t-n637454163","names":{"local":"Via Nazionale"},"altNames":[],"coord":[13.783746,45.683625],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q135412482","sourceIds":["osm:n637454163"]},
+{"id":"t-n2035572319","names":{"local":"Campo Romano"},"altNames":[],"coord":[13.782233,45.681778],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q135412515","sourceIds":["osm:n2035572319"]},
+{"id":"t-n2190932068","names":{"local":"Banne"},"altNames":[],"coord":[13.78802,45.675741],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n2190932068","coord":[13.788035,45.675753]},{"id":"t-n3686711250","coord":[13.788005,45.675728]}],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q135412548","sourceIds":["osm:n2190932068","osm:n3686711250"]},
+{"id":"t-n1028490517","names":{"local":"Conconello"},"altNames":[],"coord":[13.790091,45.670113],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1028490517","coord":[13.790097,45.670096]},{"id":"t-n637453978","coord":[13.790085,45.67013]}],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q135412555","sourceIds":["osm:n1028490517","osm:n637453978"]},
+{"id":"t-n301790368","names":{"local":"Cologna Chiesetta"},"altNames":[],"coord":[13.786713,45.66728],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q135412561","sourceIds":["osm:n301790368"]},
+{"id":"t-n2190912129","names":{"local":"Cologna Campo Sportivo"},"altNames":[],"coord":[13.786943,45.665208],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n2190912129","coord":[13.786926,45.665197]},{"id":"t-n637469856","coord":[13.78696,45.665219]}],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q135412564","sourceIds":["osm:n2190912129","osm:n637469856"]},
+{"id":"t-n3686711252","names":{"local":"Vetta Scorcola"},"altNames":[],"coord":[13.781067,45.662835],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3686711252","coord":[13.780774,45.662758]},{"id":"t-n637469815","coord":[13.78136,45.662913]}],"interchangeSec":74,"interchangeBasis":"estimated","wikidata":"Q135412573","sourceIds":["osm:n3686711252","osm:n637469815"]},
+{"id":"t-n637492652","names":{"local":"Romagna"},"altNames":[],"coord":[13.778424,45.661338],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n637492652","coord":[13.778431,45.661328]},{"id":"t-n637492656","coord":[13.778417,45.661347]}],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q135412596","sourceIds":["osm:n637492652","osm:n637492656"]},
+{"id":"t-n301230775","names":{"local":"Sant’Anastasio"},"altNames":[],"coord":[13.776671,45.659546],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q135412617","sourceIds":["osm:n301230775"]},
+{"id":"t-n301230569","names":{"local":"Piazza Casali"},"altNames":[],"coord":[13.777035,45.657269],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q135412633","sourceIds":["osm:n301230569"]},
+{"id":"t-n637859175","names":{"local":"Piazza Dalmazia"},"altNames":[],"coord":[13.775132,45.655048],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q135412638","sourceIds":["osm:n637859175"]}
+],
+"services":[
+{"id":"tram-2.1","lineId":"tram-2","stations":"11,10,9,8,7,6,5,4,3,2,1,0","status":"open","headsign":"Opicina","sourceIds":["osm:r13397269"]},
+{"id":"tram-2.2","lineId":"tram-2","stations":"0,1,2,3,4,5,6,7,8,9,10,11","status":"open","headsign":"Piazza Oberdan","sourceIds":["osm:r13397270"]}
+],
+"segments":{"codes":[["estimated","osm-duration"]],"lines":{
+"tram-2":"11,10,90,313,0;10,9,84,273,0;9,8,83,263,0;8,7,84,272,0;7,6,123,562,0;6,5,87,298,0;5,4,123,554,0;4,3,166,877,0;3,2,177,957,0;2,1,79,237,0;1,0,103,416,0;0,1,103,416,0;1,2,79,237,0;2,3,177,957,0;3,4,166,877,0;4,5,123,554,0;5,6,87,298,0;6,7,123,562,0;7,8,84,272,0;8,9,83,263,0;9,10,84,273,0;10,11,90,313,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","12 of 12 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

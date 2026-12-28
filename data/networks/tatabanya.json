@@ -1,0 +1,41 @@
+{
+"schemaVersion":2,
+"id":"tatabanya",
+"city":{"local":"Tatabánya","hu":"Tatabánya","cs":"Tatabánya","fr":"Tatabánya","pl":"Tatabánya","ru":"Татабанья","uk":"Татабанья","ar":"تاتابانيا","bg":"Татабаня","da":"Tatabánya","de":"Tatabánya","el":"Τάταμπανια","en":"Tatabánya","es":"Tatabánya","fa":"تاتابانیا","fi":"Tatabánya","he":"טטבאניה","hr":"Tatabánya","it":"Tatabánya","ja":"タタバーニャ","kk":"Татабанья","ko":"터터바녀","nb":"Tatabanya","nl":"Tatabánya","pt":"Tatabánya","ro":"Tatabánya","sk":"Tatabaňa","sr":"Татабања","sv":"Tatabánya","tr":"Tatabánya","zh":"陶陶巴尼奧"},
+"country":"HU",
+"timezone":"Europe/Budapest",
+"population":65849,
+"names":{"local":"Tatabánya"},
+"aliases":[],
+"center":[18.27712,47.68199],
+"operators":[
+{"id":"mav-start","name":"MÁV-Start"}
+],
+"lines":[
+{"id":"s10","ref":"S10","names":{"local":"S10"},"mode":"commuter","status":"open","color":"#00a0e3","style":"solid","operatorId":"mav-start","sourceIds":["osm:r4543849"]}
+],
+"stations":[
+{"id":"r-n91686917","names":{"local":"Komárom"},"altNames":[],"coord":[18.114378,47.749448],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n91686917"]},
+{"id":"r-n3543646166","names":{"local":"Szőny"},"altNames":[],"coord":[18.178888,47.73558],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n3543646166"]},
+{"id":"r-n3016565401","names":{"local":"Almásfüzitő felső"},"altNames":[],"coord":[18.217205,47.731224],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n3016565401"]},
+{"id":"r-n3323460119","names":{"local":"Almásfüzitő"},"altNames":[],"coord":[18.261689,47.725212],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n3323460119"]},
+{"id":"r-n831180208","names":{"local":"Tata"},"altNames":[],"coord":[18.327958,47.663605],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n831180208"]},
+{"id":"r-n3543646175","names":{"local":"Tóvároskert"},"altNames":[],"coord":[18.348155,47.646587],"status":"open","wheelchair":"limited","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n3543646175"]},
+{"id":"r-n3543646179","names":{"local":"Vértesszőlős"},"altNames":[],"coord":[18.375426,47.619089],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n3543646179"]},
+{"id":"r-n3205896563","names":{"local":"Tatabánya"},"altNames":[],"coord":[18.393258,47.585138],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n3205896563","ref":"4","coord":[18.393258,47.585138]}],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n3205896563"]}
+],
+"services":[
+{"id":"s10.1","lineId":"s10","stations":"0,1,2,3,4,5,6,7","status":"open","headsign":"Tatabánya","platforms":["","","","","","","","4"],"sourceIds":["osm:r15024686"]},
+{"id":"s10.2","lineId":"s10","stations":"7,6,5,4,3,2,1,0","status":"open","sourceIds":["osm:r15024686#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"s10":"0,1,312,5117,0;1,2,212,2916,0;2,3,235,3429,0;3,4,473,8652,0;4,5,198,2614,0;5,6,250,3755,0;6,7,265,4083,0;7,6,265,4083,0;6,5,250,3755,0;5,4,198,2614,0;4,3,473,8652,0;3,2,235,3429,0;2,1,212,2916,0;1,0,312,5117,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","7 of 8 stations have no step-free access information."],"updated":"2026-12-25"}
+}

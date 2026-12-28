@@ -1,0 +1,36 @@
+{
+"schemaVersion":2,
+"id":"kingston",
+"city":{"local":"Kingston","en":"Kingston","de":"Kingston","fr":"Kingston","cs":"Kingston","da":"Kingston","es":"Kingston","fi":"Kingston","hr":"Kingston","hu":"Kingston","nb":"Kingston","nl":"Kingston","pt":"Kingston","ro":"Kingston","sk":"Kingston","sv":"Kingston","tr":"Kingston","pl":"Kingston","ar":"كينغستون","fa":"کینگستون","it":"Kingston","sr":"Кингстон","ja":"キングストン","ko":"킹스턴","he":"קינגסטון","ru":"Кингстон","zh":"金斯頓","el":"Κίνγκστον","bg":"Кингстън","uk":"Кінґстон"},
+"country":"US",
+"timezone":"America/New_York",
+"population":23436,
+"names":{"local":"Kingston"},
+"aliases":[],
+"center":[-73.97489,41.9216],
+"operators":[
+{"id":"trolley-museum-of-new-york","name":"Trolley Museum of New York"}
+],
+"lines":[
+{"id":"trolley-museum-trolley","ref":"Trolley Museum Trolley","names":{"local":"Trolley Museum Trolley"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"trolley-museum-of-new-york","heritage":true,"sourceIds":["osm:r4330562"]}
+],
+"stations":[
+{"id":"t-n3249517606","names":{"local":"Unnamed stop"},"altNames":[],"coord":[-73.979695,41.920151],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3249517606"]},
+{"id":"t-n213605752","names":{"local":"Unnamed stop"},"altNames":[],"coord":[-73.962365,41.926561],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n213605752"]},
+{"id":"t-n3310858918","names":{"local":"Unnamed stop"},"altNames":[],"coord":[-73.982603,41.918103],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3310858918"]}
+],
+"services":[
+{"id":"trolley-museum-trolley.1","lineId":"trolley-museum-trolley","stations":"0,1,2","status":"open","sourceIds":["osm:r4330562"]},
+{"id":"trolley-museum-trolley.2","lineId":"trolley-museum-trolley","stations":"2,1,0","status":"open","sourceIds":["osm:r4330562#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"trolley-museum-trolley":"0,1,227,1702,0;1,2,264,2037,0;2,1,264,2037,0;1,0,227,1702,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"partial","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":false,"text":"3 stop(s) have no name in the source"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","3 of 3 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

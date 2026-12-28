@@ -1,0 +1,37 @@
+{
+"schemaVersion":2,
+"id":"temuco",
+"city":{"local":"Temuco","fa":"تموکو","fi":"Temuco","he":"טמוקו","hr":"Temuco","hu":"Temuco","it":"Temuco","ja":"テムコ","ko":"테무코","nb":"Temuco","nl":"Temuco","pl":"Temuco","pt":"Temuco","ro":"Temuco","ru":"Темуко","sk":"Temuco","sr":"Темуко","tr":"Temuco","uk":"Темуко","sv":"Temuco","de":"Temuco","en":"Temuco","es":"Temuco","zh":"特木科","fr":"Temuco","ar":"تيموكو","bg":"Темуко","cs":"Temuco","da":"Temuco","el":"Τεμούκο"},
+"country":"CL",
+"timezone":"America/Santiago",
+"population":238129,
+"names":{"local":"Temuco"},
+"aliases":[],
+"center":[-72.6135,-38.85793],
+"operators":[
+{"id":"efe-sur","name":"EFE Sur"}
+],
+"lines":[
+{"id":"tren-pitrufquen-temuco","ref":"Tren Pitrufquén – Temuco","names":{"local":"Tren Pitrufquén – Temuco"},"mode":"commuter","status":"open","color":"#141cff","style":"solid","operatorId":"efe-sur","sourceIds":["osm:r17590715"]}
+],
+"stations":[
+{"id":"r-n728171371","names":{"local":"Pitrufquén"},"altNames":[],"coord":[-72.641911,-38.984046],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q6077002","sourceIds":["osm:n728171371"]},
+{"id":"r-n11031480411","names":{"local":"Freire"},"altNames":[],"coord":[-72.628543,-38.948325],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n11031480411"]},
+{"id":"r-n11938127023","names":{"local":"Padre Las Casas"},"altNames":[],"coord":[-72.604811,-38.762493],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q5844033","sourceIds":["osm:n11938127023"]},
+{"id":"r-n672572151","names":{"local":"Temuco"},"altNames":[],"coord":[-72.578749,-38.736852],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n672572151"]}
+],
+"services":[
+{"id":"tren-pitrufquen-temuco.1","lineId":"tren-pitrufquen-temuco","stations":"0,1,2,3","status":"open","headsign":"Temuco","sourceIds":["osm:r12840625"]},
+{"id":"tren-pitrufquen-temuco.2","lineId":"tren-pitrufquen-temuco","stations":"3,2,1,0","status":"open","headsign":"Pitrufquén","sourceIds":["osm:r16064569"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"tren-pitrufquen-temuco":"0,1,272,4230,0;1,2,1049,21339,0;2,3,255,3863,0;3,2,255,3863,0;2,1,1049,21339,0;1,0,272,4230,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","4 of 4 stations have no step-free access information."],"updated":"2026-12-25"}
+}

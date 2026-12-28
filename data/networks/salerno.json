@@ -1,0 +1,39 @@
+{
+"schemaVersion":2,
+"id":"salerno",
+"city":{"local":"Salerno","it":"Salerno","en":"Salerno","es":"Salerno","fr":"Salerno"},
+"country":"IT",
+"timezone":"Europe/Rome",
+"population":125797,
+"names":{"local":"Salerno"},
+"aliases":[],
+"center":[14.8008,40.66161],
+"operators":[
+{"id":"trenitalia","name":"Trenitalia"}
+],
+"lines":[
+{"id":"servizio-urbano-salerno-salerno","ref":"Servizio Urbano Salerno ","names":{"local":"Servizio Urbano Salerno (Salerno)"},"mode":"light_rail","status":"open","color":"#d8232a","style":"solid","operatorId":"trenitalia","sourceIds":["osm:r10181915"]}
+],
+"stations":[
+{"id":"t-n1575879331","names":{"local":"Stadio Arechi - San Leonardo"},"altNames":[],"coord":[14.824334,40.648317],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q16608755","sourceIds":["osm:n1575879331"]},
+{"id":"t-n1575879330","names":{"local":"Arbostella"},"altNames":[],"coord":[14.813134,40.651709],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q16608752","sourceIds":["osm:n1575879330"]},
+{"id":"t-n1575879328","names":{"local":"Mercatello"},"altNames":[],"coord":[14.804732,40.658827],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q16609416","sourceIds":["osm:n1575879328"]},
+{"id":"t-n1575879334","names":{"local":"Pastena"},"altNames":[],"coord":[14.799719,40.664956],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q16609571","sourceIds":["osm:n1575879334"]},
+{"id":"t-n1575879327","names":{"local":"Torrione"},"altNames":[],"coord":[14.790288,40.670363],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q16609981","sourceIds":["osm:n1575879327"]},
+{"id":"t-n4190669370","names":{"local":"Salerno","fr":"Salerne"},"altNames":[],"coord":[14.772621,40.675497],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q964932","sourceIds":["osm:n4190669370"]}
+],
+"services":[
+{"id":"servizio-urbano-salerno-salerno.1","lineId":"servizio-urbano-salerno-salerno","stations":"0,1,2,3,4,5","status":"open","headsign":"Salerno","sourceIds":["osm:r3309806"]},
+{"id":"servizio-urbano-salerno-salerno.2","lineId":"servizio-urbano-salerno-salerno","stations":"5,4,3,2,1,0","status":"open","headsign":"Stadio Arechi - San Leonardo","sourceIds":["osm:r3309807"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"servizio-urbano-salerno-salerno":"0,1,129,1017,0;1,2,134,1124,0;2,3,117,815,0;3,4,127,997,0;4,5,154,1469,0;5,4,154,1469,0;4,3,127,997,0;3,2,117,815,0;2,1,134,1124,0;1,0,129,1017,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","5 of 6 stations have no step-free access information."],"updated":"2026-12-25"}
+}

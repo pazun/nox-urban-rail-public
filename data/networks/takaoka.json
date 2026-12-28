@@ -1,0 +1,60 @@
+{
+"schemaVersion":2,
+"id":"takaoka",
+"city":{"local":"Takaoka","en":"Takaoka"},
+"country":"JP",
+"timezone":"Asia/Tokyo",
+"population":170077,
+"names":{"local":"Takaoka"},
+"aliases":[],
+"center":[137.05013,36.76884],
+"operators":[
+{"id":"op-1","name":"新湊港線"},
+{"id":"op-2","name":"Manyosen"}
+],
+"lines":[
+{"id":"manyosen-shinminatoko-line","ref":"万葉線新湊港線","names":{"en":"Manyosen Shinminatokō Line","local":"万葉線新湊港線"},"mode":"tram","status":"open","color":"#d8232a","style":"solid","operatorId":"op-2","sourceIds":["osm:r10325986"]},
+{"id":"manyosen-takaoka-kido-line","ref":"万葉線高岡軌道線","names":{"en":"Manyosen Takaoka Kido Line","local":"万葉線高岡軌道線"},"mode":"tram","status":"open","color":"#d8232a","style":"solid","operatorId":"op-1","sourceIds":["osm:r10325944"]}
+],
+"stations":[
+{"id":"t-n335656149","names":{"local":"高岡駅","en":"Takaoka","ko":"타카오카역"},"altNames":[],"coord":[137.015138,36.741509],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n335656149","coord":[137.015137,36.741518]},{"id":"t-n7001847558","coord":[137.015139,36.741501]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n335656149","osm:n7001847558"]},
+{"id":"t-n335656135","names":{"local":"米島口","en":"Yonejimaguchi"},"altNames":[],"coord":[137.038751,36.772931],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q8054924","sourceIds":["osm:n335656135"]},
+{"id":"t-n335656200","names":{"local":"急患医療センター前","en":"Kyūkan Iryō Center-mae"},"altNames":[],"coord":[137.018557,36.750504],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n335656200"]},
+{"id":"t-n335656239","names":{"local":"市民病院前","en":"Shimin Byōin-mae"},"altNames":[],"coord":[137.026309,36.758372],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n335656239"]},
+{"id":"t-n335656174","names":{"local":"江尻","en":"Ejiri"},"altNames":[],"coord":[137.030718,36.762326],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q5350140","sourceIds":["osm:n335656174"]},
+{"id":"t-n335656305","names":{"local":"旭ケ丘"},"altNames":[],"coord":[137.032449,36.763902],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n335656305"]},
+{"id":"t-n335656241","names":{"local":"能町口","en":"Nōmachiguchi"},"altNames":[],"coord":[137.048988,36.773252],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q7071608","sourceIds":["osm:n335656241"]},
+{"id":"t-n335656243","names":{"local":"広小路","en":"Hirokōji"},"altNames":[],"coord":[137.020726,36.752642],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n335656243"]},
+{"id":"t-n335656215","names":{"local":"坂下町","en":"Sakashitamachi"},"altNames":[],"coord":[137.014762,36.747481],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q7402852","sourceIds":["osm:n335656215"]},
+{"id":"t-n10925334704","names":{"local":"新能町","en":"Shin-Nōmachi"},"altNames":[],"coord":[137.03752,36.76969],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q7497123","sourceIds":["osm:n10925334704"]},
+{"id":"t-n335656216","names":{"local":"荻布","en":"Ogino"},"altNames":[],"coord":[137.035808,36.766999],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q7080069","sourceIds":["osm:n335656216"]},
+{"id":"t-n5198168174","names":{"local":"新吉久","en":"Shin-Yoshihisa"},"altNames":[],"coord":[137.053047,36.776387],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q7497145","sourceIds":["osm:n5198168174"]},
+{"id":"t-n335656283","names":{"local":"片原町","en":"Kataharamachi"},"altNames":[],"coord":[137.013032,36.74648],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q6375003","sourceIds":["osm:n335656283"]},
+{"id":"t-n335656318","names":{"local":"中伏木","en":"Nakafushiki"},"altNames":[],"coord":[137.061635,36.788204],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q6960118","sourceIds":["osm:n335656318"]},
+{"id":"t-n5198281103","names":{"local":"吉久","en":"Yoshihisa"},"altNames":[],"coord":[137.05653,36.782159],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q8056076","sourceIds":["osm:n5198281103"]},
+{"id":"t-n335655730","names":{"local":"六渡寺","ko":"로쿠도지","en":"Rokudōji"},"altNames":[],"coord":[137.06616,36.789026],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q7360098","sourceIds":["osm:n335655730"]},
+{"id":"t-n335655739","names":{"local":"庄川口","ko":"쇼가와구치","en":"Shōgawaguchi"},"altNames":[],"coord":[137.070682,36.784492],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q7506111","sourceIds":["osm:n335655739"]},
+{"id":"t-n335655776","names":{"local":"中新湊","ko":"나카신미나토","en":"Naka Shinminato"},"altNames":[],"coord":[137.088635,36.77518],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q6960106","sourceIds":["osm:n335655776"]},
+{"id":"t-n335655728","names":{"local":"新町口","ko":"신마치구치","en":"Shinmachiguchi"},"altNames":[],"coord":[137.08434,36.778874],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q7497663","sourceIds":["osm:n335655728"]},
+{"id":"t-n335655732","names":{"local":"第一イン新湊クロスベイ前","ko":"니시신미나토"},"altNames":[],"coord":[137.078491,36.781267],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q6004206","sourceIds":["osm:n335655732"]},
+{"id":"t-n335655737","names":{"local":"東新湊","ko":"히가시신미나토","en":"Higashi Shinminato"},"altNames":[],"coord":[137.098738,36.777967],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q5753983","sourceIds":["osm:n335655737"]},
+{"id":"t-n335655726","names":{"local":"越ノ潟","ko":"고시노카타","en":"Koshinokata"},"altNames":[],"coord":[137.111735,36.774855],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q6433137","sourceIds":["osm:n335655726"]}
+],
+"services":[
+{"id":"manyosen-takaoka-kido-line.1","lineId":"manyosen-takaoka-kido-line","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15","status":"open","sourceIds":["osm:r10325944"]},
+{"id":"manyosen-takaoka-kido-line.2","lineId":"manyosen-takaoka-kido-line","stations":"15,14,13,12,11,10,9,8,7,6,5,4,3,2,1,0","status":"open","sourceIds":["osm:r10325944#reverse"]},
+{"id":"manyosen-shinminatoko-line.1","lineId":"manyosen-shinminatoko-line","stations":"21,20,17,18,19,16,15","status":"open","sourceIds":["osm:r10325986"]},
+{"id":"manyosen-shinminatoko-line.2","lineId":"manyosen-shinminatoko-line","stations":"15,16,19,18,17,20,21","status":"open","sourceIds":["osm:r10325986#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"manyosen-takaoka-kido-line":"0,1,536,4482,0;1,2,384,3113,0;2,3,162,1115,0;3,4,104,590,0;4,5,64,233,0;5,6,279,2165,0;6,7,460,3796,0;7,8,125,785,0;8,9,395,3215,0;9,10,76,342,0;10,11,284,2216,0;11,12,625,5280,0;12,13,796,6821,0;13,14,129,822,0;14,15,181,1283,0;15,14,181,1283,0;14,13,129,822,0;13,12,796,6821,0;12,11,625,5280,0;11,10,284,2216,0;10,9,76,342,0;9,8,395,3215,0;8,7,125,785,0;7,6,460,3796,0;6,5,279,2165,0;5,4,64,233,0;4,3,104,590,0;3,2,162,1115,0;2,1,384,3113,0;1,0,536,4482,0",
+"manyosen-shinminatoko-line":"21,20,174,1226,0;20,17,158,1077,0;17,18,104,593,0;18,19,103,588,0;19,16,126,788,0;16,15,110,650,0;15,16,110,650,0;16,19,126,788,0;19,18,103,588,0;18,17,104,593,0;17,20,158,1077,0;20,21,174,1226,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","1 route variant(s) were put in order from their track because the source lists stops out of order.","21 of 22 stations have no step-free access information.","2 station(s) have no English or romanised name in the source."],"updated":"2026-12-25"}
+}

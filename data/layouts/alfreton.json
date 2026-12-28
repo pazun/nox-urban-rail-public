@@ -1,0 +1,17 @@
+{
+"schemaVersion":2,
+"networkId":"alfreton",
+"origin":"generated",
+"nodes":[
+{"id":"t-n1257414226","stations":["t-n1257414226"],"x":0,"y":168},
+{"id":"t-n1257414289","stations":["t-n1257414289"],"x":0,"y":112},
+{"id":"t-n1257414203","stations":["t-n1257414203"],"x":0,"y":56},
+{"id":"t-n248126749","stations":["t-n248126749"],"x":0,"y":0}
+],
+"edges":[
+{"a":"t-n1257414226","b":"t-n1257414289","lines":["crich-tramway"],"points":[]},
+{"a":"t-n1257414203","b":"t-n1257414289","lines":["crich-tramway"],"points":[]},
+{"a":"t-n1257414203","b":"t-n248126749","lines":["crich-tramway"],"points":[]}
+],
+"labels":{}
+}

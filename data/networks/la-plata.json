@@ -1,0 +1,44 @@
+{
+"schemaVersion":2,
+"id":"la-plata",
+"city":{"local":"La Plata","ro":"La Plata","de":"La Plata","en":"La Plata","es":"La Plata","fi":"La Plata","fr":"La Plata","nl":"La Plata","it":"La Plata","pt":"La Plata","ja":"ラプラタ","ru":"Ла-Плата","bg":"Ла Плата","uk":"Ла-Плата","zh":"拉普拉塔","sr":"Ла Плата","da":"La Plata","hu":"La Plata","pl":"La Plata","sk":"La Plata","sv":"La Plata","nb":"La Plata","tr":"La Plata","cs":"La Plata","ar":"لابلاتا","el":"Λα Πλάτα","fa":"لا پلاتا","he":"לה פלאטה","ko":"라플라타"},
+"country":"AR",
+"timezone":"America/Argentina/Buenos_Aires",
+"population":195443,
+"names":{"local":"La Plata"},
+"aliases":[],
+"center":[-57.9333,-34.92141],
+"operators":[
+{"id":"trenes-argentinos","name":"Trenes Argentinos"}
+],
+"lines":[
+{"id":"tu","ref":"TU","names":{"local":"Tren Universitario"},"mode":"light_rail","status":"open","color":"#37bbed","style":"solid","operatorId":"trenes-argentinos","openingHours":"Mo-Fr 07:00-22:00; Sa 07:00-14:00; PH off","headwaySec":6600,"headwayBasis":"published","sourceIds":["osm:r2897278"]}
+],
+"stations":[
+{"id":"t-n651949811","names":{"local":"La Plata"},"altNames":["Estación La Plata"],"coord":[-57.94955,-34.904269],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n651949811","ref":"5","coord":[-57.94955,-34.904269]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n651949811"]},
+{"id":"t-n651949825","names":{"local":"Arquitectura"},"altNames":[],"coord":[-57.943181,-34.904953],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n651949825"]},
+{"id":"t-n651951747","names":{"local":"Informática"},"altNames":[],"coord":[-57.93578,-34.903299],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n651951747"]},
+{"id":"t-n2201627467","names":{"local":"Medicina"},"altNames":[],"coord":[-57.927829,-34.909],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n2201627467"]},
+{"id":"t-n2201627469","names":{"local":"Periodismo"},"altNames":[],"coord":[-57.924226,-34.912178],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n2201627469"]},
+{"id":"t-n11195056261","names":{"local":"Avenida 7"},"altNames":[],"coord":[-57.928013,-34.931504],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11195056261"]},
+{"id":"t-n11195056266","names":{"local":"Meridiano V"},"altNames":[],"coord":[-57.937882,-34.940517],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11195056266"]},
+{"id":"t-n670133100","names":{"local":"Diagonal 73"},"altNames":[],"coord":[-57.919102,-34.920258],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n670133100"]},
+{"id":"t-n670132651","names":{"local":"Policlínico"},"altNames":[],"coord":[-57.921293,-34.925336],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n670132651"]},
+{"id":"t-n11195056264","names":{"local":"Circunvalación"},"altNames":[],"coord":[-57.93286,-34.935914],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11195056264"]},
+{"id":"t-n11195056268","names":{"local":"Hospital San Juan de Dios"},"altNames":[],"coord":[-57.946637,-34.948234],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11195056268"]}
+],
+"services":[
+{"id":"tu.1","lineId":"tu","stations":"0,1,2,3,4,7,8,5,9,6,10","status":"open","headsign":"Hospital San Juan de Dios","platforms":["5","","","","","","","","","",""],"sourceIds":["osm:r2818891"]},
+{"id":"tu.2","lineId":"tu","stations":"10,6,9,5,8,7,4,3,2,1,0","status":"open","headsign":"La Plata","platforms":["","","","","","","","","","","5"],"sourceIds":["osm:r2897277"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"tu":"0,1,107,628,0;1,2,112,716,0;2,3,126,965,0;3,4,98,484,0;4,7,130,1036,0;7,8,106,612,0;8,5,123,920,0;5,9,109,660,0;9,6,110,687,0;6,10,137,1173,0;10,6,137,1173,0;6,9,110,687,0;9,5,109,660,0;5,8,123,920,0;8,7,106,612,0;7,4,130,1036,0;4,3,98,484,0;3,2,126,965,0;2,1,112,716,0;1,0,107,628,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","2 route variant(s) were put in order from their track because the source lists stops out of order.","11 of 11 stations have no step-free access information."],"updated":"2026-12-25"}
+}

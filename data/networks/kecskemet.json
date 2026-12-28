@@ -1,0 +1,62 @@
+{
+"schemaVersion":2,
+"id":"kecskemet",
+"city":{"local":"Kecskemét","fr":"Kecskemét","sv":"Kecskemét","hu":"Kecskemét","ru":"Кечкемет","ar":"كيشكاميت","bg":"Кечкемет","cs":"Kecskemét","da":"Kecskemét","de":"Kecskemét","el":"Κέτσκεμετ","en":"Kecskemét","es":"Kecskemét","fa":"کچکمیت","fi":"Kecskemét","he":"קצ'קמט","hr":"Kečkemet","it":"Kecskemét","ja":"ケチケメート","kk":"Кечкемет","ko":"케치케메트","nb":"Kecskemet","nl":"Kecskemét","pl":"Kecskemét","pt":"Kecskemét","ro":"Kecskemét","sk":"Kecskemét","sr":"Кечкемет","tr":"Kecskemét","uk":"Кечкемет","zh":"凯奇凯梅特"},
+"country":"HU",
+"timezone":"Europe/Budapest",
+"population":109847,
+"names":{"local":"Kecskemét"},
+"aliases":[],
+"center":[19.71223,46.93103],
+"operators":[
+{"id":"mav-start","name":"MÁV-Start"}
+],
+"lines":[
+{"id":"s210","ref":"S210","names":{"local":"S210"},"mode":"commuter","status":"open","color":"#00a0e3","style":"solid","operatorId":"mav-start","sourceIds":["osm:r4522098"]},
+{"id":"s220","ref":"S220","names":{"local":"S220"},"mode":"commuter","status":"open","color":"#00a0e3","style":"solid","operatorId":"mav-start","sourceIds":["osm:r5189596"]}
+],
+"stations":[
+{"id":"r-n2261261090","names":{"local":"Kecskemét"},"altNames":[],"coord":[19.700708,46.913809],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n2261261090","ref":"2","coord":[19.700708,46.913809]}],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n2261261090"]},
+{"id":"r-n10223586989","names":{"local":"Alsóúrrét"},"altNames":[],"coord":[19.779952,46.898373],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n10223586989"]},
+{"id":"r-n10224033991","names":{"local":"Kisfái"},"altNames":[],"coord":[19.807296,46.888297],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n10224033991"]},
+{"id":"r-n10223587005","names":{"local":"Nyárlőrinci szőlők"},"altNames":[],"coord":[19.828954,46.877341],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n10223587005"]},
+{"id":"r-n10224033972","names":{"local":"Nyárlőrinc"},"altNames":[],"coord":[19.851415,46.87009],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n10224033972"]},
+{"id":"r-n10224033952","names":{"local":"Nyárlőrinc alsó"},"altNames":[],"coord":[19.878466,46.864068],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n10224033952"]},
+{"id":"r-n10223586997","names":{"local":"Nyárjas"},"altNames":[],"coord":[19.922809,46.857671],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n10223586997"]},
+{"id":"r-n10224100932","names":{"local":"Világoshegy"},"altNames":[],"coord":[19.939476,46.855262],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n10224100932"]},
+{"id":"r-n10224100957","names":{"local":"Szikra"},"altNames":[],"coord":[19.97516,46.858385],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n10224100957"]},
+{"id":"r-n10224100941","names":{"local":"Árpádszállás"},"altNames":[],"coord":[19.989218,46.866517],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n10224100941"]},
+{"id":"r-n10224033976","names":{"local":"Lakitelek"},"altNames":[],"coord":[20.003613,46.87296],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n10224033976"]},
+{"id":"r-n410919136","names":{"local":"Kecskemét alsó"},"altNames":[],"coord":[19.691472,46.895454],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n410919136"]},
+{"id":"r-n1065129613","names":{"local":"Kecskemét-Máriaváros"},"altNames":[],"coord":[19.675838,46.9012],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n1065129613"]},
+{"id":"r-n1065130487","names":{"local":"Miklóstelep"},"altNames":[],"coord":[19.630908,46.913409],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n1065130487"]},
+{"id":"r-n1065130929","names":{"local":"Úrihegy"},"altNames":[],"coord":[19.620513,46.918031],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n1065130929"]},
+{"id":"r-n10177734425","names":{"local":"Hetényegyháza"},"altNames":[],"coord":[19.594823,46.930844],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n10177734425"]},
+{"id":"r-n1065129388","names":{"local":"Nagynyír"},"altNames":[],"coord":[19.585475,46.943291],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n1065129388"]},
+{"id":"r-n10177734423","names":{"local":"Alsóméntelek"},"altNames":[],"coord":[19.578988,46.961594],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n10177734423"]},
+{"id":"r-n1065129545","names":{"local":"Méntelek"},"altNames":[],"coord":[19.57074,46.978609],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n1065129545"]},
+{"id":"r-n3543646136","names":{"local":"Felsőméntelek"},"altNames":[],"coord":[19.557823,46.986915],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n3543646136"]},
+{"id":"r-n1065130389","names":{"local":"Klábertelep"},"altNames":[],"coord":[19.55157,47.005667],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n1065130389"]},
+{"id":"r-n1065130108","names":{"local":"Lajosmizse alsó"},"altNames":[],"coord":[19.550084,47.022774],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n1065130108"]},
+{"id":"r-n10177734424","names":{"local":"Lajosmizse"},"altNames":[],"coord":[19.542447,47.02834],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n10177734424"]},
+{"id":"r-n1065129522","names":{"local":"Felsőlajos"},"altNames":[],"coord":[19.498333,47.069047],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n1065129522"]},
+{"id":"r-n10177815258","names":{"local":"Táborfalva"},"altNames":[],"coord":[19.479649,47.097825],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n10177815258"]}
+],
+"services":[
+{"id":"s220.1","lineId":"s220","stations":"0,1,2,3,4,5,6,7,8,9,10","status":"open","headsign":"Lakitelek","platforms":["2","","","","","","","","","",""],"sourceIds":["osm:r12483846"]},
+{"id":"s220.2","lineId":"s220","stations":"10,9,8,7,6,5,4,3,2,1,0","status":"open","sourceIds":["osm:r12483846#reverse"]},
+{"id":"s210.1","lineId":"s210","stations":"0,11,12,13,14,15,16,17,18,19,20,21,22,23,24","status":"open","headsign":"Táborfalva","platforms":["2","","","","","","","","","","","","","",""],"sourceIds":["osm:r14995080"]},
+{"id":"s210.2","lineId":"s210","stations":"24,23,22,21,20,19,18,17,16,15,14,13,12,11,0","status":"open","headsign":"Kecskemét","platforms":["","","","","","","","","","","","","","","2"],"sourceIds":["osm:r15024687"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"s220":"0,1,418,7443,0;1,2,187,2361,0;2,3,175,2097,0;3,4,165,1887,0;4,5,178,2175,0;5,6,236,3443,0;6,7,138,1294,0;7,8,212,2927,0;8,9,143,1409,0;9,10,139,1309,0;10,9,139,1309,0;9,8,143,1409,0;8,7,212,2927,0;7,6,138,1294,0;6,5,236,3443,0;5,4,178,2175,0;4,3,165,1887,0;3,2,175,2097,0;2,1,187,2361,0;1,0,418,7443,0",
+"s210":"0,11,235,3429,0;11,12,149,1541,0;12,13,251,3767,0;13,14,122,946,0;14,15,193,2488,0;15,16,150,1556,0;16,17,175,2102,0;17,18,172,2038,0;18,19,141,1351,0;19,20,177,2142,0;20,21,168,1945,0;21,22,118,851,0;22,23,336,5644,0;23,24,239,3521,0;24,23,239,3521,0;23,22,336,5644,0;22,21,118,851,0;21,20,168,1945,0;20,19,177,2142,0;19,18,141,1351,0;18,17,172,2038,0;17,16,175,2102,0;16,15,150,1556,0;15,14,193,2488,0;14,13,122,946,0;13,12,251,3767,0;12,11,149,1541,0;11,0,235,3429,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","25 of 25 stations have no step-free access information."],"updated":"2026-12-25"}
+}

@@ -1,0 +1,42 @@
+{
+"schemaVersion":2,
+"id":"kirovo-chepetsk",
+"city":{"local":"Kirovo-Chepetsk","tr":"Kirovo-Çepetsk","uk":"Кірово-Чепецьк","zh":"基洛沃-切佩茨克","ar":"كيروفو-تشيبيتسك","cs":"Kirovo-Čepeck","da":"Kirovo-Chepetsk","de":"Kirowo-Tschepezk","el":"Κιρόβο-Τσεπέτσκ","en":"Kirovo-Chepetsk","es":"Kirovo-Chepetsk","fa":"کیروفو-چپتسک","fi":"Kirovo-Chepetsk","fr":"Kirovo-Tchepetsk","he":"קירובו-צ'פצק","hr":"Kirovo-Čepeck","hu":"Kirovo-Csepeck","it":"Kirovo-Čepeck","ja":"キーロボチェペツク","ko":"키로보체페츠크","nb":"Kirovo-Tsjepetsk","nl":"Kirovo-Tsjepetsk","pl":"Kirowo-Czepieck","pt":"Kirovo-Chepetsk","ro":"Kirovo-Chepetsk","ru":"Кирово-Чепецк","sr":"Кирово-Чепецк","sv":"Kirovo-Tjepetsk"},
+"country":"RU",
+"timezone":"Europe/Kirov",
+"population":90252,
+"names":{"local":"Kirovo-Chepetsk"},
+"aliases":[],
+"center":[50.07893,58.54361],
+"operators":[
+{"id":"op-1","name":"АНО «Музей железной дороги»"},
+{"id":"op-2","name":"АНО «Музей железной дороги»"}
+],
+"lines":[
+{"id":"line-2","ref":"Новый → Технический","names":{"local":"Каринская УЖД"},"mode":"commuter","status":"open","color":"#d62f3a","colorAssigned":true,"style":"solid","operatorId":"op-2","heritage":true,"sourceIds":["osm:r20296556"]},
+{"id":"line-1","ref":"Техническая → Новый","names":{"local":"Каринская УЖД"},"mode":"commuter","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"op-1","heritage":true,"sourceIds":["osm:r20296556"]}
+],
+"stations":[
+{"id":"r-n13625699738","names":{"local":"Техническая"},"altNames":[],"coord":[50.181328,58.557791],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n13625699738"]},
+{"id":"r-n13625699739","names":{"local":"Боёво"},"altNames":[],"coord":[50.062753,58.541014],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n13625699739"]},
+{"id":"r-n13625699747","names":{"local":"Вернисаж"},"altNames":[],"coord":[50.045845,58.538981],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n13625699747"]},
+{"id":"r-n13625699746","names":{"local":"Новый"},"altNames":[],"coord":[50.025805,58.536654],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n13625699746"]}
+],
+"services":[
+{"id":"line-1.1","lineId":"line-1","stations":"0,1,2,3","status":"open","headsign":"Новый","sourceIds":["osm:r1284882"]},
+{"id":"line-1.2","lineId":"line-1","stations":"3,2,1,0","status":"open","sourceIds":["osm:r1284882#reverse"]},
+{"id":"line-2.1","lineId":"line-2","stations":"@1:0:4","status":"open","headsign":"Техническая","sourceIds":["osm:r1284883"]},
+{"id":"line-2.2","lineId":"line-2","stations":"@0:0:4","status":"open","sourceIds":["osm:r1284883#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"line-1":"0,1,417,7417,0;1,2,126,1032,0;2,3,143,1401,0;3,2,143,1401,0;2,1,126,1032,0;1,0,417,7417,0",
+"line-2":"3,2,143,1401,0;2,1,126,1032,0;1,0,417,7417,0;0,1,417,7417,0;1,2,126,1032,0;2,3,143,1401,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","4 of 4 stations have no step-free access information.","2 line(s) have no operator colour in the source; Nox Urban Rail assigned one.","4 station(s) have no English or romanised name in the source."],"updated":"2026-12-25"}
+}

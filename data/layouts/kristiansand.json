@@ -1,0 +1,13 @@
+{
+"schemaVersion":2,
+"networkId":"kristiansand",
+"origin":"generated",
+"nodes":[
+{"id":"t-n1257106270","stations":["t-n1257106270"],"x":0,"y":0},
+{"id":"t-n1257106372","stations":["t-n1257106372"],"x":56,"y":0}
+],
+"edges":[
+{"a":"t-n1257106270","b":"t-n1257106372","lines":["tram-1"],"points":[]}
+],
+"labels":{}
+}

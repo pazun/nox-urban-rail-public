@@ -1,0 +1,15 @@
+{
+"schemaVersion":2,
+"networkId":"akhali-atoni",
+"origin":"generated",
+"nodes":[
+{"id":"r-n11148782076","stations":["r-n11148782076"],"x":0,"y":0},
+{"id":"r-n11148782077","stations":["r-n11148782077"],"x":56,"y":0},
+{"id":"r-n11148782078","stations":["r-n11148782078"],"x":112,"y":0}
+],
+"edges":[
+{"a":"r-n11148782076","b":"r-n11148782077","lines":["new-athos-cave-railway"],"points":[]},
+{"a":"r-n11148782077","b":"r-n11148782078","lines":["new-athos-cave-railway"],"points":[]}
+],
+"labels":{}
+}

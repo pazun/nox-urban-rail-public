@@ -1,0 +1,42 @@
+{
+"schemaVersion":2,
+"id":"neuquen",
+"city":{"local":"Neuquén","es":"Neuquén","hr":"Neuquén","hu":"Neuquén","nb":"Neuquén","nl":"Neuquén","pl":"Neuquén","ru":"Неукен","uk":"Неукен","cs":"Neuquén","da":"Neuquén","de":"Neuquén","en":"Neuquén","fr":"Neuquén","he":"נאוקן","pt":"Neuquén","sk":"Neuquén","sv":"Neuquén","ar":"نيوكوين","bg":"Неукен","el":"Νεουκέν","fa":"نئوکن","fi":"Neuquén","it":"Neuquén","ja":"ネウケン","ko":"네우켄","ro":"Neuquén","sr":"Неукен","tr":"Neuquén","zh":"内乌肯"},
+"country":"AR",
+"timezone":"America/Argentina/Salta",
+"population":231198,
+"names":{"local":"Neuquén"},
+"aliases":[],
+"center":[-68.12273,-38.95408],
+"operators":[
+{"id":"trenes-argentinos","name":"Trenes Argentinos"}
+],
+"lines":[
+{"id":"tdv","ref":"TDV","names":{"local":"Tren del Valle"},"mode":"commuter","status":"open","color":"#37bbed","style":"solid","operatorId":"trenes-argentinos","openingHours":"Mo-Fr 07:20-11:10,16:40-20:10","headwaySec":4800,"headwayBasis":"published","sourceIds":["osm:r5371521"]}
+],
+"stations":[
+{"id":"r-n1399812357","names":{"local":"Cipolletti"},"altNames":[],"coord":[-67.996434,-38.941959],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n1399812357"]},
+{"id":"r-n1107801821","names":{"local":"Neuquén"},"altNames":[],"coord":[-68.058252,-38.955928],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n1107801821"]},
+{"id":"r-n9316641992","names":{"local":"Ignacio Rivas"},"altNames":[],"coord":[-68.079513,-38.955863],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n9316641992"]},
+{"id":"r-n9316641986","names":{"local":"ETON"},"altNames":[],"coord":[-68.105287,-38.955748],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n9316641986"]},
+{"id":"r-n10866471705","names":{"local":"El Cholar"},"altNames":[],"coord":[-68.116873,-38.955702],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n10866471705"]},
+{"id":"r-n9316641988","names":{"local":"Aeropuerto"},"altNames":[],"coord":[-68.140849,-38.955608],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n9316641988"]},
+{"id":"r-n10241559590","names":{"local":"Barrio Unión"},"altNames":[],"coord":[-68.178241,-38.955454],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n10241559590"]},
+{"id":"r-n10797241162","names":{"local":"Constituyentes"},"altNames":[],"coord":[-68.196066,-38.955333],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n10797241162"]},
+{"id":"r-n1104066055","names":{"local":"Plottier"},"altNames":[],"coord":[-68.233017,-38.955168],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n1104066055"]}
+],
+"services":[
+{"id":"tdv.1","lineId":"tdv","stations":"0,1,2,3,4,5,6,7,8","status":"open","headsign":"Plottier","sourceIds":["osm:r5371519"]},
+{"id":"tdv.2","lineId":"tdv","stations":"8,7,6,5,4,3,2,1,0","status":"open","headsign":"Cipolletti","sourceIds":["osm:r5371520"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"tdv":"0,1,348,5907,0;1,2,163,1839,0;2,3,181,2229,0;3,4,125,1002,0;4,5,174,2073,0;5,6,226,3234,0;6,7,149,1542,0;7,8,225,3195,0;8,7,225,3195,0;7,6,149,1542,0;6,5,226,3234,0;5,4,174,2073,0;4,3,125,1002,0;3,2,181,2229,0;2,1,163,1839,0;1,0,348,5907,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","9 of 9 stations have no step-free access information."],"updated":"2026-12-25"}
+}

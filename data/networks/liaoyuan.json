@@ -1,0 +1,34 @@
+{
+"schemaVersion":2,
+"id":"liaoyuan",
+"city":{"local":"Longshan","it":"Liaoyuan","ja":"遼源市","ko":"랴오위안시","nb":"Liaoyuan","pl":"Liaoyuan","pt":"Liaoyuan","ru":"Ляоюань","sr":"Љаојуен","tr":"Liaoyuan","uk":"Ляоюань","zh":"辽源市","he":"ליאו-יו'אן","en":"Liaoyuan","sv":"Liaoyuan","fr":"Liaoyuan","nl":"Liaoyuan","de":"Liaoyuan","ar":"لياويوان","cs":"Liao-jüan","da":"Liaoyuan","el":"Λιαογιουάν","es":"Liaoyuan","fa":"لیاویوان","fi":"Liaoyuan","hu":"Liaojüan"},
+"country":"CN",
+"timezone":"Asia/Shanghai",
+"population":465249,
+"names":{"local":"Liaoyuan"},
+"aliases":[],
+"center":[125.12646,42.92354],
+"operators":[],
+"lines":[
+{"id":"2","ref":"2号线","names":{"local":"2号线"},"mode":"light_rail","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","sourceIds":["osm:r21373474"]}
+],
+"stations":[
+{"id":"t-n14166854213","names":{"local":"鹿鸣湖"},"altNames":[],"coord":[125.141307,42.924666],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n14166854213"]},
+{"id":"t-n14166854214","names":{"local":"黑金小镇"},"altNames":[],"coord":[125.122856,42.922563],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n14166854214"]},
+{"id":"t-n14166854215","names":{"local":"动植物园"},"altNames":[],"coord":[125.115207,42.923388],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n14166854215"]}
+],
+"services":[
+{"id":"2.1","lineId":"2","stations":"0,1,2","status":"open","sourceIds":["osm:r21373474"]},
+{"id":"2.2","lineId":"2","stations":"2,1,0","status":"open","sourceIds":["osm:r21373474#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"2":"0,1,182,1989,0;1,2,107,637,0;2,1,107,637,0;1,0,182,1989,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","3 of 3 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one.","3 station(s) have no English or romanised name in the source."],"updated":"2026-12-25"}
+}

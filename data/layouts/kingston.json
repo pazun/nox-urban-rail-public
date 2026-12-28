@@ -1,0 +1,15 @@
+{
+"schemaVersion":2,
+"networkId":"kingston",
+"origin":"generated",
+"nodes":[
+{"id":"t-n3249517606","stations":["t-n3249517606"],"x":0,"y":0},
+{"id":"t-n213605752","stations":["t-n213605752"],"x":0,"y":56},
+{"id":"t-n3310858918","stations":["t-n3310858918"],"x":0,"y":112}
+],
+"edges":[
+{"a":"t-n213605752","b":"t-n3249517606","lines":["trolley-museum-trolley"],"points":[]},
+{"a":"t-n213605752","b":"t-n3310858918","lines":["trolley-museum-trolley"],"points":[]}
+],
+"labels":{}
+}

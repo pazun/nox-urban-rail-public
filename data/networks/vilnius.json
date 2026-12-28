@@ -1,0 +1,37 @@
+{
+"schemaVersion":2,
+"id":"vilnius",
+"city":{"local":"Vilnius","it":"Vilnius","kk":"Вильнюс","ko":"빌뉴스","nb":"Vilnius","ro":"Vilnius","sk":"Vilnius","sr":"Вилњус","cs":"Vilnius","es":"Vilna","he":"וילנה","da":"Vilnius","en":"Vilnius","fr":"Vilnius","pl":"Wilno","ja":"ヴィルニュス","ru":"Вильнюс","el":"Βίλνιους","nl":"Vilnius","pt":"Vilnius","sv":"Vilnius","zh":"维尔纽斯","ar":"فيلنيوس","bg":"Вилнюс","de":"Vilnius","fa":"ویلنیوس","fi":"Vilna","hr":"Vilnius","hu":"Vilnius","tr":"Vilnius","uk":"Вільнюс"},
+"country":"LT",
+"timezone":"Europe/Vilnius",
+"population":542366,
+"names":{"local":"Vilnius"},
+"aliases":[],
+"center":[25.09243,54.63665],
+"operators":[],
+"lines":[
+{"id":"vilnius-trakai","ref":"Vilnius - Trakai","names":{"local":"Vilnius - Trakai"},"mode":"commuter","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","sourceIds":["osm:r1554161"]}
+],
+"stations":[
+{"id":"r-n6624987344","names":{"local":"Vilnius","ru":"Вильнюс","uk":"Вільнюс","es":"Vilna","be":"Вільня","lv":"Viļņa"},"altNames":[],"coord":[25.284758,54.669877],"status":"open","wheelchair":"no","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q453936","sourceIds":["osm:n6624987344"]},
+{"id":"r-n570118106","names":{"local":"Paneriai","ru":"Паняряй","uk":"Паняряй"},"altNames":[],"coord":[25.177059,54.629742],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q15682274","sourceIds":["osm:n570118106"]},
+{"id":"r-n31436595","names":{"local":"Vokė","ru":"Воке","uk":"Воке"},"altNames":[],"coord":[25.12827,54.633484],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q20503894","sourceIds":["osm:n31436595"]},
+{"id":"r-n31451531","names":{"local":"Lentvaris","ru":"Лянтварис","uk":"Лянтваріс"},"altNames":[],"coord":[25.047061,54.644997],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q12662836","sourceIds":["osm:n31451531"]},
+{"id":"r-n420356700","names":{"local":"Senieji Trakai","ru":"Сянейи Тракай","uk":"Сянейі Тракай"},"altNames":[],"coord":[24.979753,54.612835],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q60860772","sourceIds":["osm:n420356700"]},
+{"id":"r-n3805448745","names":{"local":"Trakai","ru":"Тракай","uk":"Тракай"},"altNames":[],"coord":[24.937708,54.628986],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q20380128","sourceIds":["osm:n3805448745"]}
+],
+"services":[
+{"id":"vilnius-trakai.1","lineId":"vilnius-trakai","stations":"0,1,2,3,4,5","status":"open","headsign":"Trakai","sourceIds":["osm:r1554161"]},
+{"id":"vilnius-trakai.2","lineId":"vilnius-trakai","stations":"5,4,3,2,1,0","status":"open","sourceIds":["osm:r1554161#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"vilnius-trakai":"0,1,492,9069,0;1,2,225,3208,0;2,3,330,5507,0;3,4,347,5894,0;4,5,245,3653,0;5,4,245,3653,0;4,3,347,5894,0;3,2,330,5507,0;2,1,225,3208,0;1,0,492,9069,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","3 of 6 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

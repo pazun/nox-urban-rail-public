@@ -1,0 +1,56 @@
+{
+"schemaVersion":2,
+"id":"grudziadz",
+"city":{"local":"Grudziądz","pl":"Grudziądz","ar":"غروجونتس","bg":"Груджьондз","cs":"Grudziądz","da":"Grudziądz","de":"Grudziądz","el":"Γκρούντζιοντς","en":"Grudziądz","es":"Grudziądz","fa":"گروجونتس","fi":"Grudziądz","fr":"Grudziądz","he":"גרודז'ונדז","hu":"Grudziądz","it":"Grudziądz","ja":"グルジョンツ","ko":"그루지옹츠","nb":"Grudziądz","nl":"Grudziądz","pt":"Grudziądz","ro":"Grudziądz","ru":"Грудзёндз","sk":"Grudziądz","sr":"Груђондз","sv":"Grudziądz","tr":"Grudziądz","uk":"Грудзьондз","zh":"格魯瓊茲"},
+"country":"PL",
+"timezone":"Europe/Warsaw",
+"population":92552,
+"names":{"local":"Grudziądz"},
+"aliases":[],
+"center":[18.74622,53.47579],
+"operators":[
+{"id":"mzk-grudziadz","name":"MZK Grudziadz"}
+],
+"lines":[
+{"id":"t2","ref":"T2","names":{"local":"Tramwaj T2"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"mzk-grudziadz","sourceIds":["osm:r10807282"]},
+{"id":"t3","ref":"T3","names":{"local":"Tram 3 - MZK Grudziądz"},"mode":"tram","status":"open","color":"#d62f3a","colorAssigned":true,"style":"solid","operatorId":"mzk-grudziadz","openingHours":"closed","sourceIds":["osm:r10807448"]}
+],
+"stations":[
+{"id":"t-n2602846826","names":{"local":"Pętla Rządz"},"altNames":[],"coord":[18.716328,53.450196],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n2602846826","coord":[18.716197,53.45011]},{"id":"t-n2602846830","coord":[18.716459,53.450282]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n2602846826","osm:n2602846830"]},
+{"id":"t-n1613584678","names":{"local":"Konstytucji 3 Maja"},"altNames":[],"coord":[18.722496,53.452925],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1613584678","coord":[18.722653,53.452951]},{"id":"t-n2602846814","coord":[18.72234,53.4529]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1613584678","osm:n2602846814"]},
+{"id":"t-n12198580180","names":{"local":"Aleja 23 Stycznia"},"altNames":[],"coord":[18.751133,53.488823],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12198580180","coord":[18.751756,53.488757]},{"id":"t-n612415380","coord":[18.750718,53.489162]},{"id":"t-n2159906646","coord":[18.750926,53.48855]}],"interchangeSec":105,"interchangeBasis":"estimated","sourceIds":["osm:n12198580180","osm:n612415380","osm:n2159906646"]},
+{"id":"t-n2602846818","names":{"local":"Południowa"},"altNames":[],"coord":[18.731136,53.453974],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n2602846818","coord":[18.731113,53.453965]},{"id":"t-n2602846822","coord":[18.73116,53.453983]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n2602846818","osm:n2602846822"]},
+{"id":"t-n2601733996","names":{"local":"Chełmińska/Południowa"},"altNames":[],"coord":[18.733804,53.453586],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n2601733996","coord":[18.734037,53.45382]},{"id":"t-n587597118","coord":[18.733572,53.453351]}],"interchangeSec":85,"interchangeBasis":"estimated","sourceIds":["osm:n2601733996","osm:n587597118"]},
+{"id":"t-n2602846803","names":{"local":"Chełmińska/Zachodnia"},"altNames":[],"coord":[18.736094,53.45584],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n2602846803","coord":[18.736117,53.455832]},{"id":"t-n2602846808","coord":[18.73607,53.455848]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n2602846803","osm:n2602846808"]},
+{"id":"t-n2602846761","names":{"local":"Chełmińska/Kraszewskiego"},"altNames":[],"coord":[18.739632,53.460149],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n2602846761","coord":[18.739511,53.459814]},{"id":"t-n2602846764","coord":[18.739753,53.460483]}],"interchangeSec":99,"interchangeBasis":"estimated","sourceIds":["osm:n2602846761","osm:n2602846764"]},
+{"id":"t-n2602846781","names":{"local":"Chełmińska/Tytoniowa"},"altNames":[],"coord":[18.743066,53.468635],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n2602846781","coord":[18.743126,53.468728]},{"id":"t-n2602846788","coord":[18.743006,53.468542]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n2602846781","osm:n2602846788"]},
+{"id":"t-n2602846751","names":{"local":"Chełmińska/Bydgoska"},"altNames":[],"coord":[18.745813,53.474879],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n2602846751","coord":[18.745651,53.474545]},{"id":"t-n2602846753","coord":[18.745975,53.475213]}],"interchangeSec":100,"interchangeBasis":"estimated","sourceIds":["osm:n2602846751","osm:n2602846753"]},
+{"id":"t-n11528819354","names":{"local":"Chełmińska/Piaskowa"},"altNames":[],"coord":[18.74758,53.47923],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n11528819354","coord":[18.747522,53.478951]},{"id":"t-n2602846774","coord":[18.747638,53.479509]}],"interchangeSec":87,"interchangeBasis":"estimated","sourceIds":["osm:n11528819354","osm:n2602846774"]},
+{"id":"t-n2601734416","names":{"local":"Chełmińska/Włodka"},"altNames":[],"coord":[18.74904,53.484794],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n2601734416","coord":[18.749134,53.485158]},{"id":"t-n587601242","coord":[18.748945,53.484431]}],"interchangeSec":104,"interchangeBasis":"estimated","sourceIds":["osm:n2601734416","osm:n587601242"]},
+{"id":"t-n1832398100","names":{"local":"Hallera/Dworcowa"},"altNames":[],"coord":[18.753839,53.483931],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1832398100","coord":[18.754095,53.483674]},{"id":"t-n2602846810","coord":[18.753584,53.484188]}],"interchangeSec":90,"interchangeBasis":"estimated","sourceIds":["osm:n1832398100","osm:n2602846810"]},
+{"id":"t-n2602846809","names":{"local":"Dworzec Kolejowy"},"altNames":[],"coord":[18.760036,53.482722],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n2602846809","coord":[18.7595,53.482713]},{"id":"t-n2602931288","coord":[18.760572,53.482731]}],"interchangeSec":95,"interchangeBasis":"estimated","sourceIds":["osm:n2602846809","osm:n2602931288"]},
+{"id":"t-n2602846754","names":{"local":"Chełmińska/Jackowskiego"},"altNames":[],"coord":[18.741211,53.464023],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n2602846754","coord":[18.741073,53.4636]},{"id":"t-n2602846757","coord":[18.74135,53.464446]}],"interchangeSec":117,"interchangeBasis":"estimated","sourceIds":["osm:n2602846754","osm:n2602846757"]},
+{"id":"t-n5000787401","names":{"local":"Pętla Tarpno"},"altNames":[],"coord":[18.770874,53.50053],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5000787401","coord":[18.771351,53.50078]},{"id":"t-n7277914404","coord":[18.770396,53.50028]}],"interchangeSec":106,"interchangeBasis":"estimated","sourceIds":["osm:n5000787401","osm:n7277914404"]},
+{"id":"t-n7278237199","names":{"local":"Legionów/Poliklinika"},"altNames":[],"coord":[18.766134,53.498884],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n7278237199","coord":[18.766571,53.499017]},{"id":"t-n7278237200","coord":[18.765697,53.498751]}],"interchangeSec":89,"interchangeBasis":"estimated","sourceIds":["osm:n7278237199","osm:n7278237200"]},
+{"id":"t-n7278237203","names":{"local":"Legionów / Biblioteka"},"altNames":[],"coord":[18.762417,53.497919],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n7278237203","coord":[18.762426,53.497901]},{"id":"t-n7278237204","coord":[18.762407,53.497938]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7278237203","osm:n7278237204"]},
+{"id":"t-n7278230807","names":{"local":"Legionów / Szkoła"},"altNames":[],"coord":[18.758088,53.496797],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n7278230807","coord":[18.758634,53.496916]},{"id":"t-n7278230808","coord":[18.757541,53.496677]}],"interchangeSec":100,"interchangeBasis":"estimated","sourceIds":["osm:n7278230807","osm:n7278230808"]},
+{"id":"t-n610018259","names":{"local":"Rynek Główny"},"altNames":[],"coord":[18.749369,53.492267],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n610018259","coord":[18.749349,53.492274]},{"id":"t-n7278330926","coord":[18.749389,53.492261]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n610018259","osm:n7278330926"]}
+],
+"services":[
+{"id":"t3.1","lineId":"t3","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12","status":"open","headsign":"Dworzec Kolejowy","sourceIds":["osm:r3407929"]},
+{"id":"t3.2","lineId":"t3","stations":"12,11,2,10,9,8,7,13,6,5,4,3,1,0","status":"open","headsign":"Rządz","sourceIds":["osm:r3409484"]},
+{"id":"t2.1","lineId":"t2","stations":"14,0,15,16,17,18,2,10,9,8,7,13,6,5,4,3,1","status":"open","headsign":"Pętla Rządz","sourceIds":["osm:r10806553"]},
+{"id":"t2.2","lineId":"t2","stations":"0,14,15,16,17,18,2,10,9,8,7,13,6,5,4,3,1","status":"open","headsign":"Pętla Tarpno","sourceIds":["osm:r10806554"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"t3":"0,1,95,516,0;1,2,590,4967,0;2,3,518,4324,0;3,4,59,191,0;4,5,71,293,0;5,6,98,537,0;6,7,146,971,0;7,8,118,719,0;8,9,93,498,0;9,10,108,629,0;10,11,177,1247,0;11,12,89,456,0;12,11,89,456,0;11,2,125,779,0;2,10,90,468,0;10,9,108,629,0;9,8,93,498,0;8,7,118,719,0;7,13,97,527,0;13,6,87,443,0;6,5,98,537,0;5,4,71,293,0;4,3,59,191,0;3,1,110,649,0;1,0,95,516,0",
+"t2":"14,0,902,7776,0;0,15,865,7439,0;15,16,68,268,0;16,17,73,312,0;17,18,129,817,0;18,2,102,574,0;2,10,90,470,0;10,9,108,629,0;9,8,93,498,0;8,7,118,719,0;7,13,97,527,0;13,6,87,443,0;6,5,98,537,0;5,4,71,293,0;4,3,59,191,0;3,1,110,649,0;0,14,902,7776,0;14,15,75,334,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","19 of 19 stations have no step-free access information.","2 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

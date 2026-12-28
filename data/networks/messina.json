@@ -1,0 +1,51 @@
+{
+"schemaVersion":2,
+"id":"messina",
+"city":{"local":"Messina","en":"Messina"},
+"country":"IT",
+"timezone":"Europe/Rome",
+"population":219948,
+"names":{"local":"Messina"},
+"aliases":[],
+"center":[15.55465,38.19044],
+"operators":[
+{"id":"atm-messina","name":"ATM Messina"}
+],
+"lines":[
+{"id":"tram-28","ref":"28","names":{"local":"Tram 28"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"atm-messina","sourceIds":["osm:r14910115"]}
+],
+"stations":[
+{"id":"t-n1746671052","names":{"local":"Bonino ZIR"},"altNames":[],"coord":[15.539931,38.16331],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1746671052","coord":[15.539917,38.163303]},{"id":"t-n1746671053","coord":[15.539944,38.163318]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1746671052","osm:n1746671053"]},
+{"id":"t-n1667166034","names":{"local":"Curvone Gazzi"},"altNames":[],"coord":[15.543188,38.167999],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1667166034","coord":[15.543335,38.16765]},{"id":"t-n1667166050","coord":[15.543041,38.168348]}],"interchangeSec":104,"interchangeBasis":"estimated","sourceIds":["osm:n1667166034","osm:n1667166050"]},
+{"id":"t-n1667166040","names":{"local":"Provinciale"},"altNames":[],"coord":[15.542552,38.170939],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1667166040","coord":[15.542509,38.170917]},{"id":"t-n1667166051","coord":[15.542594,38.170961]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1667166040","osm:n1667166051"]},
+{"id":"t-n10558401749","names":{"local":"Villa Dante"},"altNames":[],"coord":[15.545443,38.175329],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n10558401749","coord":[15.545569,38.175456]},{"id":"t-n1667166044","coord":[15.545317,38.175202]}],"interchangeSec":63,"interchangeBasis":"estimated","sourceIds":["osm:n10558401749","osm:n1667166044"]},
+{"id":"t-n1667166037","names":{"local":"Provveditorato / Don Orione"},"altNames":[],"coord":[15.548172,38.177115],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1667166037","coord":[15.548345,38.17717]},{"id":"t-n1667166046","coord":[15.547999,38.17706]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1667166037","osm:n1667166046"]},
+{"id":"t-n10558372804","names":{"local":"Trieste"},"altNames":[],"coord":[15.551132,38.180363],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n10558372804","coord":[15.551191,38.180405]},{"id":"t-n1667168451","coord":[15.551072,38.18032]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10558372804","osm:n1667168451"]},
+{"id":"t-n1667170792","names":{"local":"Camiciotti"},"altNames":[],"coord":[15.554054,38.183571],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1667170792","coord":[15.554137,38.183639]},{"id":"t-n1667170793","coord":[15.553972,38.183502]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1667170792","osm:n1667170793"]},
+{"id":"t-n1667171921","names":{"local":"Cairoli"},"altNames":[],"coord":[15.555805,38.185492],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n1667171921","coord":[15.55586,38.185529],"wheelchair":"yes"},{"id":"t-n1667171922","coord":[15.555751,38.185455],"wheelchair":"yes"}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1667171921","osm:n1667171922"]},
+{"id":"t-n1667174268","names":{"local":"Repubblica"},"altNames":[],"coord":[15.560071,38.185356],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1667174268","coord":[15.560134,38.185318]},{"id":"t-n1667174269","coord":[15.560008,38.185395]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1667174268","osm:n1667174269"]},
+{"id":"t-n1663128408","names":{"local":"Dogana / Palazzo Reale"},"altNames":[],"coord":[15.557566,38.189306],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n1663128408","coord":[15.557461,38.189442],"wheelchair":"yes"},{"id":"t-n1667175857","coord":[15.557671,38.18917],"wheelchair":"yes"}],"interchangeSec":62,"interchangeBasis":"estimated","sourceIds":["osm:n1663128408","osm:n1667175857"]},
+{"id":"t-n1667177600","names":{"local":"Municipio"},"altNames":[],"coord":[15.557312,38.193668],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1667177600","coord":[15.557284,38.193669]},{"id":"t-n1667177602","coord":[15.55734,38.193667]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1667177600","osm:n1667177602"]},
+{"id":"t-n1667180302","names":{"local":"Canottieri / Boccetta"},"altNames":[],"coord":[15.557733,38.197533],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n1667180302","coord":[15.557685,38.19739]},{"id":"t-n1667180303","coord":[15.55778,38.197676],"wheelchair":"yes"}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1667180302","osm:n1667180303"]},
+{"id":"t-n1667194013","names":{"local":"Alighieri"},"altNames":[],"coord":[15.558893,38.200969],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n1667194013","coord":[15.559023,38.20112],"wheelchair":"yes"},{"id":"t-n1667194037","coord":[15.558764,38.200819],"wheelchair":"yes"}],"interchangeSec":67,"interchangeBasis":"estimated","sourceIds":["osm:n1667194013","osm:n1667194037"]},
+{"id":"t-n1667194043","names":{"local":"Trapani"},"altNames":[],"coord":[15.560586,38.20473],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n1667194043","coord":[15.56051,38.20456],"wheelchair":"yes"},{"id":"t-n1667194048","coord":[15.560663,38.204901],"wheelchair":"yes"}],"interchangeSec":67,"interchangeBasis":"estimated","sourceIds":["osm:n1667194043","osm:n1667194048"]},
+{"id":"t-n1667194030","names":{"local":"San Francesco"},"altNames":[],"coord":[15.561055,38.208772],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n1667194030","coord":[15.561048,38.208966],"wheelchair":"yes"},{"id":"t-n1667194052","coord":[15.561062,38.208578],"wheelchair":"yes"}],"interchangeSec":69,"interchangeBasis":"estimated","sourceIds":["osm:n1667194030","osm:n1667194052"]},
+{"id":"t-n1667198418","names":{"local":"Brasile / Imbarchi Caronte"},"altNames":[],"coord":[15.561401,38.211392],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n1667198418","coord":[15.56151,38.211564],"wheelchair":"yes"},{"id":"t-n1667198425","coord":[15.561291,38.211219],"wheelchair":"yes"}],"interchangeSec":69,"interchangeBasis":"estimated","sourceIds":["osm:n1667198418","osm:n1667198425"]},
+{"id":"t-n1425619888","names":{"local":"Ringo"},"altNames":[],"coord":[15.563153,38.214849],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n1425619888","coord":[15.563019,38.214688],"wheelchair":"yes"},{"id":"t-n1667202530","coord":[15.563287,38.215009],"wheelchair":"yes"}],"interchangeSec":69,"interchangeBasis":"estimated","sourceIds":["osm:n1425619888","osm:n1667202530"]},
+{"id":"t-n10553289062","names":{"local":"Annunziata / Museo"},"altNames":[],"coord":[15.565709,38.217169],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n10553289062","coord":[15.56572,38.21716],"wheelchair":"yes"},{"id":"t-n1754897138","coord":[15.565698,38.217178],"wheelchair":"yes"}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10553289062","osm:n1754897138"]}
+],
+"services":[
+{"id":"tram-28.1","lineId":"tram-28","stations":"17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2,1,0","status":"open","headsign":"Bonino ZIR","sourceIds":["osm:r2176406"]},
+{"id":"tram-28.2","lineId":"tram-28","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17","status":"open","headsign":"Annunziata","sourceIds":["osm:r2176407"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"tram-28":"17,16,77,354,0;16,15,84,414,0;15,14,71,299,0;14,13,89,457,0;13,12,88,446,0;12,11,83,401,0;11,10,86,431,0;10,9,94,500,0;9,8,106,611,0;8,7,95,510,0;7,6,67,263,0;6,5,87,439,0;5,4,87,445,0;4,3,77,355,0;3,2,103,584,0;2,1,88,446,0;1,0,106,610,0;0,1,106,610,0;1,2,88,446,0;2,3,103,584,0;3,4,77,355,0;4,5,87,445,0;5,6,87,439,0;6,7,67,263,0;7,8,95,510,0;8,9,106,611,0;9,10,94,500,0;10,11,86,431,0;11,12,83,401,0;12,13,88,446,0;13,14,89,457,0;14,15,71,299,0;15,16,84,414,0;16,17,77,354,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","9 of 18 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

@@ -1,0 +1,39 @@
+{
+"schemaVersion":2,
+"id":"bendigo",
+"city":{"local":"Bendigo","en":"Bendigo","es":"Bendigo","tr":"Bendigo","ru":"Бендиго","ar":"بنديجو","de":"Bendigo","cs":"Bendigo","da":"Bendigo","fi":"Bendigo","fr":"Bendigo","it":"Bendigo","nb":"Bendigo","nl":"Bendigo","pl":"Bendigo","pt":"Bendigo","sk":"Bendigo","sv":"Bendigo","bg":"Бендиго","el":"Μπέντιγκο","fa":"بندیگو","he":"בנדיגו","hu":"Bendigo","ja":"ベンディゴ","ko":"벤디고","sr":"Бендиго","uk":"Бендіґо","zh":"本迪戈"},
+"country":"AU",
+"timezone":"Australia/Melbourne",
+"population":103034,
+"names":{"local":"Bendigo"},
+"aliases":[],
+"center":[144.28454,-36.75236],
+"operators":[
+{"id":"bendigo-tramways","name":"Bendigo Tramways"}
+],
+"lines":[
+{"id":"bendigo-tramways","ref":"Bendigo Tramways","names":{"local":"Bendigo Tramways"},"mode":"tram","status":"open","color":"#c3ac76","style":"solid","operatorId":"bendigo-tramways","heritage":true,"sourceIds":["osm:r13730550"]}
+],
+"stations":[
+{"id":"t-n2696243437","names":{"local":"Central Deborah Gold Mine"},"altNames":[],"coord":[144.269947,-36.765255],"status":"open","code":"1","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n2696243437"]},
+{"id":"t-n7448637741","names":{"local":"Charing Cross"},"altNames":[],"coord":[144.278787,-36.759408],"status":"open","code":"2","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q5074361","sourceIds":["osm:n7448637741"]},
+{"id":"t-n9357220021","names":{"local":"Bendigo Tramways Depot and Workshop"},"altNames":[],"coord":[144.288936,-36.754128],"status":"open","code":"3","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n9357220021"]},
+{"id":"t-n7448637771","names":{"local":"Lake Weeroona"},"altNames":[],"coord":[144.289534,-36.748912],"status":"open","code":"4","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q113613107","sourceIds":["osm:n7448637771"]},
+{"id":"t-n1897856686","names":{"local":"Tysons Reef"},"altNames":[],"coord":[144.288883,-36.745799],"status":"open","code":"5","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q113613118","sourceIds":["osm:n1897856686"]},
+{"id":"t-n7448637750","names":{"local":"Joss House"},"altNames":[],"coord":[144.291132,-36.740686],"status":"open","code":"6","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q16927364","sourceIds":["osm:n7448637750"]}
+],
+"services":[
+{"id":"bendigo-tramways.1","lineId":"bendigo-tramways","stations":"0,1,2,3,4,5","status":"open","headsign":"Joss House","sourceIds":["osm:r13730548"]},
+{"id":"bendigo-tramways.2","lineId":"bendigo-tramways","stations":"5,4,3,1,0","status":"open","headsign":"Central Deborah Gold Mine","sourceIds":["osm:r13730549"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"bendigo-tramways":"0,1,166,1149,0;1,2,172,1206,0;2,3,124,771,0;3,4,83,405,0;4,5,113,671,0;5,4,113,671,0;4,3,83,405,0;3,1,222,1656,0;1,0,166,1149,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","6 of 6 stations have no step-free access information."],"updated":"2026-12-25"}
+}

@@ -1,0 +1,46 @@
+{
+"schemaVersion":2,
+"id":"navapolack",
+"city":{"local":"Novopolotsk","hr":"Navapolack","hu":"Navapolack","it":"Navapolack","ja":"ナヴァポラツク","ko":"나바폴라츠크","nb":"Navapolatsk","nl":"Navapolatsk","pt":"Navapolatsk","ro":"Navapolack","sr":"Наваполацк","sv":"Navapolatsk","tr":"Navapolatsk","zh":"新波洛茨克","da":"Navapolack","kk":"Новополоцк","ru":"Новополоцк","en":"Navapolack","pl":"Nowopołock","uk":"Новополоцьк","ar":"نوفوبولوتسك","bg":"Новополоцк","cs":"Navapolack","de":"Nawapolazk","el":"Ναβαπόλατσκ","es":"Navapolatsk","fa":"نوواپالوتسک","fi":"Navapolatsk","fr":"Navapolatsk","he":"נבפולצק"},
+"country":"BY",
+"timezone":"Europe/Minsk",
+"population":95370,
+"names":{"local":"Navapolack"},
+"aliases":[],
+"center":[28.6173,55.52002],
+"operators":[
+{"id":"op-1","name":"НТКУП \"Трамвайный парк\""}
+],
+"lines":[
+{"id":"tram-1","ref":"1","names":{"local":"Трамвай №1"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"op-1","sourceIds":["osm:r9934001"]}
+],
+"stations":[
+{"id":"t-n2516143028","names":{"local":"Нітрон","ru":"Нитрон","latin":"Nitron"},"altNames":[],"coord":[28.59239,55.503394],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n2516143028","coord":[28.592369,55.503386]},{"id":"t-n3099165665","coord":[28.59241,55.503403]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n2516143028","osm:n3099165665"]},
+{"id":"t-n3099164351","names":{"local":"Палімір","ru":"Полимир","latin":"Palimir"},"altNames":[],"coord":[28.585376,55.508718],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3099164351","coord":[28.585357,55.508709]},{"id":"t-n3099164352","coord":[28.585395,55.508727]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3099164351","osm:n3099164352"]},
+{"id":"t-n1116722216","names":{"local":"Заводакіраўніцтва","en":"Zavodoupravlenie","ru":"Заводоуправление"},"altNames":[],"coord":[28.581316,55.511793],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1116722216","coord":[28.581291,55.511784]},{"id":"t-n3099164346","coord":[28.581341,55.511802]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1116722216","osm:n3099164346"]},
+{"id":"t-n3099164344","names":{"local":"Завод КПД","en":"Zavod KPD"},"altNames":[],"coord":[28.588403,55.515108],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3099164344","coord":[28.588247,55.515042]},{"id":"t-n3099164345","coord":[28.58856,55.515174]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3099164344","osm:n3099164345"]},
+{"id":"t-n6614510891","names":{"local":"ЖБВ","ru":"ЖБИ","latin":"ŽBV"},"altNames":[],"coord":[28.593312,55.51671],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n6614510891","coord":[28.593301,55.516723]},{"id":"t-n6614510892","coord":[28.593324,55.516697]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6614510891","osm:n6614510892"]},
+{"id":"t-n3099164341","names":{"local":"Спецаўтабаза","ru":"Спецавтобаза","latin":"Spiecaŭtabaza"},"altNames":[],"coord":[28.594951,55.523964],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3099164341","coord":[28.594926,55.523958]},{"id":"t-n3099164342","coord":[28.594976,55.523969]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3099164341","osm:n3099164342"]},
+{"id":"t-n3099164349","names":{"local":"Падстанцыя","ru":"Подстанция","latin":"Padstancyja"},"altNames":[],"coord":[28.597618,55.526804],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3099164349","coord":[28.597624,55.526794]},{"id":"t-n3099164350","coord":[28.597612,55.526814]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3099164349","osm:n3099164350"]},
+{"id":"t-n3099164354","names":{"local":"Трамвайны парк","ru":"Трамвайный парк","latin":"Tramvajny park"},"altNames":[],"coord":[28.611604,55.528887],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3099164354","coord":[28.611173,55.528836]},{"id":"t-n3099164355","coord":[28.612035,55.528939]}],"interchangeSec":80,"interchangeBasis":"estimated","sourceIds":["osm:n3099164354","osm:n3099164355"]},
+{"id":"t-n1797961499","names":{"local":"Аўтавакзал","ru":"Автовокзал","latin":"Aŭtavakzal"},"altNames":[],"coord":[28.641259,55.532037],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1797961499","coord":[28.641242,55.532025]},{"id":"t-n3099164343","coord":[28.641276,55.532048]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1797961499","osm:n3099164343"]},
+{"id":"t-n1797961514","names":{"local":"Універсітэт","ru":"Университет","latin":"Univiersitet"},"altNames":[],"coord":[28.648218,55.529563],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1797961514","coord":[28.648204,55.529552]},{"id":"t-n3099164356","coord":[28.648233,55.529574]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1797961514","osm:n3099164356"]},
+{"id":"t-n1797961498","names":{"local":"Камсамольская","ru":"Комсомольская","latin":"Kamsamolskaja"},"altNames":[],"coord":[28.658564,55.524517],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1797961498","coord":[28.658544,55.524503]},{"id":"t-n3099164348","coord":[28.658584,55.524531]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1797961498","osm:n3099164348"]},
+{"id":"t-n1797961519","names":{"local":"Школа №7","latin":"Škola №7"},"altNames":[],"coord":[28.663787,55.521331],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1797961519","coord":[28.663805,55.521343]},{"id":"t-n3099164357","coord":[28.663769,55.521318]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1797961519","osm:n3099164357"]},
+{"id":"t-n1332081755","names":{"local":"Вымяральнік","ru":"Измеритель","latin":"Vymiaralnik"},"altNames":[],"coord":[28.668118,55.517468],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1332081755","coord":[28.668299,55.517356]},{"id":"t-n3099164347","coord":[28.667937,55.517581]}],"interchangeSec":61,"interchangeBasis":"estimated","sourceIds":["osm:n1332081755","osm:n3099164347"]}
+],
+"services":[
+{"id":"tram-1.1","lineId":"tram-1","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12","status":"open","headsign":"Вымяральнік","sourceIds":["osm:r9933999"]},
+{"id":"tram-1.2","lineId":"tram-1","stations":"12,11,10,9,8,7,6,5,4,3,2,1,0","status":"open","headsign":"Нітрон","sourceIds":["osm:r9934000"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"tram-1":"0,1,120,738,0;1,2,85,427,0;2,3,109,635,0;3,4,78,357,0;4,5,145,960,0;5,6,91,473,0;6,7,139,913,0;7,8,279,2171,0;8,9,96,518,0;9,10,134,863,0;10,11,92,483,0;11,12,96,526,0;12,11,96,526,0;11,10,92,483,0;10,9,134,863,0;9,8,96,518,0;8,7,279,2171,0;7,6,139,913,0;6,5,91,473,0;5,4,145,960,0;4,3,78,357,0;3,2,109,635,0;2,1,85,427,0;1,0,120,738,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","13 of 13 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

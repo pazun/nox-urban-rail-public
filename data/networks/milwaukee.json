@@ -1,0 +1,49 @@
+{
+"schemaVersion":2,
+"id":"milwaukee",
+"city":{"local":"Milwaukee","en":"Milwaukee","ru":"Милуоки","de":"Milwaukee","fa":"میلواکی","fi":"Milwaukee","fr":"Milwaukee","hu":"Milwaukee","it":"Milwaukee","pl":"Milwaukee","sr":"Милвоки","sv":"Milwaukee","bg":"Милуоки","ja":"ミルウォーキー","es":"Milwaukee","nl":"Milwaukee","ar":"ميلواكي","cs":"Milwaukee","da":"Milwaukee","el":"Μιλγουόκι","he":"מילווקי","hr":"Milwaukee","kk":"Милуоки","ko":"밀워키","nb":"Milwaukee","pt":"Milwaukee","ro":"Milwaukee","sk":"Milwaukee","tr":"Milwaukee","uk":"Мілвокі","zh":"密尔沃基"},
+"country":"US",
+"timezone":"America/Chicago",
+"population":563531,
+"names":{"local":"Milwaukee"},
+"aliases":[],
+"center":[-87.90535,43.04065],
+"operators":[
+{"id":"transdev","name":"Transdev"}
+],
+"lines":[
+{"id":"l","ref":"L","names":{"local":"L-Line"},"mode":"tram","status":"open","color":"#f3d9a6","style":"solid","operatorId":"transdev","sourceIds":["osm:r8400989"]},
+{"id":"m","ref":"M","names":{"local":"The Hop M-Line"},"mode":"tram","status":"open","color":"#1d5fb4","style":"solid","operatorId":"transdev","sourceIds":["osm:r12331275"]}
+],
+"stations":[
+{"id":"t-n6037455149","names":{"local":"Intermodal Station"},"altNames":[],"coord":[-87.916151,43.035193],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6037455149"]},
+{"id":"t-n5731029603","names":{"local":"Saint Paul at Plankinton"},"altNames":[],"coord":[-87.911748,43.034703],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5731029603","coord":[-87.911794,43.034764]},{"id":"t-n6037452006","coord":[-87.911702,43.034642]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5731029603","osm:n6037452006"]},
+{"id":"t-n5647778296","names":{"local":"Historic Third Ward"},"altNames":[],"coord":[-87.907666,43.035056],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5647778296","coord":[-87.908473,43.035027]},{"id":"t-n5647778298","coord":[-87.906858,43.035085]}],"interchangeSec":149,"interchangeBasis":"estimated","sourceIds":["osm:n5647778296","osm:n5647778298"]},
+{"id":"t-n5731029567","names":{"local":"Wisconsin Avenue"},"altNames":[],"coord":[-87.907136,43.03839],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5731029567","coord":[-87.907798,43.038314]},{"id":"t-n5731288368","coord":[-87.906473,43.038466]}],"interchangeSec":129,"interchangeBasis":"estimated","sourceIds":["osm:n5731029567","osm:n5731288368"]},
+{"id":"t-n5731138566","names":{"local":"City Hall"},"altNames":[],"coord":[-87.907494,43.041512],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5731138566","coord":[-87.908136,43.041418]},{"id":"t-n5731288335","coord":[-87.906851,43.041607]}],"interchangeSec":127,"interchangeBasis":"estimated","sourceIds":["osm:n5731138566","osm:n5731288335"]},
+{"id":"t-n5731288007","names":{"local":"Cathedral Square"},"altNames":[],"coord":[-87.905111,43.042593],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5731288007","coord":[-87.904988,43.04257]},{"id":"t-n5737845117","coord":[-87.905234,43.042616]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5731288007","osm:n5737845117"]},
+{"id":"t-n5731330912","names":{"local":"Jackson at Juneau"},"altNames":[],"coord":[-87.904765,43.045773],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5731330912","coord":[-87.904793,43.045355]},{"id":"t-n6037478937","coord":[-87.904738,43.046191]}],"interchangeSec":115,"interchangeBasis":"estimated","sourceIds":["osm:n5731330912","osm:n6037478937"]},
+{"id":"t-n5731330891","names":{"local":"Ogden/Jackson"},"altNames":[],"coord":[-87.904269,43.047906],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5731330891","coord":[-87.904791,43.047665]},{"id":"t-n6037480194","coord":[-87.903748,43.048147]}],"interchangeSec":121,"interchangeBasis":"estimated","sourceIds":["osm:n5731330891","osm:n6037480194"]},
+{"id":"t-n5731330877","names":{"local":"Ogden at Astor"},"altNames":[],"coord":[-87.900003,43.048135],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5731330877","coord":[-87.900126,43.048154]},{"id":"t-n5731330878","coord":[-87.89988,43.048116]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5731330877","osm:n5731330878"]},
+{"id":"t-n5731330865","names":{"local":"Burns Commons"},"altNames":[],"coord":[-87.896216,43.04784],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5731330865"]},
+{"id":"t-n8433004589","names":{"local":"Clybourn & Jefferson"},"altNames":[],"coord":[-87.904725,43.036425],"status":"open","opened":"2023-10-29","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8433004589"]},
+{"id":"t-n8433004588","names":{"local":"Michigan & Jackson"},"altNames":[],"coord":[-87.904338,43.037665],"status":"open","opened":"2023-10-29","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8433004588"]},
+{"id":"t-n4967157504","names":{"local":"Lakefront"},"altNames":[],"coord":[-87.899921,43.0372],"status":"open","opened":"2024-04-11","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4967157504"]}
+],
+"services":[
+{"id":"l.1","lineId":"l","stations":"10,3,4,3,2,11,12","status":"open","headsign":"Lakefront","sourceIds":["osm:r8400989"]},
+{"id":"m.1","lineId":"m","stations":"0,1,2,3,4,5,6,7,8,9","status":"open","headsign":"Burns Commons","sourceIds":["osm:r8400990"]},
+{"id":"m.2","lineId":"m","stations":"9,8,7,6,5,4,3,2,1,0","status":"open","headsign":"Intermodal Station","sourceIds":["osm:r12331264"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"l":"10,3,76,346,0;3,4,77,348,0;4,3,77,348,0;3,2,78,359,0;2,11,96,518,0;11,12,85,421,0",
+"m":"0,1,83,407,0;1,2,75,334,0;2,3,80,374,0;3,4,77,348,0;4,5,64,238,0;5,6,81,388,0;6,7,71,293,0;7,8,76,346,0;8,9,73,315,0;9,8,73,315,0;8,7,76,346,0;7,6,71,293,0;6,5,81,388,0;5,4,64,238,0;4,3,77,348,0;3,2,80,374,0;2,1,75,334,0;1,0,83,407,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","1 line(s) are mapped in one direction only.","13 of 13 stations have no step-free access information."],"updated":"2026-12-25"}
+}

@@ -1,0 +1,46 @@
+{
+"schemaVersion":2,
+"id":"spring-valley",
+"city":{"local":"Spring Valley","en":"Spring Valley","fr":"Spring Valley","ru":"Спринг-Валли","ar":"سبرينغ فالي","de":"Spring Valley","es":"Spring Valley","fa":"اسپرینگ ولی","it":"Spring Valley","nl":"Spring Valley","pl":"Spring Valley","pt":"Spring Valley","sr":"Спринг Вали","uk":"Спрінг-Веллі","zh":"斯普林瓦利","ja":"スプリングバレー","sv":"Spring Valley","tr":"Spring Valley","ko":"스프링밸리"},
+"country":"US",
+"timezone":"America/Los_Angeles",
+"population":178395,
+"names":{"local":"Spring Valley"},
+"aliases":[],
+"center":[-115.17406,36.09663],
+"operators":[
+{"id":"mgm-resorts-international","name":"MGM Resorts International"}
+],
+"lines":[
+{"id":"mandalay-bay-tram","ref":"Mandalay Bay Tram","names":{"local":"Mandalay Bay Tram"},"mode":"light_rail","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"mgm-resorts-international","openingHours":"10:00-24:00","sourceIds":["osm:r21323686"]},
+{"id":"mandalay-bay-tram-express","ref":"Mandalay Bay Tram Expres","names":{"local":"Mandalay Bay Tram Express"},"mode":"light_rail","status":"open","color":"#d62f3a","colorAssigned":true,"style":"solid","operatorId":"mgm-resorts-international","openingHours":"10:00-24:00","sourceIds":["osm:r21323689"]}
+],
+"stations":[
+{"id":"t-n2498968510","names":{"local":"Excalibur North Express"},"altNames":[],"coord":[-115.173484,36.099907],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n2498968510"]},
+{"id":"t-n2498968513","names":{"local":"Mandalay Bay Express"},"altNames":[],"coord":[-115.17466,36.093035],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n2498968513"]},
+{"id":"t-n11896926640","names":{"local":"Excalibur North"},"altNames":[],"coord":[-115.173565,36.099939],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11896926640"]},
+{"id":"t-n2498968509","names":{"local":"Excalibur Main"},"altNames":[],"coord":[-115.174222,36.098359],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n2498968509"]},
+{"id":"t-n2498968511","names":{"local":"Luxor"},"altNames":[],"coord":[-115.17371,36.095478],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n2498968511"]},
+{"id":"t-n2498968514","names":{"local":"Mandalay Bay"},"altNames":[],"coord":[-115.174736,36.093085],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n2498968514"]}
+],
+"services":[
+{"id":"mandalay-bay-tram-express.1","lineId":"mandalay-bay-tram-express","stations":"0,1","status":"open","headsign":"Mandalay Bay Express","sourceIds":["osm:r17583058"]},
+{"id":"mandalay-bay-tram-express.2","lineId":"mandalay-bay-tram-express","stations":"1,0","status":"open","headsign":"Excalibur North Express","sourceIds":["osm:r17583060"]},
+{"id":"mandalay-bay-tram.1","lineId":"mandalay-bay-tram","stations":"2,3,4,5","status":"open","headsign":"Mandalay Bay","sourceIds":["osm:r17583059"]},
+{"id":"mandalay-bay-tram.2","lineId":"mandalay-bay-tram","stations":"5,4,3,2","status":"open","headsign":"Excalibur North","sourceIds":["osm:r17583061"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"mandalay-bay-tram-express":"0,1,117,808,0;1,0,117,808,0",
+"mandalay-bay-tram":"2,3,75,188,0;3,4,87,326,0;4,5,84,294,0;5,4,84,294,0;4,3,87,326,0;3,2,75,188,0"
+}},
+"transfers":[
+{"from":"t-n2498968513","to":"t-n2498968514","seconds":180,"meters":9,"basis":"estimated","kind":"street","evidence":"inferred","wheelchair":"unknown"},
+{"from":"t-n11896926640","to":"t-n2498968510","seconds":180,"meters":8,"basis":"estimated","kind":"street","evidence":"inferred","wheelchair":"unknown"}
+],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","5 of 6 stations have no step-free access information.","2 line(s) have no operator colour in the source; Nox Urban Rail assigned one.","2 walking transfer(s) are inferred from names and distance, not mapped."],"updated":"2026-12-25"}
+}

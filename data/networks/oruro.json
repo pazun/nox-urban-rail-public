@@ -1,0 +1,41 @@
+{
+"schemaVersion":2,
+"id":"oruro",
+"city":{"local":"Oruro","bg":"Оруро","da":"Oruro","de":"Oruro","el":"Ορούρο","fr":"Oruro","nb":"Oruro","nl":"Oruro","pl":"Oruro","pt":"Oruro","ro":"Oruro","ru":"Оруро","sr":"Оруро","sv":"Oruro","uk":"Оруро","cs":"Oruro","en":"Oruro","es":"Oruro","fi":"Oruro","it":"Oruro","sk":"Oruro","he":"אורורו","ar":"أورورو","fa":"اورورو","hu":"Oruro","ja":"オルロ","ko":"오루로","tr":"Oruro","zh":"奥鲁罗"},
+"country":"BO",
+"timezone":"America/La_Paz",
+"population":208684,
+"names":{"local":"Oruro"},
+"aliases":[],
+"center":[-67.11112,-17.95136],
+"operators":[
+{"id":"fca","name":"FCA"}
+],
+"lines":[
+{"id":"tren-urbano-qamaqi-san-pedro-ex-metabol","ref":"Tren Urbano Qamaqi: San ","names":{"local":"Tren Urbano Qamaqi: San Pedro - Ex-METABOL"},"mode":"commuter","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"fca","openingHours":"Mo-Su 08:15-18:50","sourceIds":["osm:r9994215"]}
+],
+"stations":[
+{"id":"r-n6765436507","names":{"local":"Circunvalación"},"altNames":[],"coord":[-67.106914,-17.986516],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n6765436507"]},
+{"id":"r-n1674592912","names":{"local":"Oruro"},"altNames":[],"coord":[-67.11002,-17.97417],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"r-n1674592912","ref":"2","coord":[-67.11002,-17.97417],"wheelchair":"yes"}],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n1674592912"]},
+{"id":"r-n6765430007","names":{"local":"Jacha Flores"},"altNames":[],"coord":[-67.105882,-17.961175],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n6765430007"]},
+{"id":"r-n6767917154","names":{"local":"Beni"},"altNames":[],"coord":[-67.105542,-17.951871],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n6767917154"]},
+{"id":"r-n6765375492","names":{"local":"Avenida al Valle"},"altNames":[],"coord":[-67.108088,-17.946649],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n6765375492"]},
+{"id":"r-n6765375489","names":{"local":"YPFB"},"altNames":[],"coord":[-67.112699,-17.937145],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n6765375489"]},
+{"id":"r-n6765375487","names":{"local":"Casco del Minero"},"altNames":[],"coord":[-67.118878,-17.927546],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n6765375487"]},
+{"id":"r-n6717510521","names":{"local":"San Pedro"},"altNames":[],"coord":[-67.120943,-17.925799],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n6717510521"]}
+],
+"services":[
+{"id":"tren-urbano-qamaqi-san-pedro-ex-metabol.1","lineId":"tren-urbano-qamaqi-san-pedro-ex-metabol","stations":"0,1,2,3,4,5,6,7","status":"open","headsign":"San Pedro","platforms":["","2","","","","","",""],"sourceIds":["osm:r9931946"]},
+{"id":"tren-urbano-qamaqi-san-pedro-ex-metabol.2","lineId":"tren-urbano-qamaqi-san-pedro-ex-metabol","stations":"7,6,5,4,3,2,1,0","status":"open","headsign":"Ex-METABOL","platforms":["","","","","","","1",""],"sourceIds":["osm:r9993924"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"tren-urbano-qamaqi-san-pedro-ex-metabol":"0,1,145,1437,0;1,2,148,1518,0;2,3,128,1079,0;3,4,108,640,0;4,5,132,1164,0;5,6,137,1266,0;6,7,89,292,0;7,6,89,292,0;6,5,137,1266,0;5,4,132,1164,0;4,3,108,640,0;3,2,128,1079,0;2,1,148,1518,0;1,0,145,1437,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","7 of 8 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

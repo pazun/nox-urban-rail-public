@@ -1,0 +1,16 @@
+line,line_name,color,station,name_en,lat,lon,minutes,wheelchair
+A,Linka A,#2b8a3e,Letiště,Airport,50.1010,14.2800,4,yes
+A,,,Zahrady,Gardens,50.0990,14.3200,3,yes
+A,,,Univerzita,University,50.0950,14.3600,2,no
+A,,,Hlavní náměstí,Main Square,50.0880,14.4000,2,yes
+A,,,Divadlo,Theatre,50.0830,14.4300,3,
+A,,,Východ,East Terminal,50.0800,14.4700,,yes
+B,Linka B,#e8590c,Sever,North,50.1400,14.4100,3,yes
+B,,,Nemocnice,Hospital,50.1150,14.4050,3,yes
+B,,,Hlavní náměstí,Main Square,50.0880,14.4000,2,yes
+B,,,Řeka,Riverside,50.0700,14.3950,3,no
+B,,,Jih,South,50.0400,14.3900,,yes
+C,Linka C,#7048e8,Univerzita,University,50.0950,14.3600,3,no
+C,,,Nemocnice,Hospital,50.1150,14.4050,4,yes
+C,,,Stadion,Stadium,50.1100,14.4500,3,
+C,,,Východ,East Terminal,50.0800,14.4700,,yes

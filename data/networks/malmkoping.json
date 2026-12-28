@@ -1,0 +1,41 @@
+{
+"schemaVersion":2,
+"id":"malmkoping",
+"city":{"local":"Malmköping","bg":"Малмшьопинг","da":"Malmköping","de":"Malmköping","en":"Malmköping","fi":"Malmköping","fr":"Malmköping","it":"Malmköping","ja":"マルムショーピング","nb":"Malmköping","nl":"Malmköping","pl":"Malmköping","pt":"Malmköping","sv":"Malmköping"},
+"country":"SE",
+"timezone":"Europe/Stockholm",
+"population":2106,
+"names":{"local":"Malmköping"},
+"aliases":[],
+"center":[16.73456,59.14243],
+"operators":[
+{"id":"malmkopings-museisparvag","name":"Malmköpings Museispårväg"}
+],
+"lines":[
+{"id":"malmkopings-museisparvag","ref":"Malmköpings Museispårväg","names":{"local":"Malmköpings Museispårväg"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"malmkopings-museisparvag","loop":true,"sourceIds":["osm:r9060414"]}
+],
+"stations":[
+{"id":"t-n11063720702","names":{"local":"Malmköping"},"altNames":[],"coord":[16.737182,59.133195],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11063720702"]},
+{"id":"t-n3928061090","names":{"local":"Signalgränd"},"altNames":[],"coord":[16.737178,59.134264],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3928061090"]},
+{"id":"t-n753984024","names":{"local":"Uplandskubben"},"altNames":[],"coord":[16.737327,59.135645],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n753984024"]},
+{"id":"t-n11067789754","names":{"local":"Trumslagarskogen"},"altNames":[],"coord":[16.735679,59.139337],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n11067789754","coord":[16.735708,59.139227]},{"id":"t-n3907977346","coord":[16.735651,59.139447]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11067789754","osm:n3907977346"]},
+{"id":"t-n1005346141","names":{"local":"Malmakvarn"},"altNames":[],"coord":[16.734717,59.140833],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1005346141","coord":[16.734671,59.140903]},{"id":"t-n2959282020","coord":[16.734764,59.140764]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1005346141","osm:n2959282020"]},
+{"id":"t-n3909273541","names":{"local":"Udden"},"altNames":[],"coord":[16.732455,59.145202],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3909273541"]},
+{"id":"t-n1005346117","names":{"local":"Östersjön"},"altNames":[],"coord":[16.732458,59.146721],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1005346117","coord":[16.732413,59.146742]},{"id":"t-n11063720659","coord":[16.732503,59.146699]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1005346117","osm:n11063720659"]},
+{"id":"t-n3907977351","names":{"local":"Hosjö gård"},"altNames":[],"coord":[16.73161,59.151911],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3907977351"]},
+{"id":"t-n1005346119","names":{"local":"Hosjö"},"altNames":[],"coord":[16.732435,59.15473],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1005346119"]}
+],
+"services":[
+{"id":"malmkopings-museisparvag.1","lineId":"malmkopings-museisparvag","stations":"0,1,2,3,4,5,6,7,8,7,6,5,4,3,0","status":"open","headsign":"Malmköping","sourceIds":["osm:r9060414"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"malmkopings-museisparvag":"0,1,51,119,0;1,2,55,154,0;2,3,85,424,0;3,4,57,175,0;4,5,95,513,0;5,6,57,169,0;6,7,104,591,0;7,8,74,326,0;8,7,74,326,0;7,6,104,591,0;6,5,57,169,0;5,4,95,513,0;4,3,57,175,0;3,0,115,697,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","9 of 9 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

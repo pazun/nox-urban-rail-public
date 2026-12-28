@@ -1,0 +1,48 @@
+{
+"schemaVersion":2,
+"id":"potenza",
+"city":{"local":"Potenza","en":"Potenza"},
+"country":"IT",
+"timezone":"Europe/Rome",
+"population":56433,
+"names":{"local":"Potenza"},
+"aliases":[],
+"center":[15.7956,40.66711],
+"operators":[
+{"id":"fal","name":"FAL"}
+],
+"lines":[
+{"id":"fal","ref":"FAL","names":{"local":"Potenza Inferiore Scalo <> Avigliano Città"},"mode":"light_rail","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"fal","sourceIds":["osm:r21310236","osm:r22971922"]}
+],
+"stations":[
+{"id":"t-n767880076","names":{"local":"Avigliano Città"},"altNames":[],"coord":[15.722372,40.730751],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q3968940","sourceIds":["osm:n767880076"]},
+{"id":"t-n767880327","names":{"local":"Moccaro"},"altNames":[],"coord":[15.758361,40.737078],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q3970154","sourceIds":["osm:n767880327"]},
+{"id":"t-n767880404","names":{"local":"Avigliano Lucania"},"altNames":[],"coord":[15.785171,40.714972],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n767880404"]},
+{"id":"t-n10930301145","names":{"local":"P.M. Tiera"},"altNames":[],"coord":[15.820353,40.68698],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10930301145"]},
+{"id":"t-n747196376","names":{"local":"Potenza Macchia Romana"},"altNames":[],"coord":[15.80245,40.65186],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n747196376"]},
+{"id":"t-n747196271","names":{"local":"Potenza Santa Maria"},"altNames":[],"coord":[15.80102,40.64558],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n747196271"]},
+{"id":"t-n1732061561","names":{"local":"Potenza Rione Mancusi"},"altNames":[],"coord":[15.803394,40.641491],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q3970587","sourceIds":["osm:n1732061561"]},
+{"id":"t-n14471921171","names":{"local":"Potenza Città"},"altNames":[],"coord":[15.809774,40.638561],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n14471921171","coord":[15.809779,40.638554]},{"id":"t-n747196180","coord":[15.80977,40.638569]}],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q3970582","sourceIds":["osm:n14471921171","osm:n747196180"]},
+{"id":"t-n747196279","names":{"local":"Potenza San Rocco"},"altNames":[],"coord":[15.813716,40.641379],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q3970588","sourceIds":["osm:n747196279"]},
+{"id":"t-n747196075","names":{"local":"Potenza Inferiore"},"altNames":[],"coord":[15.806632,40.630125],"status":"open","wheelchair":"limited","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q3970583","sourceIds":["osm:n747196075"]},
+{"id":"t-n747196336","names":{"local":"Potenza Inferiore Scalo"},"altNames":[],"coord":[15.802506,40.628168],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q3970585","sourceIds":["osm:n747196336"]},
+{"id":"t-n767880560","names":{"local":"Tiera"},"altNames":[],"coord":[15.819669,40.697491],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q3971111","sourceIds":["osm:n767880560"]},
+{"id":"t-n14471921170","names":{"local":"Terminal Gallitello"},"altNames":[],"coord":[15.797344,40.627951],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q124424041","sourceIds":["osm:n14471921170"]}
+],
+"services":[
+{"id":"fal.1","lineId":"fal","stations":"0,1,2,3,4,5,6,7,8,9,10,11","status":"open","headsign":"Potenza Inferiore Scalo","sourceIds":["osm:r2155706"]},
+{"id":"fal.2","lineId":"fal","stations":"10,9,8,7,6,5,4,3,2,1,0,11","status":"open","headsign":"Avigliano Città","sourceIds":["osm:r2155707"]},
+{"id":"fal.3","lineId":"fal","stations":"12,10,9,8,7,6,5,4","status":"open","headsign":"Potenza Macchia Romana","sourceIds":["osm:r22971920"]},
+{"id":"fal.4","lineId":"fal","stations":"4,5,6,7,8,9,10,12","status":"open","headsign":"Terminal Gallitello","sourceIds":["osm:r22971921"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"fal":"0,1,272,3603,0;1,2,297,4055,0;2,3,343,4879,0;3,4,318,4431,0;4,5,127,990,0;5,6,102,542,0;6,7,110,683,0;7,8,97,470,0;8,9,194,2197,0;9,10,94,422,0;10,11,684,11013,0;10,9,94,422,0;9,8,194,2197,0;8,7,97,470,0;7,6,110,683,0;6,5,102,542,0;5,4,127,990,0;4,3,318,4431,0;3,2,343,4879,0;2,1,297,4055,0;1,0,272,3603,0;0,11,698,11260,0;12,10,96,444,0;10,12,96,444,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","12 of 13 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

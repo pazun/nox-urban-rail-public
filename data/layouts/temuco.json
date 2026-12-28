@@ -1,0 +1,17 @@
+{
+"schemaVersion":2,
+"networkId":"temuco",
+"origin":"generated",
+"nodes":[
+{"id":"r-n728171371","stations":["r-n728171371"],"x":0,"y":168},
+{"id":"r-n11031480411","stations":["r-n11031480411"],"x":0,"y":112},
+{"id":"r-n11938127023","stations":["r-n11938127023"],"x":0,"y":56},
+{"id":"r-n672572151","stations":["r-n672572151"],"x":0,"y":0}
+],
+"edges":[
+{"a":"r-n11031480411","b":"r-n728171371","lines":["tren-pitrufquen-temuco"],"points":[]},
+{"a":"r-n11031480411","b":"r-n11938127023","lines":["tren-pitrufquen-temuco"],"points":[]},
+{"a":"r-n11938127023","b":"r-n672572151","lines":["tren-pitrufquen-temuco"],"points":[]}
+],
+"labels":{}
+}

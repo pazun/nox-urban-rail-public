@@ -1,0 +1,70 @@
+{
+"schemaVersion":2,
+"id":"nairobi",
+"city":{"local":"Nairobi","en":"Nairobi","he":"ניירובי","fr":"Nairobi","es":"Nairobi","ar":"نيروبي","bg":"Найроби","da":"Nairobi","fi":"Nairobi","ru":"Найроби","sv":"Nairobi","uk":"Найробі","ja":"ナイロビ","nb":"Nairobi","el":"Ναϊρόμπι","cs":"Nairobi","de":"Nairobi","fa":"نایروبی","hr":"Nairobi","hu":"Nairobi","it":"Nairobi","kk":"Найроби","ko":"나이로비","nl":"Nairobi","pl":"Nairobi","pt":"Nairóbi","ro":"Nairobi","sk":"Nairobi","sr":"Најроби","tr":"Nairobi","zh":"奈洛比"},
+"country":"KE",
+"timezone":"Africa/Nairobi",
+"population":4397073,
+"names":{"local":"Nairobi"},
+"aliases":[],
+"center":[36.86931,-1.29766],
+"operators":[
+{"id":"kenya-railways","name":"Kenya Railways"}
+],
+"lines":[
+{"id":"ekv","ref":"EKV","names":{"local":"NCR \"Embakasi\""},"mode":"commuter","status":"open","color":"#7a121c","style":"solid","operatorId":"kenya-railways","sourceIds":["osm:r21859690"]},
+{"id":"kky","ref":"KKY","names":{"local":"NCR"},"mode":"commuter","status":"open","color":"#1f9148","colorAssigned":true,"style":"solid","operatorId":"kenya-railways","sourceIds":["osm:r8489647"]},
+{"id":"lky","ref":"LKY","names":{"local":"NCR \"Lukenya\""},"mode":"commuter","status":"open","color":"#7a121c","style":"solid","operatorId":"kenya-railways","sourceIds":["osm:r21859689"]},
+{"id":"riu","ref":"RIU","names":{"local":"NCR"},"mode":"commuter","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"kenya-railways","sourceIds":["osm:r8489648"]},
+{"id":"syk","ref":"SYK","names":{"local":"NCR \"Syokimau\""},"mode":"commuter","status":"open","color":"#7a121c","style":"solid","operatorId":"kenya-railways","sourceIds":["osm:r21859687"]}
+],
+"stations":[
+{"id":"r-n1540074566","names":{"local":"Nairobi"},"altNames":[],"coord":[36.828828,-1.291748],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n1540074566"]},
+{"id":"r-n2132087600","names":{"local":"Makadara"},"altNames":[],"coord":[36.87055,-1.298203],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n2132087600","coord":[36.870556,-1.298224]},{"id":"r-n9071578337","coord":[36.870544,-1.298182]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n2132087600","osm:n9071578337"]},
+{"id":"r-n242166302","names":{"local":"Imara Daima"},"altNames":[],"coord":[36.87422,-1.32834],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n242166302"]},
+{"id":"r-n9071589885","names":{"local":"Nairobi Terminus (MGR)"},"altNames":[],"coord":[36.898492,-1.355069],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n9071589885"]},
+{"id":"r-n14339692689","names":{"local":"Syokimau"},"altNames":[],"coord":[36.906822,-1.360143],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n14339692689"]},
+{"id":"r-n1753095152","names":{"local":"Dagoretti"},"altNames":[],"coord":[36.696204,-1.291559],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n1753095152"]},
+{"id":"r-n965136762","names":{"local":"Kibera"},"altNames":[],"coord":[36.769703,-1.305748],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n965136762"]},
+{"id":"r-n1539450759","names":{"local":"Kikuyu"},"altNames":[],"coord":[36.660759,-1.245984],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n1539450759"]},
+{"id":"r-n1627178986","names":{"local":"Limuru Train Station"},"altNames":[],"coord":[36.642791,-1.115088],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n1627178986"]},
+{"id":"r-n9072218068","names":{"local":"Dandora"},"altNames":[],"coord":[36.896143,-1.258732],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q124536511","sourceIds":["osm:n9072218068"]},
+{"id":"r-n6249434335","names":{"local":"Mwiki"},"altNames":[],"coord":[36.937091,-1.235081],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n6249434335"]},
+{"id":"r-n1132243626","names":{"local":"Githurai"},"altNames":[],"coord":[36.92351,-1.209396],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n1132243626"]},
+{"id":"r-n1645631154","names":{"local":"Kahawa West"},"altNames":[],"coord":[36.911837,-1.186829],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n1645631154"]},
+{"id":"r-n1645631466","names":{"local":"Ruiru"},"altNames":[],"coord":[36.960527,-1.150303],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n1645631466"]},
+{"id":"r-n9071578339","names":{"local":"Pipeline"},"altNames":[],"coord":[36.894197,-1.315195],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n9071578339"]},
+{"id":"r-n9071589836","names":{"local":"Donholm"},"altNames":[],"coord":[36.886979,-1.301654],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n9071589836"]},
+{"id":"r-n9071589870","names":{"local":"Embakasi Village"},"altNames":[],"coord":[36.919392,-1.314659],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n9071589870"]},
+{"id":"r-n1217178196","names":{"local":"Embakasi"},"altNames":[],"coord":[36.894144,-1.350595],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n1217178196"]},
+{"id":"r-n12565684133","names":{"local":"Mlolongo"},"altNames":[],"coord":[36.934507,-1.399036],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n12565684133"]},
+{"id":"r-n3729213446","names":{"local":"Athi River"},"altNames":[],"coord":[36.975434,-1.449094],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n3729213446"]},
+{"id":"r-n1715868573","names":{"local":"Kitengela"},"altNames":[],"coord":[36.973475,-1.488495],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n1715868573"]}
+],
+"services":[
+{"id":"syk.1","lineId":"syk","stations":"0,1,2,3,4","status":"open","headsign":"Syokimau","sourceIds":["osm:r8489646"]},
+{"id":"syk.2","lineId":"syk","stations":"4,3,2,1,0","status":"open","headsign":"Nairobi","sourceIds":["osm:r21859682"]},
+{"id":"kky.1","lineId":"kky","stations":"0,5,6,7,8","status":"open","headsign":"Limuru","sourceIds":["osm:r8489647"]},
+{"id":"kky.2","lineId":"kky","stations":"8,7,6,5,0","status":"open","sourceIds":["osm:r8489647#reverse"]},
+{"id":"riu.1","lineId":"riu","stations":"0,1,9,10,11,12,13","status":"open","headsign":"Ruiru","sourceIds":["osm:r8489648"]},
+{"id":"riu.2","lineId":"riu","stations":"13,12,11,10,9,1,0","status":"open","sourceIds":["osm:r8489648#reverse"]},
+{"id":"ekv.1","lineId":"ekv","stations":"0,1,14,15,16","status":"open","headsign":"Embakasi Village","sourceIds":["osm:r13180873"]},
+{"id":"ekv.2","lineId":"ekv","stations":"16,15,14,1,0","status":"open","headsign":"Nairobi","sourceIds":["osm:r21859684"]},
+{"id":"lky.1","lineId":"lky","stations":"0,1,2,17,18,19,20","status":"open","headsign":"Lukenya","sourceIds":["osm:r13180875"]},
+{"id":"lky.2","lineId":"lky","stations":"20,19,18,17,2,1,0","status":"open","headsign":"Nairobi","sourceIds":["osm:r21859678"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"syk":"0,1,326,5423,0;1,2,335,5621,0;2,3,262,4015,0;3,4,137,1260,0;4,3,137,1260,0;3,2,262,4015,0;2,1,335,5621,0;1,0,326,5423,0",
+"kky":"0,5,933,18776,0;5,6,481,8833,0;6,7,1019,20661,0;7,8,826,16415,0;8,7,826,16415,0;7,6,1019,20661,0;6,5,481,8833,0;5,0,933,18776,0",
+"riu":"0,1,326,5424,0;1,9,380,6623,0;9,10,340,5736,0;10,11,235,3417,0;11,12,213,2949,0;12,13,422,7528,0;13,12,422,7528,0;12,11,213,2949,0;11,10,235,3417,0;10,9,340,5736,0;9,1,380,6623,0;1,0,326,5424,0",
+"ekv":"0,1,326,5424,0;1,14,256,3890,0;14,15,158,1719,0;15,16,317,5228,0;16,15,317,5228,0;15,14,158,1719,0;14,1,256,3890,0;1,0,326,5424,0",
+"lky":"0,1,326,5423,0;1,2,335,5621,0;2,17,230,3321,0;17,18,420,7485,0;18,19,436,7851,0;19,20,434,7803,0;20,19,434,7803,0;19,18,436,7851,0;18,17,420,7485,0;17,2,230,3321,0;2,1,335,5621,0;1,0,326,5423,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","21 of 21 stations have no step-free access information.","2 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

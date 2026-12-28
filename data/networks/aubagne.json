@@ -1,0 +1,55 @@
+{
+"schemaVersion":2,
+"id":"aubagne",
+"city":{"local":"Aubagne","fr":"Aubagne","ar":"أوبان","bg":"Обан","cs":"Aubagne","da":"Aubagne","de":"Aubagne","el":"Ωμπάνι","en":"Aubagne","es":"Aubagne","fa":"اوبنی","fi":"Aubagne","he":"אובניה","hr":"Aubagne","hu":"Aubagne","it":"Aubagne","ja":"オーバーニュ","ko":"오바뉴","nb":"Aubagne","nl":"Aubagne","pl":"Aubagne","pt":"Aubagne","ro":"Aubagne","ru":"Обань","sk":"Aubagne","sr":"Обањ","sv":"Aubagne","tr":"Aubagne","uk":"Обань","zh":"欧巴涅"},
+"country":"FR",
+"timezone":"Europe/Paris",
+"population":44844,
+"names":{"local":"Aubagne"},
+"aliases":[],
+"center":[5.57731,43.32068],
+"operators":[
+{"id":"tpe","name":"TPE"},
+{"id":"lignes-de-l-agglo","name":"Lignes de l'Agglo"}
+],
+"lines":[
+{"id":"t1","ref":"T1","names":{"local":"Tram T1"},"mode":"tram","status":"open","color":"#ed1c24","style":"solid","operatorId":"tpe","openingHours":"Mo-Sa 06:00-21:00","headwaySec":600,"headwayBasis":"published","sourceIds":["osm:r6497386"]},
+{"id":"val-tram-aubagne-la-bouilladisse","ref":"Val'Tram Aubagne - La Bo","names":{"local":"Val'Tram Aubagne - La Bouilladisse"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"lignes-de-l-agglo","sourceIds":["osm:r19937258"]}
+],
+"stations":[
+{"id":"t-n4353112282","names":{"local":"Colette Molina - Le Charrel"},"altNames":[],"coord":[5.551149,43.279167],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4353112282"]},
+{"id":"t-n4353112267","names":{"local":"Château Blanc"},"altNames":[],"coord":[5.550095,43.281722],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n4353112267","coord":[5.550078,43.281712],"wheelchair":"yes"},{"id":"t-n4353112268","coord":[5.550112,43.281732],"wheelchair":"yes"}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4353112267","osm:n4353112268"]},
+{"id":"t-n4353112298","names":{"local":"Piscine Alain Bernard - Oasis du Charrel"},"altNames":[],"coord":[5.548027,43.284669],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n4353112298","coord":[5.548035,43.284654],"wheelchair":"yes"},{"id":"t-n4353112299","coord":[5.548019,43.284683],"wheelchair":"yes"}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4353112298","osm:n4353112299"]},
+{"id":"t-n4353112276","names":{"local":"La Tourtelle"},"altNames":[],"coord":[5.554446,43.28564],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n4353112276","coord":[5.55446,43.285628],"wheelchair":"yes"},{"id":"t-n4353112277","coord":[5.554432,43.285653],"wheelchair":"yes"}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4353112276","osm:n4353112277"]},
+{"id":"t-n4353112306","names":{"local":"Ravel Decroix"},"altNames":[],"coord":[5.559878,43.290478],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n4353112306","coord":[5.559894,43.29047],"wheelchair":"yes"},{"id":"t-n4353112307","coord":[5.559863,43.290487],"wheelchair":"yes"}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4353112306","osm:n4353112307"]},
+{"id":"t-n4353112290","names":{"local":"Martin Luther King"},"altNames":[],"coord":[5.562753,43.292953],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n4353112290","coord":[5.562768,43.292942],"wheelchair":"yes"},{"id":"t-n4353112291","coord":[5.562737,43.292964],"wheelchair":"yes"}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4353112290","osm:n4353112291"]},
+{"id":"t-n4200453227","names":{"local":"Gare d'Aubagne"},"altNames":[],"coord":[5.565803,43.295825],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n4200453227","coord":[5.56581,43.295809],"wheelchair":"yes"},{"id":"t-n4200453228","coord":[5.565795,43.295841],"wheelchair":"yes"}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4200453227","osm:n4200453228"]},
+{"id":"t-n11932816207","names":{"local":"Les Défensions"},"altNames":[],"coord":[5.572745,43.29524],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n11932816207","coord":[5.572768,43.295239]},{"id":"t-n11932816211","coord":[5.572722,43.29524]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11932816207","osm:n11932816211"]},
+{"id":"t-n1873157320","names":{"local":"Napollon Solans"},"altNames":[],"coord":[5.577794,43.315193],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1873157320"]},
+{"id":"t-n1873185652","names":{"local":"Le Cannet"},"altNames":[],"coord":[5.595134,43.332171],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1873185652"]},
+{"id":"t-n6918642670","names":{"local":"Roquevaire"},"altNames":[],"coord":[5.599291,43.349305],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6918642670"]},
+{"id":"t-n8580771984","names":{"local":"Auriol Saint-Zacharie"},"altNames":[],"coord":[5.6111,43.366698],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8580771984"]},
+{"id":"t-n2905607688","names":{"local":"La Destrousse"},"altNames":[],"coord":[5.610033,43.374991],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n2905607688"]},
+{"id":"t-n9573950026","names":{"local":"La Chapelle"},"altNames":[],"coord":[5.601988,43.394239],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n9573950026"]},
+{"id":"t-n9573931936","names":{"local":"La Bouilladisse"},"altNames":[],"coord":[5.593478,43.393342],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n9573931936"]},
+{"id":"t-n1873163455","names":{"local":"Pont-de-l'Étoile"},"altNames":[],"coord":[5.591904,43.325118],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1873163455"]},
+{"id":"t-n10087304794","names":{"local":"Centre-ville Voltaire"},"altNames":[],"coord":[5.568587,43.29474],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10087304794"]}
+],
+"services":[
+{"id":"t1.1","lineId":"t1","stations":"0,1,2,3,4,5,6","status":"open","headsign":"Gare d'Aubagne","sourceIds":["osm:r6497377"]},
+{"id":"t1.2","lineId":"t1","stations":"6,5,4,3,2,1,0","status":"open","headsign":"Colette Molina - Le Charrel","sourceIds":["osm:r6497378"]},
+{"id":"val-tram-aubagne-la-bouilladisse.1","lineId":"val-tram-aubagne-la-bouilladisse","stations":"6,5,4,3,1,0,7,8,9,10,11,12,13,14,15,16","status":"open","sourceIds":["osm:r19937258"]},
+{"id":"val-tram-aubagne-la-bouilladisse.2","lineId":"val-tram-aubagne-la-bouilladisse","stations":"16,15,14,13,12,11,10,9,8,7,0,1,3,4,5,6","status":"open","sourceIds":["osm:r19937258#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"t1":"0,1,74,320,0;1,2,87,442,0;2,3,98,536,0;3,4,119,729,0;4,5,78,361,0;5,6,87,445,0;6,5,87,445,0;5,4,78,361,0;4,3,119,729,0;3,2,98,536,0;2,1,87,442,0;1,0,74,320,0",
+"val-tram-aubagne-la-bouilladisse":"6,5,78,357,0;5,4,78,361,0;4,3,119,729,0;3,1,147,978,0;1,0,70,286,0;0,7,442,3637,0;7,8,289,2256,0;8,9,318,2519,0;9,10,258,1981,0;10,11,323,2563,0;11,12,152,1026,0;12,13,304,2391,0;13,14,117,708,0;14,15,1102,9578,0;15,16,468,3869,0;16,15,468,3869,0;15,14,1102,9578,0;14,13,117,708,0;13,12,304,2391,0;12,11,152,1026,0;11,10,323,2563,0;10,9,258,1981,0;9,8,318,2519,0;8,7,289,2256,0;7,0,442,3637,0;0,1,70,286,0;1,3,147,978,0;3,4,119,729,0;4,5,78,361,0;5,6,78,357,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"partial","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":false,"text":"4 section(s) have no mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","10 of 17 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

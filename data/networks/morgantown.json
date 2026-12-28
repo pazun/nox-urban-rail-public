@@ -1,0 +1,38 @@
+{
+"schemaVersion":2,
+"id":"morgantown",
+"city":{"local":"Morgantown","en":"Morgantown","de":"Morgantown","it":"Morgantown","pl":"Morgantown","uk":"Моргантаун","sr":"Моргантаун","fr":"Morgantown","es":"Morgantown","fi":"Morgantown","hu":"Morgantown","ja":"モーガンタウン","ko":"모건타운","nl":"Morgantown","pt":"Morgantown","ru":"Моргантаун","sv":"Morgantown","zh":"摩根敦","ar":"مورغانتاون","da":"Morgantown","nb":"Morgantown","tr":"Morgantown","cs":"Morgantown","fa":"مرگنتاون","he":"מורגנטאון","hr":"Morgantown","sk":"Morgantown"},
+"country":"US",
+"timezone":"America/New_York",
+"population":30708,
+"names":{"local":"Morgantown"},
+"aliases":[],
+"center":[-79.96318,39.64292],
+"operators":[
+{"id":"west-virginia-university-personal-rapid-transit","name":"West Virginia University Personal Rapid Transit"}
+],
+"lines":[
+{"id":"prt","ref":"PRT","names":{"local":"WVU PRT"},"mode":"people_mover","status":"open","color":"#f2c300","style":"solid","operatorId":"west-virginia-university-personal-rapid-transit","sourceIds":["osm:r12316482"]}
+],
+"stations":[
+{"id":"r-n153314536","names":{"local":"Medical"},"altNames":[],"coord":[-79.960299,39.654938],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n153314536"]},
+{"id":"r-n8423592304","names":{"local":"Towers"},"altNames":[],"coord":[-79.969116,39.647599],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n8423592304","coord":[-79.96924,39.647764]},{"id":"r-n8423592305","coord":[-79.968993,39.647433]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n8423592304","osm:n8423592305"]},
+{"id":"r-n8423604933","names":{"local":"Engineering"},"altNames":[],"coord":[-79.973035,39.647177],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n8423604933","coord":[-79.973149,39.647022]},{"id":"r-n8423604934","coord":[-79.972921,39.647333]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n8423604933","osm:n8423604934"]},
+{"id":"r-n8423604935","names":{"local":"Beechurst"},"altNames":[],"coord":[-79.956179,39.634891],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n8423604935","coord":[-79.956415,39.634853]},{"id":"r-n8423604936","coord":[-79.955943,39.634929]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n8423604935","osm:n8423604936"]},
+{"id":"r-n2505524893","names":{"local":"Walnut"},"altNames":[],"coord":[-79.95729,39.62999],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n2505524893"]}
+],
+"services":[
+{"id":"prt.1","lineId":"prt","stations":"0,1,2,3,4","status":"open","headsign":"Walnut","sourceIds":["osm:r6504062"]},
+{"id":"prt.2","lineId":"prt","stations":"4,3,2,1,0","status":"open","headsign":"Medical","sourceIds":["osm:r12316476"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"prt":"0,1,149,1233,0;1,2,70,360,0;2,3,280,2671,0;3,4,98,669,0;4,3,98,669,0;3,2,280,2671,0;2,1,70,360,0;1,0,149,1233,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","5 of 5 stations have no step-free access information."],"updated":"2026-12-25"}
+}

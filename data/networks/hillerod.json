@@ -1,0 +1,43 @@
+{
+"schemaVersion":2,
+"id":"hillerod",
+"city":{"local":"Hillerød","da":"Hillerød","ru":"Хиллерёд","nl":"Hillerød","es":"Hillerød","fr":"Hillerød","uk":"Гіллеред","pl":"Hillerød","ar":"هيليرود","cs":"Hillerød","de":"Hillerød","el":"Χίλλεροτ","en":"Hillerød","fa":"هیلرود","fi":"Hillerød","he":"הילרוד","hu":"Hillerød","it":"Hillerød","ja":"ヒレレズ","ko":"힐레뢰드","nb":"Hillerød","pt":"Hillerød","ro":"Hillerød","sr":"Хилеред","sv":"Hillerød","tr":"Hillerød","zh":"希勒勒","sk":"Hillerød"},
+"country":"DK",
+"timezone":"Europe/Copenhagen",
+"population":35357,
+"names":{"local":"Hillerød"},
+"aliases":[],
+"center":[12.30324,56.02934],
+"operators":[
+{"id":"lokalbanen","name":"Lokalbanen"}
+],
+"lines":[
+{"id":"l41","ref":"L41","names":{"local":"Gribskovbanen"},"mode":"light_rail","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"lokalbanen","sourceIds":["osm:r1263526"]}
+],
+"stations":[
+{"id":"t-n3775807467","names":{"local":"Hillerød"},"altNames":[],"coord":[12.311443,55.927895],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3775807467"]},
+{"id":"t-n5987803148","names":{"local":"Slotspavillonen"},"altNames":[],"coord":[12.311256,55.942536],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5987803148"]},
+{"id":"t-n5987803174","names":{"local":"Gribsø"},"altNames":[],"coord":[12.302274,55.987249],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5987803174"]},
+{"id":"t-n5987802704","names":{"local":"Kagerup"},"altNames":[],"coord":[12.28615,55.997433],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5987802704"]},
+{"id":"t-n2319475626","names":{"local":"Mårum"},"altNames":[],"coord":[12.31729,56.030631],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n2319475626"]},
+{"id":"t-n5987802744","names":{"local":"Saltrup"},"altNames":[],"coord":[12.3218,56.054378],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5987802744"]},
+{"id":"t-n5987803123","names":{"local":"Græsted syd"},"altNames":[],"coord":[12.295717,56.06322],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5987803123"]},
+{"id":"t-n5987800044","names":{"local":"Græsted"},"altNames":[],"coord":[12.286821,56.072902],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5987800044"]},
+{"id":"t-n5987802777","names":{"local":"Pårup"},"altNames":[],"coord":[12.301335,56.100782],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5987802777"]},
+{"id":"t-n5987803483","names":{"local":"Fjellenstrup"},"altNames":[],"coord":[12.298289,56.116388],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5987803483"]}
+],
+"services":[
+{"id":"l41.1","lineId":"l41","stations":"0,1,2,3,4,5,6,7,8,9","status":"open","sourceIds":["osm:r1263526"]},
+{"id":"l41.2","lineId":"l41","stations":"9,8,7,6,5,4,3,2,1,0","status":"open","sourceIds":["osm:r1263526#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"l41":"0,1,164,1662,0;1,2,368,5334,0;2,3,156,1518,0;3,4,356,5111,0;4,5,237,2966,0;5,6,179,1933,0;6,7,139,1211,0;7,8,259,3359,0;8,9,170,1762,0;9,8,170,1762,0;8,7,259,3359,0;7,6,139,1211,0;6,5,179,1933,0;5,4,237,2966,0;4,3,356,5111,0;3,2,156,1518,0;2,1,368,5334,0;1,0,164,1662,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","Stops of L41 were read off the mapped track, because the route itself lists none.","10 of 10 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

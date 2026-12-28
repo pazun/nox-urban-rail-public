@@ -1,0 +1,13 @@
+{
+"schemaVersion":2,
+"networkId":"luton",
+"origin":"generated",
+"nodes":[
+{"id":"t-n8689309899","stations":["t-n8689309899"],"x":0,"y":0},
+{"id":"t-n8689309900","stations":["t-n8689309900"],"x":56,"y":0}
+],
+"edges":[
+{"a":"t-n8689309899","b":"t-n8689309900","lines":["dart"],"points":[]}
+],
+"labels":{}
+}

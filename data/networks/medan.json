@@ -1,0 +1,41 @@
+{
+"schemaVersion":2,
+"id":"medan",
+"city":{"local":"Medan","en":"Medan","ru":"Медан","de":"Medan","nb":"Medan","cs":"Medan","da":"Medan","es":"Medan","fi":"Medan","fr":"Medan","it":"Medan","ja":"メダン","nl":"Medan","pl":"Medan","pt":"Medan","ro":"Medan","sk":"Medan","sv":"Medan","he":"מדן","uk":"Медан","sr":"Медан","ar":"ميدان","bg":"Медан","el":"Μεντάν","fa":"مدان","hu":"Medan","ko":"메단","tr":"Medan","zh":"棉蘭"},
+"country":"ID",
+"timezone":"Asia/Jakarta",
+"population":2486283,
+"names":{"local":"Medan"},
+"aliases":[],
+"center":[98.80674,3.60151],
+"operators":[
+{"id":"kai-bandara","name":"KAI Bandara"}
+],
+"lines":[
+{"id":"s","ref":"S","names":{"local":"Lin Srilelawangsa"},"mode":"commuter","status":"open","color":"#d8cc51","style":"solid","operatorId":"kai-bandara","sourceIds":["osm:r21472448"]}
+],
+"stations":[
+{"id":"r-n14243954512","names":{"local":"Medan"},"altNames":[],"coord":[98.679978,3.591245],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n14243954512","coord":[98.680238,3.590535]},{"id":"r-n14243954513","coord":[98.679718,3.591954]}],"interchangeSec":228,"interchangeBasis":"estimated","sourceIds":["osm:n14243954512","osm:n14243954513"]},
+{"id":"r-n14243954520","names":{"local":"Bandar Khalipah"},"altNames":[],"coord":[98.757073,3.594027],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n14243954520","coord":[98.756547,3.593972]},{"id":"r-n14243954521","coord":[98.7576,3.594081]}],"interchangeSec":182,"interchangeBasis":"estimated","sourceIds":["osm:n14243954520","osm:n14243954521"]},
+{"id":"r-n14243954522","names":{"local":"Batang Kuis"},"altNames":[],"coord":[98.800772,3.610604],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n14243954522","coord":[98.800419,3.610243]},{"id":"r-n14243954523","coord":[98.801125,3.610966]}],"interchangeSec":177,"interchangeBasis":"estimated","sourceIds":["osm:n14243954522","osm:n14243954523"]},
+{"id":"r-n14243954532","names":{"local":"Araskabu"},"altNames":[],"coord":[98.846911,3.614512],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n14243954532","coord":[98.846536,3.614995]},{"id":"r-n14243954535","coord":[98.847262,3.614017]},{"id":"r-n14243954534","coord":[98.846667,3.615051]},{"id":"r-n14243954533","coord":[98.84718,3.613985]}],"interchangeSec":198,"interchangeBasis":"estimated","sourceIds":["osm:n14243954532","osm:n14243954535","osm:n14243954534","osm:n14243954533"]},
+{"id":"r-n14243954536","names":{"local":"Kualanamu"},"altNames":[],"coord":[98.877436,3.633877],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n14243954536","coord":[98.8774,3.633916]},{"id":"r-n14243954537","coord":[98.877472,3.633837]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n14243954536","osm:n14243954537"]},
+{"id":"r-n14244597423","names":{"local":"Lubuk Pakam"},"altNames":[],"coord":[98.878282,3.564767],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n14244597423","coord":[98.878106,3.565045]},{"id":"r-n14244597428","coord":[98.878458,3.564489]}],"interchangeSec":141,"interchangeBasis":"estimated","sourceIds":["osm:n14244597423","osm:n14244597428"]}
+],
+"services":[
+{"id":"s.1","lineId":"s","stations":"0,1,2,3,4","status":"open","headsign":"Kualanamu","sourceIds":["osm:r21472794"]},
+{"id":"s.2","lineId":"s","stations":"0,1,2,3,5","status":"open","headsign":"Lubuk Pakam","sourceIds":["osm:r21472795"]},
+{"id":"s.3","lineId":"s","stations":"5,3,2,1,0","status":"open","headsign":"Medan","sourceIds":["osm:r21472796"]},
+{"id":"s.4","lineId":"s","stations":"4,3,2,1,0","status":"open","headsign":"Medan","sourceIds":["osm:r21472797"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"s":"0,1,518,9657,0;1,2,328,5463,0;2,3,428,7666,0;3,4,293,4704,0;3,5,377,6536,0;5,3,377,6536,0;3,2,428,7666,0;2,1,328,5463,0;1,0,518,9657,0;4,3,293,4704,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","6 of 6 stations have no step-free access information."],"updated":"2026-12-25"}
+}

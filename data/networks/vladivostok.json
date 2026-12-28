@@ -1,0 +1,42 @@
+{
+"schemaVersion":2,
+"id":"vladivostok",
+"city":{"local":"Vladivostok","ru":"Владивосток","en":"Vladivostok","nb":"Vladivostok","es":"Vladivostok","fi":"Vladivostok","nl":"Vladivostok","de":"Wladiwostok","cs":"Vladivostok","fr":"Vladivostok","it":"Vladivostok","sv":"Vladivostok","bg":"Владивосток","ar":"فلاديفوستوك","pl":"Władywostok","da":"Vladivostok","fa":"ولادیوستوک","he":"ולדיווסטוק","hr":"Vladivostok","hu":"Vlagyivosztok","ja":"ウラジオストク","ko":"블라디보스토크","pt":"Vladivostok","ro":"Vladivostok","sk":"Vladivostok","sr":"Владивосток","tr":"Vladivostok","uk":"Владивосток","zh":"海参崴","el":"Βλαδιβοστόκη"},
+"country":"RU",
+"timezone":"Asia/Vladivostok",
+"population":604901,
+"names":{"local":"Vladivostok"},
+"aliases":[],
+"center":[131.94599,43.10669],
+"operators":[],
+"lines":[
+{"id":"tram-6","ref":"6","names":{"local":"Трамвай 6"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","sourceIds":["osm:r6749322"]}
+],
+"stations":[
+{"id":"t-n1366568640","names":{"local":"Сахалинская ул."},"altNames":[],"coord":[131.96608,43.097684],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1366568640","coord":[131.966077,43.0977]},{"id":"t-n599910752","coord":[131.966083,43.097668]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1366568640","osm:n599910752"]},
+{"id":"t-n4528962126","names":{"local":"Ул. Новожилова"},"altNames":[],"coord":[131.960093,43.096958],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n4528962126","coord":[131.960096,43.096944]},{"id":"t-n4528962127","coord":[131.96009,43.096971]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4528962126","osm:n4528962127"]},
+{"id":"t-n1366568617","names":{"local":"Ул. Борисенко"},"altNames":[],"coord":[131.954648,43.097595],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1366568617","coord":[131.95466,43.097604]},{"id":"t-n302259971","coord":[131.954636,43.097587]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1366568617","osm:n302259971"]},
+{"id":"t-n4528962124","names":{"local":"Клубная ул."},"altNames":[],"coord":[131.949072,43.100595],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n4528962124","coord":[131.949064,43.100583]},{"id":"t-n4528962125","coord":[131.949081,43.100607]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4528962124","osm:n4528962125"]},
+{"id":"t-n1366568652","names":{"local":"Школьная ул."},"altNames":[],"coord":[131.945181,43.101326],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1366568652","coord":[131.945183,43.101337]},{"id":"t-n599910753","coord":[131.94518,43.101314]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1366568652","osm:n599910753"]},
+{"id":"t-n4528962122","names":{"local":"Стадион"},"altNames":[],"coord":[131.940489,43.10278],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n4528962122","coord":[131.94048,43.102771]},{"id":"t-n4528962123","coord":[131.940498,43.10279]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4528962122","osm:n4528962123"]},
+{"id":"t-n1366568651","names":{"local":"Спортивная ул."},"altNames":[],"coord":[131.938449,43.105401],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1366568651","coord":[131.938466,43.105398]},{"id":"t-n599908419","coord":[131.938432,43.105405]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1366568651","osm:n599908419"]},
+{"id":"t-n1366568937","names":{"local":"Луговая ул."},"altNames":[],"coord":[131.937022,43.111075],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1366568937","coord":[131.937041,43.111081]},{"id":"t-n303200638","coord":[131.937002,43.111069]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1366568937","osm:n303200638"]},
+{"id":"t-n7152647871","names":{"local":"Луговая ул. (рынок)"},"altNames":[],"coord":[131.936403,43.112789],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7152647871"]},
+{"id":"t-n1366568635","names":{"local":"Поликлиника"},"altNames":[],"coord":[131.938015,43.121154],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1366568635","coord":[131.938036,43.121147]},{"id":"t-n303201116","coord":[131.937994,43.12116]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1366568635","osm:n303201116"]},
+{"id":"t-n303201132","names":{"local":"Минный городок"},"altNames":[],"coord":[131.940436,43.126282],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n303201132"]}
+],
+"services":[
+{"id":"tram-6.1","lineId":"tram-6","stations":"0,1,2,3,4,5,6,7,8,9,10","status":"open","sourceIds":["osm:r6749318"]},
+{"id":"tram-6.2","lineId":"tram-6","stations":"10,9,7,6,5,4,3,2,1,0","status":"open","headsign":"Сахалинская","sourceIds":["osm:r6749319"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"tram-6":"0,1,93,492,0;1,2,90,466,0;2,3,101,564,0;3,4,75,331,0;4,5,85,419,0;5,6,85,419,0;6,7,116,699,0;7,8,60,198,0;8,9,145,962,0;9,10,106,611,0;10,9,106,611,0;9,7,167,1162,0;7,6,116,699,0;6,5,85,419,0;5,4,85,419,0;4,3,75,331,0;3,2,101,564,0;2,1,90,466,0;1,0,93,492,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","11 of 11 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one.","11 station(s) have no English or romanised name in the source."],"updated":"2026-12-25"}
+}

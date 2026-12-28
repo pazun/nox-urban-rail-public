@@ -1,0 +1,60 @@
+{
+"schemaVersion":2,
+"id":"fukui",
+"city":{"local":"Fukui-shi","en":"Fukui","fr":"Fukui","bg":"Фукуи","el":"Φουκούι","es":"Fukui","he":"פוקואי","nl":"Fukui","pt":"Fukui","ro":"Fukui","ru":"Фукуи","sr":"Фукуј","tr":"Fukui","cs":"Fukui","da":"Fukui","de":"Fukui","fi":"Fukui","it":"Fukui","nb":"Fukui","pl":"Fukui","sv":"Fukui","ar":"فوكوي، فوكوي","fa":"فوکوئی","hu":"Fukui","ja":"福井市","ko":"후쿠이시","uk":"Фукуй","zh":"福井市"},
+"country":"JP",
+"timezone":"Asia/Tokyo",
+"population":262328,
+"names":{"local":"Fukui"},
+"aliases":[],
+"center":[136.19791,35.99915],
+"operators":[
+{"id":"op-1","name":"福井鉄道"}
+],
+"lines":[
+{"id":"f","ref":"F","names":{"local":"福井鉄道福武線","en":"Fukubu Line","es":"Línea Fukubu"},"mode":"light_rail","status":"open","color":"#008000","style":"solid","operatorId":"op-1","openingHours":"Mo-Su 06:00-22:00","headwaySec":420,"headwayBasis":"published","sourceIds":["osm:r10286522"]}
+],
+"stations":[
+{"id":"t-n5736699983","names":{"local":"越前武生"},"altNames":[],"coord":[136.170189,35.906383],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5736699983"]},
+{"id":"t-n822977846","names":{"local":"北府","en":"Kitago","ko":"기타고"},"altNames":[],"coord":[136.166586,35.910065],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q6417707","sourceIds":["osm:n822977846"]},
+{"id":"t-n5736700341","names":{"local":"スポーツ公園駅","en":"Sports Koen"},"altNames":[],"coord":[136.168268,35.919526],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5736700341"]},
+{"id":"t-n822978245","names":{"local":"家久","en":"Iehisa","ko":"이에히사"},"altNames":[],"coord":[136.170345,35.925794],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q11455373","sourceIds":["osm:n822978245"]},
+{"id":"t-n822978083","names":{"local":"サンドーム西","en":"Sundome Nishi","ko":"선돔니시"},"altNames":[],"coord":[136.180535,35.936406],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q7639801","sourceIds":["osm:n822978083"]},
+{"id":"t-n5736700440","names":{"local":"西鯖江","en":"Nishi-Sabae"},"altNames":[],"coord":[136.181832,35.946439],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5736700440"]},
+{"id":"t-n2290387538","names":{"local":"西山公園","en":"Nishiyama-Kōen","ko":"니시야마공원"},"altNames":[],"coord":[136.185728,35.951931],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q4982279","sourceIds":["osm:n2290387538"]},
+{"id":"t-n6967067867","names":{"local":"水落","en":"Mizuochi","ko":"미즈오치"},"altNames":[],"coord":[136.183142,35.962455],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q6884897","sourceIds":["osm:n6967067867"]},
+{"id":"t-n822973240","names":{"local":"神明","en":"Shinmei","ko":"신메이"},"altNames":[],"coord":[136.181888,35.973018],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q11590326","sourceIds":["osm:n822973240"]},
+{"id":"t-n822975506","names":{"local":"鳥羽中","en":"Tobanaka","ko":"도바나카"},"altNames":[],"coord":[136.187343,35.981566],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q7811544","sourceIds":["osm:n822975506"]},
+{"id":"t-n6967061631","names":{"local":"三十八社","en":"Sanjūhassha"},"altNames":[],"coord":[136.193769,35.989136],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6967061631"]},
+{"id":"t-n4164240966","names":{"local":"泰澄の里","en":"Taichōnosato"},"altNames":[],"coord":[136.198358,35.999244],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q11555719","sourceIds":["osm:n4164240966"]},
+{"id":"t-n6967062514","names":{"local":"浅水","en":"Asōzu"},"altNames":[],"coord":[136.201756,36.006703],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6967062514"]},
+{"id":"t-n822973292","names":{"local":"ハーモニーホール","en":"Harmony Hall","ko":"하모니홀"},"altNames":[],"coord":[136.205317,36.01396],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q5659535","sourceIds":["osm:n822973292"]},
+{"id":"t-n822972986","names":{"local":"清明","en":"Seimei"},"altNames":[],"coord":[136.209408,36.022236],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n822972986"]},
+{"id":"t-n822977949","names":{"local":"江端","en":"Ebata","ko":"에바타"},"altNames":[],"coord":[136.212321,36.028123],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q5331504","sourceIds":["osm:n822977949"]},
+{"id":"t-n822977967","names":{"local":"ベル前","en":"Bell-mae","ko":"벨앞"},"altNames":[],"coord":[136.213914,36.033831],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q4883087","sourceIds":["osm:n822977967"]},
+{"id":"t-n6967062512","names":{"local":"花堂","en":"Hanandō","ko":"하난도"},"altNames":[],"coord":[136.215226,36.040907],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n6967062512","coord":[136.215241,36.040902]},{"id":"t-n822973094","coord":[136.215211,36.040911]}],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q3701536","sourceIds":["osm:n6967062512","osm:n822973094"]},
+{"id":"t-n6967046730","names":{"local":"赤十字前","en":"Sekijūjimae","ko":"세키주지앞"},"altNames":[],"coord":[136.216662,36.048587],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n6967046730","coord":[136.216698,36.048587]},{"id":"t-n822976095","coord":[136.216626,36.048587]}],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q7447201","sourceIds":["osm:n6967046730","osm:n822976095"]},
+{"id":"t-n6967046720","names":{"local":"商工会議所前","en":"Shokokaigisho-mae"},"altNames":[],"coord":[136.214934,36.05396],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q11519292","sourceIds":["osm:n6967046720"]},
+{"id":"t-n6967046718","names":{"local":"足羽山公園口","en":"Asuwayama-Kōenguchi"},"altNames":[],"coord":[136.21514,36.057999],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q6455102","sourceIds":["osm:n6967046718"]},
+{"id":"t-n6967028748","names":{"local":"福井城址大名町","en":"Fukuijousidaimyoumachi"},"altNames":[],"coord":[136.217603,36.063872],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n6967028748","coord":[136.217618,36.063802]},{"id":"t-n822978201","coord":[136.217589,36.063942]}],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q7499456","sourceIds":["osm:n6967028748","osm:n822978201"]},
+{"id":"t-n4398550313","names":{"local":"仁愛女子高校","en":"Jin'ai Joshikōkō"},"altNames":[],"coord":[136.218052,36.069536],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n4398550313","coord":[136.218068,36.069529]},{"id":"t-n822976718","coord":[136.21803,36.069528]},{"id":"t-n6966993327","coord":[136.218059,36.069551]}],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q6201756","sourceIds":["osm:n4398550313","osm:n822976718","osm:n6966993327"]},
+{"id":"t-n4398550328","names":{"local":"田原町","en":"Tawaramachi"},"altNames":[],"coord":[136.217341,36.074851],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n4398550328","coord":[136.217339,36.074874],"wheelchair":"yes"},{"id":"t-n822974096","coord":[136.217343,36.074828],"wheelchair":"yes"}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4398550328","osm:n822974096"]},
+{"id":"t-n5736700677","names":{"local":"福井駅","en":"Fukui"},"altNames":[],"coord":[136.222167,36.062111],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5736700677","coord":[136.22214,36.062131]},{"id":"t-n5736700678","coord":[136.222193,36.06209]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5736700677","osm:n5736700678"]}
+],
+"services":[
+{"id":"f.1","lineId":"f","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23","status":"open","headsign":"田原町","sourceIds":["osm:r1895507"]},
+{"id":"f.2","lineId":"f","stations":"23,22,21,24","status":"open","sourceIds":["osm:r10286530"]},
+{"id":"f.3","lineId":"f","stations":"24,21,22,23","status":"open","sourceIds":["osm:r10286618"]},
+{"id":"f.4","lineId":"f","stations":"23,22,21,20,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2,1,0","status":"open","headsign":"越前武生","sourceIds":["osm:r10286621"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"f":"0,1,105,598,0;1,2,131,1071,0;2,3,112,721,0;3,4,165,1683,0;4,5,138,1189,0;5,6,116,786,0;6,7,140,1219,0;7,8,139,1202,0;8,9,141,1233,0;9,10,136,1154,0;10,11,139,1197,0;11,12,121,884,0;12,13,120,868,0;13,14,127,991,0;14,15,111,705,0;15,16,108,654,0;16,17,116,796,0;17,18,120,864,0;18,19,109,665,0;19,20,96,452,0;20,21,111,704,0;21,22,107,631,0;22,23,108,651,0;23,22,108,651,0;22,21,107,631,0;21,24,104,574,0;24,21,104,574,0;21,20,111,704,0;20,19,96,452,0;19,18,109,665,0;18,17,120,864,0;17,16,116,796,0;16,15,108,654,0;15,14,111,705,0;14,13,127,991,0;13,12,120,868,0;12,11,121,884,0;11,10,139,1197,0;10,9,136,1154,0;9,8,141,1233,0;8,7,139,1202,0;7,6,140,1219,0;6,5,116,786,0;5,4,138,1189,0;4,3,165,1683,0;3,2,112,721,0;2,1,131,1071,0;1,0,105,598,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","23 of 25 stations have no step-free access information.","1 station(s) have no English or romanised name in the source."],"updated":"2026-12-25"}
+}

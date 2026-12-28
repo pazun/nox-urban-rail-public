@@ -1,0 +1,43 @@
+{
+"schemaVersion":2,
+"id":"teresina",
+"city":{"local":"Teresina","sv":"Teresina","en":"Teresina"},
+"country":"BR",
+"timezone":"America/Fortaleza",
+"population":871126,
+"names":{"local":"Teresina"},
+"aliases":[],
+"center":[-42.74296,-5.08987],
+"operators":[
+{"id":"cmtp","name":"CMTP"}
+],
+"lines":[
+{"id":"1","ref":"1","names":{"local":"Linha 1 do Metrô de Teresina"},"mode":"light_rail","status":"open","color":"#8a8988","style":"solid","operatorId":"cmtp","openingHours":"Mo-Fr 06:00-18:30","sourceIds":["osm:r10570395"]}
+],
+"stations":[
+{"id":"t-n3832030280","names":{"local":"Engenheiro Alberto Tavares Silva"},"altNames":[],"coord":[-42.818995,-5.091902],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3832030280"]},
+{"id":"t-n342698113","names":{"local":"Matinha"},"altNames":[],"coord":[-42.822162,-5.081776],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n342698113"]},
+{"id":"t-n342696656","names":{"local":"Frei Serafim"},"altNames":[],"coord":[-42.803839,-5.084579],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n342696656"]},
+{"id":"t-n7227572195","names":{"local":"São João"},"altNames":[],"coord":[-42.76465,-5.093933],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7227572195"]},
+{"id":"t-n3832030278","names":{"local":"Boa Esperança"},"altNames":[],"coord":[-42.754411,-5.093097],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3832030278"]},
+{"id":"t-n3832030283","names":{"local":"Renascença"},"altNames":[],"coord":[-42.7449,-5.098694],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3832030283"]},
+{"id":"t-n3832030282","names":{"local":"Parque Ideal"},"altNames":[],"coord":[-42.746239,-5.104235],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3832030282"]},
+{"id":"t-n3832030279","names":{"local":"Dirceu II"},"altNames":[],"coord":[-42.755054,-5.108176],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3832030279"]},
+{"id":"t-n3832030281","names":{"local":"Itararé"},"altNames":[],"coord":[-42.761433,-5.110971],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3832030281"]},
+{"id":"t-n13829181758","names":{"local":"Altos"},"altNames":[],"coord":[-42.457908,-5.031377],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n13829181758"]}
+],
+"services":[
+{"id":"1.1","lineId":"1","stations":"0,1,2,3,4,5,6,7,8,9","status":"open","headsign":"Itararé","sourceIds":["osm:r420628"]},
+{"id":"1.2","lineId":"1","stations":"8,7,6,5,4,3,2,1,0,9","status":"open","headsign":"Engenheiro Alberto Tavares Silva","sourceIds":["osm:r10570394"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"1":"0,1,146,1327,0;1,2,196,2238,0;2,3,337,4774,0;3,4,135,1138,0;4,5,155,1488,0;5,6,115,776,0;6,7,131,1070,0;7,8,115,772,0;8,9,2275,39659,0;8,7,115,772,0;7,6,131,1070,0;6,5,115,776,0;5,4,155,1488,0;4,3,135,1138,0;3,2,337,4774,0;2,1,196,2238,0;1,0,146,1327,0;0,9,2598,45462,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","10 of 10 stations have no step-free access information."],"updated":"2026-12-25"}
+}

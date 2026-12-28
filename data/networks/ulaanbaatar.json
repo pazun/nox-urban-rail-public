@@ -1,0 +1,39 @@
+{
+"schemaVersion":2,
+"id":"ulaanbaatar",
+"city":{"local":"Ulan Bator","es":"Ulán Bator","en":"Ulaanbaatar","ru":"Улан-Батор","ar":"أولان باتور","bg":"Улан Батор","cs":"Ulánbátar","da":"Ulan Bator","de":"Ulaanbaatar","el":"Ουλάν Μπατόρ","fa":"اولانباتور","fi":"Ulan Bator","fr":"Oulan-Bator","he":"אולן בטור","hr":"Ulan Bator","hu":"Ulánbátor","it":"Ulan Bator","ja":"ウランバートル","kk":"Ұланбатыр","ko":"울란바타르","nb":"Ulan Bator","nl":"Ulaanbaatar","pl":"Ułan Bator","pt":"Ulã Bator","ro":"Ulaanbaatar","sk":"Ulanbátar","sr":"Улан Батор","sv":"Ulan Bator","tr":"Ulan Batur","uk":"Улан-Батор","zh":"乌兰巴托"},
+"country":"MN",
+"timezone":"Asia/Ulaanbaatar",
+"population":844818,
+"names":{"local":"Ulaanbaatar"},
+"aliases":[],
+"center":[106.8964,47.90744],
+"operators":[],
+"lines":[
+{"id":"ulaanbaatar-railbus","ref":"Ulaanbaatar Railbus","names":{"local":"Ulaanbaatar Railbus","fr":"Railbus d'Oulan-bator"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","sourceIds":["osm:r19785754"]}
+],
+"stations":[
+{"id":"t-n10073823035","names":{"local":"Амгалан","en":"Amgalan"},"altNames":[],"coord":[107.014364,47.903147],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10073823035"]},
+{"id":"t-n10075834762","names":{"local":"Улаанбаатар","zh":"乌兰巴托","fr":"Oulan-Bator"},"altNames":[],"coord":[106.883856,47.908177],"status":"open","wheelchair":"limited","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10075834762"]},
+{"id":"t-n10073778041","names":{"local":"Барс-2 ᠪᠠᠷᠰ-2","en":"Bars-2"},"altNames":[],"coord":[106.832159,47.908844],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10073778041"]},
+{"id":"t-n10073768619","names":{"local":"Таван шар ᠲᠠᠪᠤᠨ ᠰᠢᠷ᠎ᠠ","en":"Tavanshar","fr":"Tavanchar"},"altNames":[],"coord":[106.816531,47.908988],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10073768619"]},
+{"id":"t-n10073768626","names":{"local":"Толгойт","en":"Tolgoit","fr":"Tolgoït"},"altNames":[],"coord":[106.778625,47.908414],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10073768626"]},
+{"id":"t-n13275886458","names":{"local":"Ulaankhuaran"},"altNames":[],"coord":[106.969152,47.907022],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n13275886458"]},
+{"id":"t-n10073815635","names":{"local":"Нарантуул зах","en":"Narantuul","fr":"Marché de Narantuul"},"altNames":[],"coord":[106.9461,47.90734],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10073815635"]},
+{"id":"t-n13275831595","names":{"local":"Dundgol"},"altNames":[],"coord":[106.930439,47.907553],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n13275831595"]}
+],
+"services":[
+{"id":"ulaanbaatar-railbus.1","lineId":"ulaanbaatar-railbus","stations":"0,1,2,3,4,5,6,7","status":"open","sourceIds":["osm:r19785754"]},
+{"id":"ulaanbaatar-railbus.2","lineId":"ulaanbaatar-railbus","stations":"7,6,5,4,3,2,1,0","status":"open","sourceIds":["osm:r19785754#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"ulaanbaatar-railbus":"0,1,1124,9770,0;1,2,466,3854,0;2,3,167,1165,0;3,4,353,2832,0;4,5,1617,14211,0;5,6,229,1719,0;6,7,168,1168,0;7,6,168,1168,0;6,5,229,1719,0;5,4,1617,14211,0;4,3,353,2832,0;3,2,167,1165,0;2,1,466,3854,0;1,0,1124,9770,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","7 of 8 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one.","1 station(s) have no English or romanised name in the source."],"updated":"2026-12-25"}
+}

@@ -1,0 +1,39 @@
+{
+"schemaVersion":2,
+"id":"waidhofen-an-der-ybbs",
+"city":{"local":"Waidhofen an der Ybbs","de":"Waidhofen an der Ybbs","en":"Waidhofen an der Ybbs","sv":"Waidhofen an der Ybbs"},
+"country":"AT",
+"timezone":"Europe/Vienna",
+"population":3644,
+"names":{"local":"Waidhofen an der Ybbs"},
+"aliases":[],
+"center":[14.77778,47.9572],
+"operators":[
+{"id":"novog","name":"NÖVOG"}
+],
+"lines":[
+{"id":"r59","ref":"R59","names":{"local":"Citybahn Waidhofen"},"mode":"light_rail","status":"open","color":"#0063a4","style":"solid","operatorId":"novog","sourceIds":["osm:r14187192"]}
+],
+"stations":[
+{"id":"t-n8224731950","names":{"local":"Waidhofen/Ybbs Pestalozzistraße"},"altNames":[],"coord":[14.789537,47.949461],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n8224731950","ref":"1","coord":[14.789537,47.949461],"wheelchair":"yes"}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8224731950"]},
+{"id":"t-n296099517","names":{"local":"Waidhofen/Ybbs Vogelsang"},"altNames":[],"coord":[14.786996,47.951449],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n296099517","ref":"1","coord":[14.786996,47.951449],"wheelchair":"yes"}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n296099517"]},
+{"id":"t-n1537977858","names":{"local":"Waidhofen/Ybbs Lokalbahn"},"altNames":[],"coord":[14.778876,47.955813],"status":"open","wheelchair":"no","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n1537977858","ref":"1","coord":[14.778876,47.955813],"wheelchair":"no"}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1537977858"]},
+{"id":"t-n296099482","names":{"local":"Waidhofen/Ybbs Schillerpark"},"altNames":[],"coord":[14.77402,47.957352],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n296099482","ref":"1","coord":[14.77402,47.957352],"wheelchair":"yes"}],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q111703103","sourceIds":["osm:n296099482"]},
+{"id":"t-n296098541","names":{"local":"Waidhofen/Ybbs Kupferschmiedgasse"},"altNames":[],"coord":[14.771192,47.960817],"status":"open","wheelchair":"no","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n296098541","ref":"1","coord":[14.771192,47.960817],"wheelchair":"no"}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n296098541"]},
+{"id":"t-n296098484","names":{"local":"Waidhofen an der Ybbs"},"altNames":[],"coord":[14.766084,47.9683],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n296098484","ref":"102","coord":[14.766084,47.9683],"wheelchair":"yes"}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n296098484"]}
+],
+"services":[
+{"id":"r59.1","lineId":"r59","stations":"0,1,2,3,4,5","status":"open","headsign":"Waidhofen an der Ybbs","platforms":["1","1","1","1","1","102"],"sourceIds":["osm:r14187190"]},
+{"id":"r59.2","lineId":"r59","stations":"5,4,3,2,1,0","status":"open","headsign":"Waidhofen/Ybbs Pestalozzistraße","platforms":["102","1","1","1","1","1"],"sourceIds":["osm:r14187191"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"r59":"0,1,84,291,0;1,2,116,786,0;2,3,93,403,0;3,4,100,514,0;4,5,129,1025,0;5,4,129,1025,0;4,3,100,514,0;3,2,93,403,0;2,1,116,786,0;1,0,84,291,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet."],"updated":"2026-12-25"}
+}

@@ -1,0 +1,45 @@
+{
+"schemaVersion":2,
+"id":"kanchipuram",
+"city":{"local":"Kanchipuram","en":"Kanchipuram","de":"Kanchipuram","es":"Kanchipuram","fi":"Kanchipuram","fr":"Kanchipuram","it":"Kanchipuram","nl":"Kanchipuram","pl":"Kanchipuram","pt":"Kanchipuram","sv":"Kanchipuram","ru":"Канчипурам","ar":"كانتشيبورام","cs":"Káňčipuram","fa":"کانچیپورام","he":"קנצ'יפוראם","hu":"Káncsipuram","ja":"カーンチプラム","ko":"칸치푸람","nb":"Kānchipuram","tr":"Kanchipuram","uk":"Канчіпурам","zh":"甘吉布勒姆","el":"Καντσίπουραμ"},
+"country":"IN",
+"timezone":"Asia/Kolkata",
+"population":221715,
+"names":{"local":"Kanchipuram"},
+"aliases":[],
+"center":[79.80501,12.8407],
+"operators":[
+{"id":"chennai-suburban-railway","name":"Chennai Suburban Railway"}
+],
+"lines":[
+{"id":"south-west-line","ref":"South West Line","names":{"local":"Chengalpattu - Arakkonam suburban line"},"mode":"commuter","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"chennai-suburban-railway","sourceIds":["osm:r1289049"]}
+],
+"stations":[
+{"id":"r-n261712727","names":{"local":"Chengalpattu Junction"},"altNames":[],"coord":[79.98093,12.693351],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n261712727"]},
+{"id":"r-n261713038","names":{"local":"Reddipalayam"},"altNames":[],"coord":[79.953204,12.728117],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n261713038"]},
+{"id":"r-n261713045","names":{"local":"Villiyambakkam"},"altNames":[],"coord":[79.934146,12.751865],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n261713045"]},
+{"id":"r-n3725756379","names":{"local":"Palur"},"altNames":[],"coord":[79.906907,12.766346],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q87935381","sourceIds":["osm:n3725756379"]},
+{"id":"r-n2048191334","names":{"local":"Pazhaya Seevaram"},"altNames":[],"coord":[79.877826,12.7767],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q63369216","sourceIds":["osm:n2048191334"]},
+{"id":"r-n261716087","names":{"local":"Walajabad"},"altNames":[],"coord":[79.818583,12.796826],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q63357286","sourceIds":["osm:n261716087"]},
+{"id":"r-n2048191333","names":{"local":"Nathapettai"},"altNames":[],"coord":[79.755826,12.823861],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n2048191333"]},
+{"id":"r-n261716103","names":{"local":"Kanchipuram East"},"altNames":[],"coord":[79.712198,12.840861],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q63356221","sourceIds":["osm:n261716103"]},
+{"id":"r-n256777901","names":{"local":"Kanchipuram","ja":"カーンチープラム"},"altNames":[],"coord":[79.705116,12.848346],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q15233410","sourceIds":["osm:n256777901"]},
+{"id":"r-n267158149","names":{"local":"Tirumalpur"},"altNames":[],"coord":[79.673763,12.956567],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q63356220","sourceIds":["osm:n267158149"]},
+{"id":"r-n2048214335","names":{"local":"Takkolam"},"altNames":[],"coord":[79.677479,13.024353],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q63357167","sourceIds":["osm:n2048214335"]},
+{"id":"r-n5273664184","names":{"local":"Arakkonam Junction"},"altNames":[],"coord":[79.664118,13.081175],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q15185945","sourceIds":["osm:n5273664184"]}
+],
+"services":[
+{"id":"south-west-line.1","lineId":"south-west-line","stations":"0,1,2,3,4,5,6,7,8,9,10,11","status":"open","headsign":"Arakkonam","sourceIds":["osm:r1289049"]},
+{"id":"south-west-line.2","lineId":"south-west-line","stations":"11,10,9,8,7,6,5,4,3,2,1,0","status":"open","sourceIds":["osm:r1289049#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"south-west-line":"0,1,303,4919,0;1,2,233,3383,0;2,3,232,3364,0;3,4,233,3377,0;4,5,393,6906,0;5,6,421,7505,0;6,7,323,5363,0;7,8,137,1273,0;8,9,655,12669,0;9,10,429,7695,0;10,11,623,11957,0;11,10,623,11957,0;10,9,429,7695,0;9,8,655,12669,0;8,7,137,1273,0;7,6,323,5363,0;6,5,421,7505,0;5,4,393,6906,0;4,3,233,3377,0;3,2,232,3364,0;2,1,233,3383,0;1,0,303,4919,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","12 of 12 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

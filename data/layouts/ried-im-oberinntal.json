@@ -1,0 +1,17 @@
+{
+"schemaVersion":2,
+"networkId":"ried-im-oberinntal",
+"origin":"generated",
+"nodes":[
+{"id":"r-n1684036704","stations":["r-n1684036704"],"x":168,"y":0},
+{"id":"r-n240129157","stations":["r-n240129157"],"x":112,"y":0},
+{"id":"r-n240129222","stations":["r-n240129222"],"x":56,"y":0},
+{"id":"r-n240129620","stations":["r-n240129620"],"x":0,"y":0}
+],
+"edges":[
+{"a":"r-n1684036704","b":"r-n240129157","lines":["u"],"points":[]},
+{"a":"r-n240129157","b":"r-n240129222","lines":["u"],"points":[]},
+{"a":"r-n240129222","b":"r-n240129620","lines":["u"],"points":[]}
+],
+"labels":{}
+}

@@ -1,0 +1,41 @@
+{
+"schemaVersion":2,
+"id":"yenakiieve",
+"city":{"local":"Yenakiyeve","ru":"Енакиево","ar":"يناكييف","bg":"Енакиево","cs":"Jenakijeve","da":"Jenakijeve","de":"Jenakijewe","el":"Γιενακίεβε","en":"Yenakiieve","es":"Yenákiieve","fa":"یناکییف","fi":"Jenakijeve","fr":"Ienakiieve","he":"ינקייבו","hu":"Jenakijeve","it":"Jenakijeve","ja":"イェナーキイェヴェ","ko":"예나키예베","nb":"Jenakijeve","nl":"Jenakijeve","pl":"Jenakijewe","pt":"Ienakiieve","ro":"Ienakiieve","sr":"Јенакијеве","sv":"Jenakijeve","tr":"Yenakiyeve","uk":"Єнакієве","zh":"叶纳基耶韦"},
+"country":"UA",
+"timezone":"Europe/Kyiv",
+"population":76673,
+"names":{"local":"Yenakiieve"},
+"aliases":[],
+"center":[38.21126,48.22592],
+"operators":[
+{"id":"op-1","name":"Енакиево"},
+{"id":"op-2","name":"Енакиево"}
+],
+"lines":[
+{"id":"tram-1","ref":"1","names":{"local":"Трамвай №1"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"op-1","sourceIds":["osm:r1940197"]},
+{"id":"tram-3","ref":"3","names":{"local":"Трамвай №3"},"mode":"tram","status":"open","color":"#d62f3a","colorAssigned":true,"style":"solid","operatorId":"op-2","sourceIds":["osm:r1940196"]}
+],
+"stations":[
+{"id":"t-n1567553201","names":{"local":"Червоне містечко"},"altNames":[],"coord":[38.220823,48.197739],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1567553201"]},
+{"id":"t-n1567553271","names":{"local":"Черемушки"},"altNames":[],"coord":[38.18253,48.235955],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1567553271"]},
+{"id":"t-n1348970444","names":{"local":"Шахта \"Червоний Жовтень\""},"altNames":[],"coord":[38.230434,48.244059],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1348970444"]}
+],
+"services":[
+{"id":"tram-1.1","lineId":"tram-1","stations":"0,1","status":"open","sourceIds":["osm:r1940192"]},
+{"id":"tram-1.2","lineId":"tram-1","stations":"1,0","status":"open","sourceIds":["osm:r1940193"]},
+{"id":"tram-3.1","lineId":"tram-3","stations":"1,2","status":"open","sourceIds":["osm:r1940194"]},
+{"id":"tram-3.2","lineId":"tram-3","stations":"2,1","status":"open","sourceIds":["osm:r1940195"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"tram-1":"0,1,792,6789,0;1,0,792,6789,0",
+"tram-3":"1,2,739,6310,0;2,1,739,6310,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","3 of 3 stations have no step-free access information.","2 line(s) have no operator colour in the source; Nox Urban Rail assigned one.","3 station(s) have no English or romanised name in the source."],"updated":"2026-12-25"}
+}

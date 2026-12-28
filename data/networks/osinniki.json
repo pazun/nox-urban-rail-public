@@ -1,0 +1,55 @@
+{
+"schemaVersion":2,
+"id":"osinniki",
+"city":{"local":"Osinniki","ru":"Осинники","pl":"Osinniki","ar":"أوسينيكي","bg":"Осинники","cs":"Osinniki","de":"Ossinniki","en":"Osinniki","es":"Osinniki","fa":"اوسینیکی","fi":"Osinniki","fr":"Ossinniki","hu":"Oszinnyiki","it":"Osinniki","ja":"オシンニキ","nb":"Osinniki","nl":"Osinniki","pt":"Osinniki","ro":"Osinniki","sk":"Osinniki","sr":"Осиники","tr":"Osinniki","uk":"Осінники","zh":"奧辛尼基"},
+"country":"RU",
+"timezone":"Asia/Novokuznetsk",
+"population":48919,
+"names":{"local":"Osinniki"},
+"aliases":[],
+"center":[87.33428,53.61553],
+"operators":[],
+"lines":[
+{"id":"tram-3","ref":"3","names":{"local":"Трамвай 3: Вокзал - Южная"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","sourceIds":["osm:r11702203","osm:r11702204"]},
+{"id":"tram-4","ref":"4","names":{"local":"Трамвай 4: РМЗ - Южная"},"mode":"tram","status":"open","color":"#d62f3a","colorAssigned":true,"style":"solid","sourceIds":["osm:r11702205","osm:r11702206"]}
+],
+"stations":[
+{"id":"t-n11680933436","names":{"local":"РМЗ"},"altNames":[],"coord":[87.362472,53.630134],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n11680933436","coord":[87.362263,53.6300658]},{"id":"t-n11688142345","coord":[87.3626811,53.6302016]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11680933436","osm:n11688142345"]},
+{"id":"t-n11688142354","names":{"local":"Травмпункт"},"altNames":[],"coord":[87.349247,53.630251],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n11688142354","coord":[87.3501733,53.630761]},{"id":"t-n11688142355","coord":[87.3483216,53.6297409]}],"interchangeSec":182,"interchangeBasis":"estimated","sourceIds":["osm:n11688142354","osm:n11688142355"]},
+{"id":"t-n11680933422","names":{"local":"Травматология"},"altNames":[],"coord":[87.349465,53.630276],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n11680933422","coord":[87.3494865,53.6303047]},{"id":"t-n11680933423","coord":[87.3494439,53.6302471]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11680933422","osm:n11680933423"]},
+{"id":"t-n11680933420","names":{"local":"Мечеть"},"altNames":[],"coord":[87.346923,53.628953],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n11680933420","coord":[87.3469337,53.628976]},{"id":"t-n11680933421","coord":[87.3469129,53.6289298]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11680933420","osm:n11680933421"]},
+{"id":"t-n11680933416","names":{"local":"ДК \"Октябрь\""},"altNames":[],"coord":[87.342992,53.627474],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n11680933416","coord":[87.3429659,53.6274477]},{"id":"t-n11680933417","coord":[87.3430179,53.6275]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11680933416","osm:n11680933417"]},
+{"id":"t-n11680933414","names":{"local":"Улица Будённого"},"altNames":[],"coord":[87.338347,53.624856],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n11680933414","coord":[87.338402,53.6248706]},{"id":"t-n11680933415","coord":[87.3382922,53.6248416]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11680933414","osm:n11680933415"]},
+{"id":"t-n11680933412","names":{"local":"Улица Ленина"},"altNames":[],"coord":[87.332477,53.622019],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n11680933412","coord":[87.3324396,53.6219994]},{"id":"t-n11680933413","coord":[87.3325142,53.6220377]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11680933412","osm:n11680933413"]},
+{"id":"t-n11680933410","names":{"local":"Горотдел"},"altNames":[],"coord":[87.329241,53.619127],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n11680933410","coord":[87.3292205,53.6190935]},{"id":"t-n11680933411","coord":[87.3292611,53.6191596]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11680933410","osm:n11680933411"]},
+{"id":"t-n11680933407","names":{"local":"ДК \"Шахтёр\""},"altNames":[],"coord":[87.331783,53.613505],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n11680933407","coord":[87.3318083,53.6134456]},{"id":"t-n11680933408","coord":[87.331758,53.6135651]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11680933407","osm:n11680933408"]},
+{"id":"t-n11680933405","names":{"local":"Почта"},"altNames":[],"coord":[87.332117,53.609978],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n11680933405","coord":[87.3320927,53.6100184]},{"id":"t-n11680933406","coord":[87.332142,53.6099371]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11680933405","osm:n11680933406"]},
+{"id":"t-n11680933403","names":{"local":"Площадь Соколова"},"altNames":[],"coord":[87.332125,53.606522],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n11680933403","coord":[87.3321026,53.6065608]},{"id":"t-n11680933404","coord":[87.332148,53.6064839]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11680933403","osm:n11680933404"]},
+{"id":"t-n11680933401","names":{"local":"Восход"},"altNames":[],"coord":[87.332119,53.601914],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n11680933401","coord":[87.3321416,53.6018831]},{"id":"t-n11680933402","coord":[87.3320972,53.601945]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11680933401","osm:n11680933402"]},
+{"id":"t-n11680933399","names":{"local":"Свято-Троицкий храм"},"altNames":[],"coord":[87.332099,53.598544],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n11680933399","coord":[87.3320792,53.5986891]},{"id":"t-n11680933400","coord":[87.3321189,53.5983983]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11680933399","osm:n11680933400"]},
+{"id":"t-n6982057692","names":{"local":"РКЦ"},"altNames":[],"coord":[87.33223,53.597238],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6982057692"]},
+{"id":"t-n11680933397","names":{"local":"Сбербанк"},"altNames":[],"coord":[87.330848,53.59509],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n11680933397","coord":[87.3308426,53.5950441]},{"id":"t-n11680933398","coord":[87.3308528,53.5951358]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11680933397","osm:n11680933398"]},
+{"id":"t-n11680933396","names":{"local":"Южная"},"altNames":[],"coord":[87.329024,53.592808],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11680933396"]},
+{"id":"t-n7966187858","names":{"local":"Вокзал"},"altNames":[],"coord":[87.313623,53.622054],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7966187858"]},
+{"id":"t-n11680936074","names":{"local":"Тобольская улица"},"altNames":[],"coord":[87.316481,53.619046],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11680936074"]},
+{"id":"t-n11680933465","names":{"local":"Трамвайное управление"},"altNames":[],"coord":[87.323176,53.619836],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11680933465"]},
+{"id":"t-n11680933454","names":{"local":"Диспетчерская"},"altNames":[],"coord":[87.328816,53.621049],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11680933454"]}
+],
+"services":[
+{"id":"tram-3.1","lineId":"tram-3","stations":"16,17,18,19,7,8,9,10,11,12,13,14","status":"open","headsign":"Южная","sourceIds":["osm:r11702203"]},
+{"id":"tram-3.2","lineId":"tram-3","stations":"15,14,13,12,11,10,9,8,7,19,18,17,16","status":"open","headsign":"Вокзал","sourceIds":["osm:r11702204"]},
+{"id":"tram-4.1","lineId":"tram-4","stations":"0,1,2,1,3,4,5,6,7,8,9,10,11,12,13,14","status":"open","headsign":"Южная","sourceIds":["osm:r11702205"]},
+{"id":"tram-4.2","lineId":"tram-4","stations":"15,14,13,12,11,10,9,8,7,6,5,4,3,1,2,1,0","status":"open","headsign":"РМЗ","sourceIds":["osm:r11702206"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"tram-3":"16,17,82,400,0;17,18,88,450,0;18,19,82,399,0;19,7,77,352,0;7,8,122,753,0;8,9,82,393,0;9,10,81,384,0;10,11,95,512,0;11,12,80,375,0;12,13,54,145,0;13,14,66,256,0;15,14,69,281,0;14,13,66,256,0;13,12,54,145,0;12,11,80,375,0;11,10,95,512,0;10,9,81,384,0;9,8,82,393,0;8,7,122,753,0;7,19,77,352,0;19,18,82,399,0;18,17,88,450,0;17,16,82,400,0",
+"tram-4":"0,1,142,936,0;1,2,36,13,0;2,1,36,13,0;1,3,61,210,0;3,4,72,308,0;4,5,85,424,0;5,6,95,512,0;6,7,84,416,0;7,8,122,753,0;8,9,82,393,0;9,10,81,384,0;10,11,95,512,0;11,12,80,375,0;12,13,54,145,0;13,14,66,256,0;15,14,69,281,0;14,13,66,256,0;13,12,54,145,0;12,11,80,375,0;11,10,95,512,0;10,9,81,384,0;9,8,82,393,0;8,7,122,753,0;7,6,84,416,0;6,5,95,512,0;5,4,85,424,0;4,3,72,308,0;3,1,61,210,0;1,0,142,936,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","Stops of 4, 3 were read off the mapped track, because the route itself lists none.","20 of 20 stations have no step-free access information.","2 line(s) have no operator colour in the source; Nox Urban Rail assigned one.","20 station(s) have no English or romanised name in the source."],"updated":"2026-12-25"}
+}

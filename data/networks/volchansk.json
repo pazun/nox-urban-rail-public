@@ -1,0 +1,44 @@
+{
+"schemaVersion":2,
+"id":"volchansk",
+"city":{"local":"Volchansk","pl":"Wołczańsk","ru":"Волчанск","cs":"Volčansk","fr":"Voltchansk","ja":"ヴォルチャンスク","sv":"Voltjansk","zh":"沃爾昌斯克","it":"Volčansk","sk":"Volčansk","ar":"فولتشانسك","bg":"Волчанск","de":"Woltschansk","el":"Βολτσάνσκ","en":"Volchansk","fa":"وولچانسک","ko":"볼찬스크","nb":"Voltsjansk","nl":"Voltsjansk","sr":"Волчанск","tr":"Volçansk","uk":"Волчанськ"},
+"country":"RU",
+"timezone":"Asia/Yekaterinburg",
+"population":10403,
+"names":{"local":"Volchansk"},
+"aliases":[],
+"center":[60.03317,59.90921],
+"operators":[
+{"id":"op-1","name":"МУП \"Волчанский автоэлектротранспорт\""}
+],
+"lines":[
+{"id":"tram-1","ref":"1","names":{"local":"Трамвай 1: Волчанский трамвай","en":"Tram 1: Volchansk Tram"},"mode":"tram","status":"open","color":"#ec1313","style":"solid","operatorId":"op-1","sourceIds":["osm:r21650430"]}
+],
+"stations":[
+{"id":"t-n5291516186","names":{"local":"Волчанка","en":"Volchanka"},"altNames":[],"coord":[60.021258,59.892654],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5291516186"]},
+{"id":"t-n5291516195","names":{"local":"Трамвайное депо","en":"Tram Depot"},"altNames":[],"coord":[60.020045,59.893712],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5291516195"]},
+{"id":"t-n5291518137","names":{"local":"Трамвайное депо - Управление разреза","en":"Tram Depot - Coal mine administration"},"altNames":[],"coord":[60.019973,59.894573],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5291518137"]},
+{"id":"t-n6198791367","names":{"local":"Автошкола \"Вираж\"","en":"Virazh driving school"},"altNames":[],"coord":[60.016877,59.8963],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6198791367"]},
+{"id":"t-n6198791370","names":{"local":"Площадь Гогия","en":"Gogia Square"},"altNames":[],"coord":[60.013121,59.899633],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6198791370"]},
+{"id":"t-n14402629196","names":{"local":"Школа №26","en":"School No.26"},"altNames":[],"coord":[60.014818,59.901128],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n14402629196","coord":[60.014667,59.900996]},{"id":"t-n14402629197","coord":[60.014968,59.901261]}],"interchangeSec":61,"interchangeBasis":"estimated","sourceIds":["osm:n14402629196","osm:n14402629197"]},
+{"id":"t-n5291518154","names":{"local":"Комсомольский парк","en":"Komsomolskiy Park"},"altNames":[],"coord":[60.018516,59.904406],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5291518154"]},
+{"id":"t-n5291518155","names":{"local":"Кулацкий посёлок (по требованию)","en":"Kulaks settlement (flag stop)"},"altNames":[],"coord":[60.023732,59.908824],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5291518155"]},
+{"id":"t-n5291518327","names":{"local":"Первомайская улица - Парк-набережная","en":"Pervomayskaya street - The Quay Park"},"altNames":[],"coord":[60.066727,59.936341],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5291518327"]},
+{"id":"t-n5291518334","names":{"local":"Базарная улица","en":"Bazarnaya Street"},"altNames":[],"coord":[60.070753,59.936631],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5291518334"]},
+{"id":"t-n5291518364","names":{"local":"Лесная Волчанка - Автовокзал","en":"Lesnaya Volchanka - Bus terminal"},"altNames":[],"coord":[60.07901,59.937065],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5291518364"]}
+],
+"services":[
+{"id":"tram-1.1","lineId":"tram-1","stations":"0,1,2,3,4,5,6,7,8,9,10","status":"open","headsign":"Лесная Волчанка","sourceIds":["osm:r10379599"]},
+{"id":"tram-1.2","lineId":"tram-1","stations":"10,9,8,7,6,5,4,3,2,0","status":"open","headsign":"Волчанка","sourceIds":["osm:r10379600"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"tram-1":"0,1,56,164,0;1,2,49,100,0;2,3,67,258,0;3,4,90,472,0;4,5,59,191,0;5,6,85,419,0;6,7,101,571,0;7,8,566,4752,0;8,9,63,229,0;9,10,100,559,0;10,9,100,559,0;9,8,63,229,0;8,7,566,4752,0;7,6,101,571,0;6,5,85,419,0;5,4,59,191,0;4,3,90,472,0;3,2,67,258,0;2,0,65,241,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","11 of 11 stations have no step-free access information."],"updated":"2026-12-25"}
+}

@@ -1,0 +1,17 @@
+{
+"schemaVersion":2,
+"networkId":"santiago-del-estero",
+"origin":"generated",
+"nodes":[
+{"id":"t-n4401897115","stations":["t-n4401897115"],"x":0,"y":112},
+{"id":"t-n4401897114","stations":["t-n4401897114"],"x":37.3,"y":74.7},
+{"id":"t-n4401897116","stations":["t-n4401897116"],"x":74.7,"y":37.3},
+{"id":"t-n6278731551","stations":["t-n6278731551"],"x":112,"y":0}
+],
+"edges":[
+{"a":"t-n4401897114","b":"t-n4401897115","lines":["tad"],"points":[]},
+{"a":"t-n4401897114","b":"t-n4401897116","lines":["tad"],"points":[]},
+{"a":"t-n4401897116","b":"t-n6278731551","lines":["tad"],"points":[]}
+],
+"labels":{}
+}

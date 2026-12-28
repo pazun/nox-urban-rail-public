@@ -1,0 +1,34 @@
+{
+"schemaVersion":2,
+"id":"kahului",
+"city":{"local":"Kahului","ar":"كاولوي","da":"Kahului","de":"Kahului","el":"Καχουλούι","en":"Kahului","es":"Kahului","fa":"کاهیلوئی","fi":"Kahului","fr":"Kahului","he":"קאהולואי","it":"Kahului","ja":"カフルイ","ko":"카훌루이","nb":"Kahului","nl":"Kahului","pl":"Kahului","pt":"Kahului","ru":"Кахулуи","sr":"Кахулуј","sv":"Kahului","tr":"Kahului","uk":"Кахулуї","zh":"卡胡盧伊"},
+"country":"US",
+"timezone":"Pacific/Honolulu",
+"population":26337,
+"names":{"local":"Kahului"},
+"aliases":[],
+"center":[-156.4388,20.8932],
+"operators":[],
+"lines":[
+{"id":"kahului-airport-rent-a-car-center-tram","ref":"Kahului Airport Rent-A-C","names":{"local":"Kahului Airport Rent-A-Car Center Tram"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","sourceIds":["osm:r10726311"]}
+],
+"stations":[
+{"id":"t-n7223933271","names":{"local":"Arrivals Station"},"altNames":[],"coord":[-156.437516,20.894698],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7223933271"]},
+{"id":"t-n7223933273","names":{"local":"Rental Car Center Station"},"altNames":[],"coord":[-156.440327,20.891371],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7223933273"]},
+{"id":"t-n7223933272","names":{"local":"Departures Station"},"altNames":[],"coord":[-156.438563,20.893522],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n7223933272","coord":[-156.438533,20.893503]},{"id":"t-n9320806546","coord":[-156.438593,20.893541]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7223933272","osm:n9320806546"]}
+],
+"services":[
+{"id":"kahului-airport-rent-a-car-center-tram.1","lineId":"kahului-airport-rent-a-car-center-tram","stations":"0,1,2","status":"open","sourceIds":["osm:r10726311"]},
+{"id":"kahului-airport-rent-a-car-center-tram.2","lineId":"kahului-airport-rent-a-car-center-tram","stations":"2,1,0","status":"open","sourceIds":["osm:r10726311#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"kahului-airport-rent-a-car-center-tram":"0,1,91,474,0;1,2,72,302,0;2,1,72,302,0;1,0,91,474,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","3 of 3 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

@@ -1,0 +1,32 @@
+{
+"schemaVersion":2,
+"id":"lagny-sur-marne",
+"city":{"local":"Lagny-sur-Marne","en":"Lagny-sur-Marne"},
+"country":"FR",
+"timezone":"Europe/Paris",
+"population":20649,
+"names":{"local":"Lagny-sur-Marne"},
+"aliases":[],
+"center":[2.77768,48.87193],
+"operators":[],
+"lines":[
+{"id":"horse-drawn-streetcars","ref":"Horse-Drawn Streetcars","names":{"local":"Horse-Drawn Streetcars"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","loop":true,"sourceIds":["osm:r16642809"]}
+],
+"stations":[
+{"id":"t-n11310238083","names":{"local":"Town Square"},"altNames":[],"coord":[2.778819,48.871078],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n11310238083","coord":[2.778798,48.871082]},{"id":"t-n2932069973","coord":[2.778841,48.871074]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11310238083","osm:n2932069973"]},
+{"id":"t-n11310238082","names":{"local":"Central Plaza"},"altNames":[],"coord":[2.776544,48.872773],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11310238082"]}
+],
+"services":[
+{"id":"horse-drawn-streetcars.1","lineId":"horse-drawn-streetcars","stations":"0,1,0","status":"open","sourceIds":["osm:r16642809"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"horse-drawn-streetcars":"0,1,70,290,0;1,0,70,290,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","2 of 2 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

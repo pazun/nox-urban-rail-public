@@ -1,0 +1,61 @@
+{
+"schemaVersion":2,
+"id":"hakodate",
+"city":{"local":"Hakodate","fr":"Hakodate","ru":"Хакодате","uk":"Хакодате","ar":"هاكوداته","bg":"Хакодате","cs":"Hakodate","da":"Hakodate","de":"Hakodate","el":"Χακοντάτε","en":"Hakodate","es":"Hakodate","fa":"هاکوداته، هوکایدو","fi":"Hakodate","he":"הקודאטה","hu":"Hakodate","it":"Hakodate","ja":"函館市","ko":"하코다테시","nb":"Hakodate","nl":"Hakodate","pl":"Hakodate","pt":"Hakodate","ro":"Hakodate","sk":"Hakodate","sr":"Хакодате","sv":"Hakodate","tr":"Hakodate","zh":"函館市"},
+"country":"JP",
+"timezone":"Asia/Tokyo",
+"population":275730,
+"names":{"local":"Hakodate"},
+"aliases":[],
+"center":[140.74674,41.77691],
+"operators":[
+{"id":"op-1","name":"Hakodate City Tram Department"},
+{"id":"op-2","name":"Hakodate City Tram Department"}
+],
+"lines":[
+{"id":"tram-2","ref":"2","names":{"local":"函館市電2系統","en":"Hakodate City Tram Route 2"},"mode":"tram","status":"open","color":"#ff0000","style":"solid","operatorId":"op-1","sourceIds":["osm:r1930406"]},
+{"id":"tram-5","ref":"5","names":{"local":"函館市電5系統","en":"Hakodate City Tram Route 5"},"mode":"tram","status":"open","color":"#0000ff","style":"solid","operatorId":"op-2","sourceIds":["osm:r1930407"]}
+],
+"stations":[
+{"id":"t-n264462937","names":{"local":"堀川町","en":"Horikawachō","ko":"호리카와초"},"altNames":[],"coord":[140.744048,41.7805],"status":"open","wheelchair":"no","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n264462937"]},
+{"id":"t-n264463166","names":{"local":"昭和橋","en":"Shōwa-Bashi","ko":"쇼와바시(소화교)"},"altNames":[],"coord":[140.740773,41.777918],"status":"open","wheelchair":"no","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n264463166"]},
+{"id":"t-n264463229","names":{"local":"千代台","en":"Chiyogadai","ko":"지요가다이"},"altNames":[],"coord":[140.748421,41.783995],"status":"open","wheelchair":"no","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n264463229"]},
+{"id":"t-n264463222","names":{"local":"中央病院前","en":"Chūō Byōin","ko":"주오뵤인마에(중앙 병원 앞)"},"altNames":[],"coord":[140.750919,41.786599],"status":"open","wheelchair":"no","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n264463222"]},
+{"id":"t-n264463314","names":{"local":"五稜郭公園前","en":"Goryokaku-Koen-Mae","ko":"고료카쿠코엔마에(고료카쿠공원 앞)"},"altNames":[],"coord":[140.752301,41.789238],"status":"open","wheelchair":"no","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n264463314"]},
+{"id":"t-n264462621","names":{"local":"谷地頭","en":"Yachigashira","ko":"야치가시라"},"altNames":[],"coord":[140.716413,41.753296],"status":"open","wheelchair":"no","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q11632791","sourceIds":["osm:n264462621"]},
+{"id":"t-n4138524096","names":{"local":"青柳町","en":"Aoyagichō","ko":"아오야기초"},"altNames":[],"coord":[140.718463,41.756492],"status":"open","wheelchair":"no","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4138524096"]},
+{"id":"t-n264462714","names":{"local":"十字街","en":"Jujigai","ko":"주지가이"},"altNames":[],"coord":[140.719281,41.764345],"status":"open","wheelchair":"no","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n264462714"]},
+{"id":"t-n264462779","names":{"local":"市役所前","en":"Shiyakusho Mae","ko":"시야쿠쇼마에(시청 앞)"},"altNames":[],"coord":[140.725699,41.769578],"status":"open","wheelchair":"no","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n264462779"]},
+{"id":"t-n264462573","names":{"local":"函館駅前","en":"Hakodateekimae","ko":"하코다테에키마에"},"altNames":[],"coord":[140.727866,41.772356],"status":"open","wheelchair":"no","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q116458029","sourceIds":["osm:n264462573"]},
+{"id":"t-n264462571","names":{"local":"松風町","en":"Matsukazechō","ko":"마쓰카제초"},"altNames":[],"coord":[140.733031,41.771334],"status":"open","wheelchair":"no","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n264462571"]},
+{"id":"t-n264463147","names":{"local":"新川町","en":"Shinkawa-Chō","ko":"신카와초(하코다테)"},"altNames":[],"coord":[140.735396,41.773591],"status":"open","wheelchair":"no","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n264463147"]},
+{"id":"t-n264463326","names":{"local":"千歳町","en":"Chitose","ko":"지토세초(하코다테)"},"altNames":[],"coord":[140.738204,41.775842],"status":"open","wheelchair":"no","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n264463326"]},
+{"id":"t-n3350482612","names":{"local":"杉並町","en":"Suginamichō","ko":"스기나미초"},"altNames":[],"coord":[140.758272,41.788753],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3350482612"]},
+{"id":"t-n264462956","names":{"local":"柏木町","en":"Kashiwagichō","ko":"카시와기초"},"altNames":[],"coord":[140.765342,41.787941],"status":"open","wheelchair":"no","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n264462956"]},
+{"id":"t-n264462973","names":{"local":"競馬場前","en":"Keibajo-Mae","ko":"게이바조마에(하코다테)"},"altNames":[],"coord":[140.776544,41.784197],"status":"open","wheelchair":"no","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n264462973"]},
+{"id":"t-n264462943","names":{"local":"深堀町","en":"Fukaborichō","ko":"후카보리초"},"altNames":[],"coord":[140.770008,41.787157],"status":"open","wheelchair":"no","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n264462943"]},
+{"id":"t-n264462992","names":{"local":"駒場車庫前","en":"Komaba-Shako Mae","ko":"고마바샤코마에"},"altNames":[],"coord":[140.779583,41.783111],"status":"open","wheelchair":"no","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n264462992"]},
+{"id":"t-n264463369","names":{"local":"函館アリーナ前","en":"Hakodate-Arena Mae"},"altNames":[],"coord":[140.782447,41.781909],"status":"open","wheelchair":"no","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n264463369"]},
+{"id":"t-n264463511","names":{"local":"湯の川温泉","en":"Yunokawa-Onsen"},"altNames":[],"coord":[140.785171,41.78004],"status":"open","wheelchair":"no","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n264463511"]},
+{"id":"t-n264463086","names":{"local":"湯の川","en":"Yunokawa"},"altNames":[],"coord":[140.790122,41.781102],"status":"open","wheelchair":"no","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q11563418","sourceIds":["osm:n264463086"]},
+{"id":"t-n264462748","names":{"local":"函館どつく前","en":"Hakodate Dock-Mae","ko":"하코다테도크마에"},"altNames":[],"coord":[140.704322,41.773129],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q10896700","sourceIds":["osm:n264462748"]},
+{"id":"t-n264462724","names":{"local":"末広町","en":"Suehirochō","ko":"스에히로초"},"altNames":[],"coord":[140.712503,41.766605],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n264462724"]}
+],
+"services":[
+{"id":"tram-2.1","lineId":"tram-2","stations":"5,6,7,8,9,10,11,12,1,0,2,3,4,13,14,16,15,17,18,19,20","status":"open","headsign":"湯の川","sourceIds":["osm:r1930406"]},
+{"id":"tram-2.2","lineId":"tram-2","stations":"20,19,18,17,15,16,14,13,4,3,2,0,1,12,11,10,9,8,7,6,5","status":"open","sourceIds":["osm:r1930406#reverse"]},
+{"id":"tram-5.1","lineId":"tram-5","stations":"21,22,7,8,9,10,11,12,1,0,2,3,4,13,14,16,15,17,18,19,20","status":"open","headsign":"湯の川","sourceIds":["osm:r1930407"]},
+{"id":"tram-5.2","lineId":"tram-5","stations":"20,19,18,17,15,16,14,13,4,3,2,0,1,12,11,10,9,8,7,22,21","status":"open","sourceIds":["osm:r1930407#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"tram-2":"5,6,83,402,0;6,7,153,1033,0;7,8,126,796,0;8,9,78,358,0;9,10,92,487,0;10,11,73,319,0;11,12,76,342,0;12,1,73,314,0;1,0,82,395,0;0,2,97,532,0;2,3,79,365,0;3,4,78,357,0;4,13,93,498,0;13,14,104,593,0;14,16,82,400,0;16,15,109,635,0;15,17,69,280,0;17,18,68,273,0;18,19,72,310,0;19,20,88,454,0;20,19,88,454,0;19,18,72,310,0;18,17,68,273,0;17,15,69,280,0;15,16,109,635,0;16,14,82,400,0;14,13,104,593,0;13,4,93,498,0;4,3,78,357,0;3,2,79,365,0;2,0,97,532,0;0,1,82,395,0;1,12,73,314,0;12,11,76,342,0;11,10,73,319,0;10,9,92,487,0;9,8,78,358,0;8,7,126,796,0;7,6,153,1033,0;6,5,83,402,0",
+"tram-5":"21,22,150,1009,0;22,7,112,669,0;7,8,126,796,0;8,9,78,358,0;9,10,92,487,0;10,11,73,319,0;11,12,76,342,0;12,1,73,314,0;1,0,82,395,0;0,2,97,532,0;2,3,79,365,0;3,4,78,356,0;4,13,93,498,0;13,14,104,593,0;14,16,82,400,0;16,15,109,635,0;15,17,69,280,0;17,18,68,273,0;18,19,72,310,0;19,20,88,454,0;20,19,88,454,0;19,18,72,310,0;18,17,68,273,0;17,15,69,280,0;15,16,109,635,0;16,14,82,400,0;14,13,104,593,0;13,4,93,498,0;4,3,78,356,0;3,2,79,365,0;2,0,97,532,0;0,1,82,395,0;1,12,73,314,0;12,11,76,342,0;11,10,73,319,0;10,9,92,487,0;9,8,78,358,0;8,7,126,796,0;7,22,112,669,0;22,21,150,1009,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","1 route variant(s) were put in order from their track because the source lists stops out of order.","3 of 23 stations have no step-free access information."],"updated":"2026-12-25"}
+}

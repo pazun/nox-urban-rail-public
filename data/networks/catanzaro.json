@@ -1,0 +1,48 @@
+{
+"schemaVersion":2,
+"id":"catanzaro",
+"city":{"local":"Catanzaro","en":"Catanzaro"},
+"country":"IT",
+"timezone":"Europe/Rome",
+"population":78970,
+"names":{"local":"Catanzaro"},
+"aliases":[],
+"center":[16.60202,38.87092],
+"operators":[
+{"id":"ferrovie-della-calabria","name":"Ferrovie della Calabria"}
+],
+"lines":[
+{"id":"a","ref":"A","names":{"local":"Servizio ferroviario suburbano"},"mode":"commuter","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"ferrovie-della-calabria","sourceIds":["osm:r16948745"]},
+{"id":"b","ref":"B","names":{"local":"Servizio ferroviario suburbano"},"mode":"commuter","status":"open","color":"#d62f3a","colorAssigned":true,"style":"solid","operatorId":"ferrovie-della-calabria","sourceIds":["osm:r16948745"]}
+],
+"stations":[
+{"id":"r-n1266380380","names":{"local":"Catanzaro Città"},"altNames":[],"coord":[16.584327,38.913322],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q3969343","sourceIds":["osm:n1266380380"]},
+{"id":"r-n1738115572","names":{"local":"Catanzaro Piazza Matteotti"},"altNames":[],"coord":[16.58846,38.911553],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q28133220","sourceIds":["osm:n1738115572"]},
+{"id":"r-n1738115799","names":{"local":"Catanzaro Pratica"},"altNames":[],"coord":[16.587187,38.909102],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q28670343","sourceIds":["osm:n1738115799"]},
+{"id":"r-n1266391917","names":{"local":"Catanzaro Sala"},"altNames":[],"coord":[16.598699,38.895699],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q28671522","sourceIds":["osm:n1266391917"]},
+{"id":"r-n1738115573","names":{"local":"Dulcino"},"altNames":[],"coord":[16.602331,38.885849],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q28940951","sourceIds":["osm:n1738115573"]},
+{"id":"r-n1738115575","names":{"local":"Pistoia"},"altNames":[],"coord":[16.608787,38.855683],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q28940947","sourceIds":["osm:n1738115575"]},
+{"id":"r-n1266393006","names":{"local":"Corvo"},"altNames":[],"coord":[16.610926,38.846543],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q28940946","sourceIds":["osm:n1266393006"]},
+{"id":"r-n13089072519","names":{"local":"Santa Maria"},"altNames":[],"coord":[16.605799,38.867977],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q28940893","sourceIds":["osm:n13089072519"]},
+{"id":"r-n1738115570","names":{"local":"Aranceto"},"altNames":[],"coord":[16.611441,38.839192],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q28940910","sourceIds":["osm:n1738115570"]},
+{"id":"r-n13089072501","names":{"local":"Magna Grecia"},"altNames":[],"coord":[16.611493,38.83187],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q137655136","sourceIds":["osm:n13089072501"]},
+{"id":"r-n7289941279","names":{"local":"Catanzaro Lido"},"altNames":[],"coord":[16.612736,38.823277],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q3969344","sourceIds":["osm:n7289941279"]}
+],
+"services":[
+{"id":"a.1","lineId":"a","stations":"0,1,2,3,4,5,6,7,8,9,10","status":"open","headsign":"Catanzaro Lido","sourceIds":["osm:r2176340"]},
+{"id":"a.2","lineId":"a","stations":"10,9,8,7,6,5,4,3,2,1,0","status":"open","sourceIds":["osm:r2176340#reverse"]},
+{"id":"b.1","lineId":"b","stations":"10,9,8,6,5,7,4,3,2,1,0","status":"open","headsign":"Catanzaro Città","sourceIds":["osm:r2176341"]},
+{"id":"b.2","lineId":"b","stations":"0,1,2,3,4,7,5,6,8,9,10","status":"open","sourceIds":["osm:r2176341#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"a":"0,1,93,352,0;1,2,91,320,0;2,3,177,2144,0;3,4,132,1152,0;4,5,234,3401,0;5,6,126,1034,0;6,7,189,2402,0;7,8,226,3221,0;8,9,109,642,0;9,10,125,996,0;10,9,125,996,0;9,8,109,642,0;8,7,226,3221,0;7,6,189,2402,0;6,5,126,1034,0;5,4,234,3401,0;4,3,132,1152,0;3,2,177,2144,0;2,1,91,320,0;1,0,93,352,0",
+"b":"10,9,125,1000,0;9,8,116,815,0;8,6,117,819,0;6,5,126,1033,0;5,7,143,1391,0;7,4,171,2014,0;4,3,132,1151,0;3,2,177,2146,0;2,1,91,320,0;1,0,110,677,0;0,1,110,677,0;1,2,91,320,0;2,3,177,2146,0;3,4,132,1151,0;4,7,171,2014,0;7,5,143,1391,0;5,6,126,1033,0;6,8,117,819,0;8,9,116,815,0;9,10,125,1000,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"2 section(s) have no mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","1 route variant(s) were put in order from their track because the source lists stops out of order.","11 of 11 stations have no step-free access information.","2 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

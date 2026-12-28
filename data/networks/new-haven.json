@@ -1,0 +1,48 @@
+{
+"schemaVersion":2,
+"id":"new-haven",
+"city":{"local":"New Haven","en":"New Haven","fi":"New Haven","nl":"New Haven","ar":"نيو هيفن","es":"New Haven","hu":"New Haven","pl":"New Haven","tr":"New Haven","uk":"Нью-Гейвен","de":"New Haven","fr":"New Haven","it":"New Haven","ru":"Нью-Хейвен","zh":"纽黑文","ja":"ニュー・ヘイヴン","sk":"New Haven","sr":"Њу Хејвен","sv":"New Haven","nb":"New Haven","pt":"New Haven","cs":"New Haven","da":"New Haven","bg":"Ню Хейвън","el":"Νιου Χέιβεν","fa":"نیوهیون","he":"ניו הייבן","hr":"New Haven","kk":"Нью Хэвен","ko":"뉴헤이번","ro":"New Haven"},
+"country":"US",
+"timezone":"America/New_York",
+"population":130322,
+"names":{"local":"New Haven"},
+"aliases":[],
+"center":[-72.84602,41.24457],
+"operators":[
+{"id":"ctrail","name":"CTrail"}
+],
+"lines":[
+{"id":"ctrail-shore-line-east","ref":"CTrail Shore Line East","names":{"local":"CTrail Shore Line East"},"mode":"commuter","status":"open","color":"#ed0a28","style":"solid","operatorId":"ctrail","openingHours":"Mo-Fr 04:20-23:10, Sa-Su 05:00-24-10","headwaySec":5700,"headwayBasis":"published","sourceIds":["osm:r10530880"]}
+],
+"stations":[
+{"id":"r-n3256112986","names":{"local":"Stamford"},"altNames":[],"coord":[-73.542025,41.046904],"status":"open","code":"STM","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q7597415","sourceIds":["osm:n3256112986"]},
+{"id":"r-n7102656294","names":{"local":"South Norwalk"},"altNames":[],"coord":[-73.421925,41.095672],"status":"open","code":"2SN","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q7568039","sourceIds":["osm:n7102656294"]},
+{"id":"r-n7103163865","names":{"local":"Bridgeport"},"altNames":[],"coord":[-73.186739,41.177909],"status":"open","code":"BRP","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q4966576","sourceIds":["osm:n7103163865"]},
+{"id":"r-n7103163866","names":{"local":"Stratford"},"altNames":[],"coord":[-73.130771,41.194728],"status":"open","code":"2SR","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q7621941","sourceIds":["osm:n7103163866"]},
+{"id":"r-n7103297856","names":{"local":"Milford"},"altNames":[],"coord":[-73.059479,41.222532],"status":"open","code":"2MI","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q11342952","sourceIds":["osm:n7103297856"]},
+{"id":"r-n2567219252","names":{"local":"West Haven"},"altNames":[],"coord":[-72.963265,41.270964],"status":"open","opened":"2013-08-18","code":"2WH","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q7985323","sourceIds":["osm:n2567219252"]},
+{"id":"r-n6097540133","names":{"local":"New Haven Union Station"},"altNames":[],"coord":[-72.926621,41.297523],"status":"open","code":"NHV","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q6119589","sourceIds":["osm:n6097540133"]},
+{"id":"r-n2265902174","names":{"local":"State Street"},"altNames":[],"coord":[-72.921818,41.305247],"status":"open","opened":"2002-06","code":"STS","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q1100201","sourceIds":["osm:n2265902174"]},
+{"id":"r-n1267857283","names":{"local":"Branford"},"altNames":[],"coord":[-72.817348,41.274696],"status":"open","code":"BNF","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q4957312","sourceIds":["osm:n1267857283"]},
+{"id":"r-n8728705573","names":{"local":"Guilford"},"altNames":[],"coord":[-72.673615,41.27572],"status":"open","code":"GUI","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q5615908","sourceIds":["osm:n8728705573"]},
+{"id":"r-n7103598937","names":{"local":"Madison"},"altNames":[],"coord":[-72.59958,41.283721],"status":"open","code":"MDS","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q14714984","sourceIds":["osm:n7103598937"]},
+{"id":"r-n1267861884","names":{"local":"Clinton"},"altNames":[],"coord":[-72.528457,41.279517],"status":"open","code":"CLN","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q5134050","sourceIds":["osm:n1267861884"]},
+{"id":"r-n1267862347","names":{"local":"Westbrook"},"altNames":[],"coord":[-72.448055,41.28894],"status":"open","code":"WSB","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q7987163","sourceIds":["osm:n1267862347"]},
+{"id":"r-n6097707921","names":{"local":"Old Saybrook"},"altNames":[],"coord":[-72.377763,41.300344],"status":"open","code":"OSB","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q7084910","sourceIds":["osm:n6097707921"]},
+{"id":"r-n2279055765","names":{"local":"New London"},"altNames":["New London Station","New London Union Station"],"coord":[-72.092844,41.354174],"status":"open","code":"NLC","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q7009910","sourceIds":["osm:n2279055765"]}
+],
+"services":[
+{"id":"ctrail-shore-line-east.1","lineId":"ctrail-shore-line-east","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12,13,14","status":"open","headsign":"New London","sourceIds":["osm:r4433102"]},
+{"id":"ctrail-shore-line-east.2","lineId":"ctrail-shore-line-east","stations":"14,13,12,11,10,9,8,7,6,5,4,3,2,1,0","status":"open","sourceIds":["osm:r4433102#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"ctrail-shore-line-east":"0,1,661,12804,0;1,2,1133,23175,0;2,3,340,5739,0;3,4,389,6806,0;4,5,534,9995,0;5,6,273,4254,0;6,7,124,984,0;7,8,698,13611,0;8,9,648,12498,0;9,10,366,6294,0;10,11,364,6263,0;11,12,406,7181,0;12,13,359,6151,0;13,14,1382,28663,0;14,13,1382,28663,0;13,12,359,6151,0;12,11,406,7181,0;11,10,364,6263,0;10,9,366,6294,0;9,8,648,12498,0;8,7,698,13611,0;7,6,124,984,0;6,5,273,4254,0;5,4,534,9995,0;4,3,389,6806,0;3,2,340,5739,0;2,1,1133,23175,0;1,0,661,12804,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"partial","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":false,"text":"2 section(s) have no mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","11 of 15 stations have no step-free access information."],"updated":"2026-12-25"}
+}

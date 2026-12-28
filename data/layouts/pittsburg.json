@@ -1,0 +1,13 @@
+{
+"schemaVersion":2,
+"networkId":"pittsburg",
+"origin":"generated",
+"nodes":[
+{"id":"t-w460689983","stations":["t-w460689983"],"x":0,"y":0},
+{"id":"t-n4563082874","stations":["t-n4563082874"],"x":0,"y":56}
+],
+"edges":[
+{"a":"t-n4563082874","b":"t-w460689983","lines":["rio-vista-bird-s-landing"],"points":[]}
+],
+"labels":{}
+}

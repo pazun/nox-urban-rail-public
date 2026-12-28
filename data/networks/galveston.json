@@ -1,0 +1,56 @@
+{
+"schemaVersion":2,
+"id":"galveston",
+"city":{"local":"Galveston","en":"Galveston","ru":"Галвестон","de":"Galveston","nb":"Galveston","cs":"Galveston","fi":"Galveston","he":"גלווסטון","sr":"Галвестон","ar":"غالفستون","bg":"Галвестън","da":"Galveston","el":"Γκάλβεστον","es":"Galveston","fa":"گلوستون","fr":"Galveston","hr":"Galveston","hu":"Galveston","it":"Galveston","ja":"ガルヴェストン","ko":"갤버스턴","nl":"Galveston","pl":"Galveston","pt":"Galveston","ro":"Galveston","sk":"Galveston","sv":"Galveston","tr":"Galveston","uk":"Галвестон","zh":"加爾維斯敦"},
+"country":"US",
+"timezone":"America/Chicago",
+"population":50180,
+"names":{"local":"Galveston"},
+"aliases":[],
+"center":[-94.79239,29.29952],
+"operators":[
+{"id":"galveston-island-transportation","name":"Galveston Island Transportation"}
+],
+"lines":[
+{"id":"rail-car-route","ref":"Rail Car Route","names":{"local":"Galveston Island Trolley"},"mode":"tram","status":"open","color":"#00827f","style":"solid","operatorId":"galveston-island-transportation","sourceIds":["osm:r8760596"]}
+],
+"stations":[
+{"id":"t-n12677524998","names":{"local":"Rosenberg & Postoffice"},"altNames":[],"coord":[-94.795929,29.304169],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12677524998","coord":[-94.7957754,29.3041985]},{"id":"t-n12677524999","coord":[-94.7960818,29.3041391]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12677524998","osm:n12677524999"]},
+{"id":"t-n12682131507","names":{"local":"Rosenberg & Sealy"},"altNames":[],"coord":[-94.794654,29.300438],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12682131507","coord":[-94.794846,29.3005173]},{"id":"t-n12682131508","coord":[-94.7944626,29.3003594]}],"interchangeSec":67,"interchangeBasis":"estimated","sourceIds":["osm:n12682131507","osm:n12682131508"]},
+{"id":"t-n12685172436","names":{"local":"Rosenberg & Avenue K"},"altNames":[],"coord":[-94.79399,29.29851],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12685172436","coord":[-94.7941821,29.2985888]},{"id":"t-n12685172437","coord":[-94.7937974,29.2984311]}],"interchangeSec":67,"interchangeBasis":"estimated","sourceIds":["osm:n12685172436","osm:n12685172437"]},
+{"id":"t-n12685172438","names":{"local":"Rosenberg & Avenue L"},"altNames":[],"coord":[-94.793756,29.297775],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12685172438","coord":[-94.7938994,29.2977495]},{"id":"t-n12685172439","coord":[-94.7936129,29.2978003]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12685172438","osm:n12685172439"]},
+{"id":"t-n12685172440","names":{"local":"Rosenberg & Avenue M"},"altNames":[],"coord":[-94.793399,29.296781],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12685172440","coord":[-94.7935899,29.2968604]},{"id":"t-n12685172441","coord":[-94.7932088,29.2967016]}],"interchangeSec":67,"interchangeBasis":"estimated","sourceIds":["osm:n12685172440","osm:n12685172441"]},
+{"id":"t-n12685172442","names":{"local":"Rosenberg & Ursuline"},"altNames":[],"coord":[-94.7928,29.295058],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12685172442","coord":[-94.7929988,29.2951329]},{"id":"t-n12685172443","coord":[-94.7926007,29.2949826]}],"interchangeSec":68,"interchangeBasis":"estimated","sourceIds":["osm:n12685172442","osm:n12685172443"]},
+{"id":"t-n12685172444","names":{"local":"Rosenberg & Avenue O"},"altNames":[],"coord":[-94.792217,29.293305],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12685172444","coord":[-94.7924016,29.2933737]},{"id":"t-n12685172445","coord":[-94.7920315,29.2932361]}],"interchangeSec":65,"interchangeBasis":"estimated","sourceIds":["osm:n12685172444","osm:n12685172445"]},
+{"id":"t-n12677524995","names":{"local":"25th & O 1/2"},"altNames":[],"coord":[-94.791894,29.292352],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12677524995","coord":[-94.7918421,29.2923641]},{"id":"t-n12677524996","coord":[-94.7919451,29.2923408]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12677524995","osm:n12677524996"]},
+{"id":"t-n12685172446","names":{"local":"Rosenberg & Bernardo De Galvez"},"altNames":[],"coord":[-94.791697,29.291771],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12685172446","coord":[-94.7918555,29.2917722]},{"id":"t-n12685172447","coord":[-94.7915387,29.291769]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12685172446","osm:n12685172447"]},
+{"id":"t-n9291935469","names":{"local":"25th & Seawall"},"altNames":[],"coord":[-94.790184,29.2886],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n9291935469"]},
+{"id":"t-n9291935471","names":{"local":"23rd & Seawall"},"altNames":[],"coord":[-94.788342,29.290024],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n9291935471"]},
+{"id":"t-n9291935473","names":{"local":"21st & Seawall Transfer Station"},"altNames":[],"coord":[-94.786839,29.291331],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n9291935473"]},
+{"id":"t-n12685738195","names":{"local":"Bernardo De Galvez & Tremont"},"altNames":[],"coord":[-94.789415,29.292043],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12685738195"]},
+{"id":"t-n12682131509","names":{"local":"Rosenberg & Broadway"},"altNames":[],"coord":[-94.794338,29.29905],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12682131509"]},
+{"id":"t-n12677525000","names":{"local":"Rosenberg & Church"},"altNames":[],"coord":[-94.795737,29.303128],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12677525000"]},
+{"id":"t-n4524254982","names":{"local":"25th & Strand"},"altNames":[],"coord":[-94.796708,29.306311],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4524254982"]},
+{"id":"t-n9291935479","names":{"local":"23rd & Strand"},"altNames":[],"coord":[-94.794655,29.307121],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n9291935479"]},
+{"id":"t-n9291935477","names":{"local":"21st & Strand"},"altNames":[],"coord":[-94.79193,29.307836],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n9291935477"]},
+{"id":"t-n12681682445","names":{"local":"Market & 20th"},"altNames":[],"coord":[-94.790243,29.306428],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12681682445"]},
+{"id":"t-n9291935475","names":{"local":"20th & Market"},"altNames":[],"coord":[-94.790312,29.306155],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n9291935475"]},
+{"id":"t-n9291935484","names":{"local":"21st & Postoffice"},"altNames":[],"coord":[-94.790507,29.305303],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n9291935484"]},
+{"id":"t-n12685738181","names":{"local":"Moody & Postoffice"},"altNames":[],"coord":[-94.791097,29.305088],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12685738181"]},
+{"id":"t-n9291935482","names":{"local":"23rd & Postoffice"},"altNames":[],"coord":[-94.793113,29.304618],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n9291935482"]},
+{"id":"t-n12681682441","names":{"local":"Market & Tremont"},"altNames":[],"coord":[-94.793637,29.305371],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12681682441"]}
+],
+"services":[
+{"id":"rail-car-route.1","lineId":"rail-car-route","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12,8,7,6,5,4,3,2,13,1,14,0,15,16,17,18,19,20,21,22,23","status":"open","headsign":"21st & Seawall","sourceIds":["osm:r8760596"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"rail-car-route":"0,1,86,433,0;1,2,63,224,0;2,3,47,85,0;3,4,51,116,0;4,5,60,200,0;5,6,61,203,0;6,7,50,111,0;7,8,45,67,0;8,9,84,417,0;9,10,65,239,0;10,11,61,207,0;11,12,83,408,0;12,8,65,246,0;8,7,45,67,0;7,6,50,111,0;6,5,61,203,0;5,4,60,200,0;4,3,51,116,0;3,2,47,85,0;2,13,45,67,0;13,1,55,157,0;1,14,73,316,0;14,0,51,116,0;0,15,66,250,0;15,16,64,236,0;16,17,69,276,0;17,18,70,285,0;18,19,39,27,0;19,20,51,121,0;20,21,45,62,0;21,22,60,202,0;22,23,52,126,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","1 line(s) are mapped in one direction only.","Stops of Rail Car Route were read off the mapped track, because the route itself lists none.","24 of 24 stations have no step-free access information."],"updated":"2026-12-25"}
+}

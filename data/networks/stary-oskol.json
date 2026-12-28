@@ -1,0 +1,52 @@
+{
+"schemaVersion":2,
+"id":"stary-oskol",
+"city":{"local":"Staryy Oskol","en":"Stary Oskol","cs":"Staryj Oskol","de":"Stary Oskol","ar":"ستاري اوسكول","bg":"Стари Оскол","da":"Staryj Oskol","el":"Στάρι Όσκολ","es":"Stari Oskol","fa":"استاری اوسکول","fi":"Staryi Oskol","fr":"Stary Oskol","he":"סטאריי אוסקול","hr":"Stari Oskol","hu":"Sztarij Oszkol","it":"Staryj Oskol","ja":"スタールイ・オスコル","ko":"스타리오스콜","nb":"Staryj Oskol","nl":"Stary Oskol","pl":"Stary Oskoł","pt":"Stari Oskol","ro":"Starîi Oskol","ru":"Старый Оскол","sk":"Starý Oskol","sr":"Стари Оскол","sv":"Staryj Oskol","tr":"Starıy Oskol","uk":"Старий Оскол","zh":"舊奧斯科爾"},
+"country":"RU",
+"timezone":"Europe/Moscow",
+"population":226977,
+"names":{"local":"Stary Oskol"},
+"aliases":[],
+"center":[37.90178,51.29816],
+"operators":[
+{"id":"op-1","name":"ОАО \"Скоростной трамвай\""},
+{"id":"op-2","name":"ОАО \"Скоростной трамвай\""}
+],
+"lines":[
+{"id":"tram-1","ref":"1","names":{"local":"Старый Оскол Трамвай №1: Проспект Металлургов - ОЭМК"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"op-1","sourceIds":["osm:r2335969"]},
+{"id":"tram-2","ref":"2","names":{"local":"Старый Оскол Трамвай №2: Проспект Металлургов - БСИ"},"mode":"tram","status":"open","color":"#d62f3a","colorAssigned":true,"style":"solid","operatorId":"op-2","sourceIds":["osm:r2335978"]}
+],
+"stations":[
+{"id":"t-n340203779","names":{"local":"ОЭМК платформа-2"},"altNames":[],"coord":[37.949324,51.161163],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n340203779"]},
+{"id":"t-n1854800809","names":{"local":"Незнамово"},"altNames":[],"coord":[37.927799,51.266848],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1854800809","coord":[37.92778,51.266929]},{"id":"t-n368181939","coord":[37.9278174,51.2667667]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1854800809","osm:n368181939"]},
+{"id":"t-n1854800805","names":{"local":"Воротниково"},"altNames":[],"coord":[37.925607,51.278528],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1854800805","coord":[37.9256315,51.2785324]},{"id":"t-n340208639","coord":[37.9255833,51.2785234]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1854800805","osm:n340208639"]},
+{"id":"t-n1854800810","names":{"local":"ТЦ Карусель"},"altNames":[],"coord":[37.905774,51.303709],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1854800810","coord":[37.9057815,51.3037324]},{"id":"t-n726784577","coord":[37.9057672,51.3036858]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1854800810","osm:n726784577"]},
+{"id":"t-n1854800807","names":{"local":"Микрорайон Олимпийский"},"altNames":[],"coord":[37.902749,51.306433],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1854800807","coord":[37.9027331,51.3064738]},{"id":"t-n669931003","coord":[37.9027659,51.3063914]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1854800807","osm:n669931003"]},
+{"id":"t-n7880595853","names":{"local":"Олимпийский"},"altNames":[],"coord":[37.902239,51.306743],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7880595853"]},
+{"id":"t-n1854800808","names":{"local":"Микрорайон Солнечный"},"altNames":[],"coord":[37.896859,51.311744],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1854800808","coord":[37.8968291,51.3117855]},{"id":"t-n669931001","coord":[37.8968897,51.3117022]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1854800808","osm:n669931001"]},
+{"id":"t-n914944120","names":{"local":"пр-т Алексея Угарова"},"altNames":[],"coord":[37.892724,51.31533],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n914944120"]},
+{"id":"t-n1854800806","names":{"local":"Микрорайон Жукова"},"altNames":[],"coord":[37.892247,51.3159],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1854800806","coord":[37.8922284,51.3159538]},{"id":"t-n669931002","coord":[37.8922663,51.3158469]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1854800806","osm:n669931002"]},
+{"id":"t-n913326972","names":{"local":"Макаренко"},"altNames":[],"coord":[37.889983,51.31776],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n913326972"]},
+{"id":"t-n914841398","names":{"local":"р-к Юбилейный"},"altNames":[],"coord":[37.885796,51.321537],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n914841398"]},
+{"id":"t-n1324095541","names":{"local":"Автовокзал"},"altNames":[],"coord":[37.885263,51.322201],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1324095541","coord":[37.8852839,51.3221505]},{"id":"t-n1854800803","coord":[37.885242,51.3222522]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1324095541","osm:n1854800803"]},
+{"id":"t-n3683053249","names":{"local":"ТЦ Славянка"},"altNames":[],"coord":[37.882393,51.324636],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3683053249"]},
+{"id":"t-n892980979","names":{"local":"ТЦ Линия"},"altNames":[],"coord":[37.886118,51.321684],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n892980979"]}
+],
+"services":[
+{"id":"tram-1.1","lineId":"tram-1","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12","status":"open","headsign":"Проспект Металлургов","sourceIds":["osm:r2335967"]},
+{"id":"tram-1.2","lineId":"tram-1","stations":"12,11,13,9,8,7,6,5,4,3,2,1","status":"open","headsign":"ОЭМК","sourceIds":["osm:r2335968"]},
+{"id":"tram-2.1","lineId":"tram-2","stations":"@0:1:13","status":"open","headsign":"Проспект Металлургов","sourceIds":["osm:r2335976"]},
+{"id":"tram-2.2","lineId":"tram-2","stations":"@1:0:12","status":"open","headsign":"БСИ","sourceIds":["osm:r2335977"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"tram-1":"0,1,1555,13649,0;1,2,188,1348,0;2,3,392,3185,0;3,4,79,369,0;4,5,43,49,0;5,6,112,670,0;6,7,93,491,0;7,8,46,71,0;8,9,67,260,0;9,10,95,511,0;10,11,47,82,0;11,12,75,336,0;12,11,75,336,0;11,13,47,81,0;13,9,95,512,0;9,8,67,260,0;8,7,46,71,0;7,6,93,491,0;6,5,112,670,0;5,4,43,49,0;4,3,79,369,0;3,2,392,3185,0;2,1,188,1348,0",
+"tram-2":"1,2,188,1348,0;2,3,392,3186,0;3,4,79,369,0;4,5,43,49,0;5,6,112,670,0;6,7,93,491,0;7,8,46,71,0;8,9,67,260,0;9,10,95,511,0;10,11,47,82,0;11,12,75,336,0;12,11,75,336,0;11,13,47,81,0;13,9,95,512,0;9,8,67,260,0;8,7,46,71,0;7,6,93,491,0;6,5,112,670,0;5,4,43,49,0;4,3,79,369,0;3,2,392,3186,0;2,1,188,1348,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","Stops of 1, 2 were read off the mapped track, because the route itself lists none.","14 of 14 stations have no step-free access information.","2 line(s) have no operator colour in the source; Nox Urban Rail assigned one.","14 station(s) have no English or romanised name in the source."],"updated":"2026-12-25"}
+}

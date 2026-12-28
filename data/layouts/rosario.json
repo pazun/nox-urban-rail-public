@@ -1,0 +1,13 @@
+{
+"schemaVersion":2,
+"networkId":"rosario",
+"origin":"generated",
+"nodes":[
+{"id":"t-n12079276292","stations":["t-n12079276292"],"x":56,"y":0},
+{"id":"t-n12079276297","stations":["t-n12079276297"],"x":0,"y":0}
+],
+"edges":[
+{"a":"t-n12079276292","b":"t-n12079276297","lines":["th"],"points":[]}
+],
+"labels":{}
+}

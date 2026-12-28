@@ -1,0 +1,55 @@
+{
+"schemaVersion":2,
+"id":"nara-shi",
+"city":{"local":"Nara-shi","en":"Nara-shi"},
+"country":"JP",
+"timezone":"Asia/Tokyo",
+"population":367353,
+"names":{"local":"Nara-shi"},
+"aliases":[],
+"center":[135.81554,34.5758],
+"operators":[
+{"id":"op-1","name":"西日本旅客鉄道"},
+{"id":"op-2","name":"Kintetsu Railway"}
+],
+"lines":[
+{"id":"h","ref":"H","names":{"local":"近畿日本鉄道天理線 普通","en":"Kintetsu Tenri Line Local"},"mode":"commuter","status":"open","color":"#fab202","style":"solid","operatorId":"op-2","sourceIds":["osm:r11965679"]},
+{"id":"u","ref":"U","names":{"local":"JR桜井線 普通","en":"JR Sakurai Line Local"},"mode":"commuter","status":"open","color":"#d02332","style":"solid","operatorId":"op-1","sourceIds":["osm:r11533187"]}
+],
+"stations":[
+{"id":"r-n267333649","names":{"local":"高田","en":"Takada","ko":"다카다"},"altNames":[],"coord":[135.744757,34.51631],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q3615865","sourceIds":["osm:n267333649"]},
+{"id":"r-n267337080","names":{"local":"金橋","en":"Kanahashi","ko":"가나하시"},"altNames":[],"coord":[135.765275,34.509608],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q5362037","sourceIds":["osm:n267337080"]},
+{"id":"r-n267337253","names":{"local":"畝傍","en":"Unebi","ko":"우네비"},"altNames":[],"coord":[135.793715,34.508214],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n267337253","coord":[135.793717,34.508231]},{"id":"r-n7836351956","coord":[135.793713,34.508197]}],"interchangeSec":120,"interchangeBasis":"estimated","wikidata":"Q5362428","sourceIds":["osm:n267337253","osm:n7836351956"]},
+{"id":"r-n267337097","names":{"local":"香久山","en":"Kaguyama","ko":"가구야마"},"altNames":[],"coord":[135.824316,34.51049],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q5361884","sourceIds":["osm:n267337097"]},
+{"id":"r-n7836351962","names":{"local":"桜井","en":"Sakurai","ko":"사쿠라이"},"altNames":[],"coord":[135.846679,34.513204],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n7836351962","coord":[135.846697,34.513137]},{"id":"r-n7836351964","coord":[135.846661,34.513271]}],"interchangeSec":120,"interchangeBasis":"estimated","wikidata":"Q5361714","sourceIds":["osm:n7836351962","osm:n7836351964"]},
+{"id":"r-n267336827","names":{"local":"三輪","en":"Miwa","ko":"미와"},"altNames":[],"coord":[135.848644,34.526899],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n267336827","coord":[135.848624,34.526896]},{"id":"r-n7836351953","coord":[135.848664,34.526902]}],"interchangeSec":120,"interchangeBasis":"estimated","wikidata":"Q5362082","sourceIds":["osm:n267336827","osm:n7836351953"]},
+{"id":"r-n267337291","names":{"local":"巻向","en":"Makimuku","ko":"마키무쿠"},"altNames":[],"coord":[135.840914,34.545289],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q4980794","sourceIds":["osm:n267337291"]},
+{"id":"r-n267337159","names":{"local":"柳本","en":"Yanagimoto","ko":"야나기모토"},"altNames":[],"coord":[135.838599,34.559316],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n267337159","coord":[135.838579,34.559312]},{"id":"r-n7836351950","coord":[135.838619,34.55932]}],"interchangeSec":120,"interchangeBasis":"estimated","wikidata":"Q4188827","sourceIds":["osm:n267337159","osm:n7836351950"]},
+{"id":"r-n267337081","names":{"local":"長柄","en":"Nagara","ko":"나가라"},"altNames":[],"coord":[135.835123,34.57372],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q4188736","sourceIds":["osm:n267337081"]},
+{"id":"r-n267337141","names":{"local":"天理","en":"Tenri"},"altNames":[],"coord":[135.830196,34.600616],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n267337141","coord":[135.830663,34.600069]},{"id":"r-n7836351947","coord":[135.830519,34.600057]},{"id":"r-n7836351944","ref":"2;3","coord":[135.829798,34.601117]},{"id":"r-n335844286","ref":"1;2","coord":[135.829803,34.60122]}],"interchangeSec":212,"interchangeBasis":"estimated","wikidata":"Q4188394","sourceIds":["osm:n267337141","osm:n7836351947","osm:n7836351944","osm:n335844286"]},
+{"id":"r-n267337095","names":{"local":"櫟本","en":"Ichinomoto","ko":"이치노모토"},"altNames":[],"coord":[135.826237,34.621046],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n267337095","coord":[135.826256,34.621048]},{"id":"r-n7836351941","coord":[135.826218,34.621043]}],"interchangeSec":120,"interchangeBasis":"estimated","wikidata":"Q3936059","sourceIds":["osm:n267337095","osm:n7836351941"]},
+{"id":"r-n267336892","names":{"local":"帯解","en":"Obitoke","ko":"오비토케"},"altNames":[],"coord":[135.826288,34.643428],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n267336892","coord":[135.826306,34.643426]},{"id":"r-n7836351939","coord":[135.826271,34.643429]}],"interchangeSec":120,"interchangeBasis":"estimated","wikidata":"Q3702696","sourceIds":["osm:n267336892","osm:n7836351939"]},
+{"id":"r-n267337078","names":{"local":"京終","en":"Kyōbate","ko":"교바테"},"altNames":[],"coord":[135.828663,34.669924],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n267337078","coord":[135.828682,34.669937]},{"id":"r-n5859862922","coord":[135.828643,34.669912]}],"interchangeSec":120,"interchangeBasis":"estimated","wikidata":"Q3655910","sourceIds":["osm:n267337078","osm:n5859862922"]},
+{"id":"r-n7798987453","names":{"local":"奈良","en":"Nara","ko":"나라","it":"Nara"},"altNames":[],"coord":[135.819109,34.680765],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n7798987453","ref":"1","coord":[135.819109,34.680765]}],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n7798987453"]},
+{"id":"r-n335844256","names":{"local":"前栽","en":"Senzai","ko":"센자이"},"altNames":[],"coord":[135.816461,34.601107],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n335844256","ref":"1;2","coord":[135.816467,34.601143]},{"id":"r-n5834080075","ref":"1;2","coord":[135.816454,34.60107]}],"interchangeSec":120,"interchangeBasis":"estimated","wikidata":"Q7451432","sourceIds":["osm:n335844256","osm:n5834080075"]},
+{"id":"r-n335844233","names":{"local":"二階堂","en":"Nikaidō"},"altNames":[],"coord":[135.795869,34.602115],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n335844233","ref":"1;2","coord":[135.79588,34.602158]},{"id":"r-n5834080212","ref":"1;2","coord":[135.795858,34.602073]}],"interchangeSec":120,"interchangeBasis":"estimated","wikidata":"Q7034721","sourceIds":["osm:n335844233","osm:n5834080212"]},
+{"id":"r-n335844255","names":{"local":"平端","en":"Hirahata","ko":"히라하타"},"altNames":[],"coord":[135.783299,34.606502],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n335844255","ref":"1","coord":[135.783317,34.606508]},{"id":"r-n5834080263","ref":"2","coord":[135.783281,34.606496]}],"interchangeSec":120,"interchangeBasis":"estimated","wikidata":"Q5768884","sourceIds":["osm:n335844255","osm:n5834080263"]}
+],
+"services":[
+{"id":"u.1","lineId":"u","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12,13","status":"open","headsign":"奈良","platforms":["","","","","","","","","","","","","","1"],"sourceIds":["osm:r11533143"]},
+{"id":"u.2","lineId":"u","stations":"13,12,11,10,9,8,7,6,5,4,3,2,1,0","status":"open","headsign":"高田","platforms":["1","","","","","","","","","","","","",""],"sourceIds":["osm:r11533186"]},
+{"id":"h.1","lineId":"h","stations":"9,14,15,16","status":"open","headsign":"平端","platforms":["2;3","1;2","1;2","2"],"sourceIds":["osm:r11965677"]},
+{"id":"h.2","lineId":"h","stations":"16,15,14,9","status":"open","headsign":"天理","platforms":["1","1;2","1;2","1;2"],"sourceIds":["osm:r11965678"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"u":"0,1,175,2100,0;1,2,198,2607,0;2,3,209,2851,0;3,4,174,2077,0;4,5,156,1678,0;5,6,178,2164,0;6,7,151,1574,0;7,8,154,1638,0;8,9,218,3042,0;9,10,184,2309,0;10,11,193,2492,0;11,12,217,3018,0;12,13,160,1764,0;13,12,160,1764,0;12,11,217,3018,0;11,10,193,2492,0;10,9,184,2309,0;9,8,218,3042,0;8,7,154,1638,0;7,6,151,1574,0;6,5,178,2164,0;5,4,156,1678,0;4,3,174,2077,0;3,2,209,2851,0;2,1,198,2607,0;1,0,175,2100,0",
+"h":"9,14,135,1227,0;14,15,166,1898,0;15,16,137,1262,0;16,15,137,1262,0;15,14,166,1898,0;14,9,135,1227,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","16 of 17 stations have no step-free access information."],"updated":"2026-12-25"}
+}

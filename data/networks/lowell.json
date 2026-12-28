@@ -1,0 +1,40 @@
+{
+"schemaVersion":2,
+"id":"lowell",
+"city":{"local":"Lowell","uk":"Лоуелл","de":"Lowell","en":"Lowell","pl":"Lowell","ru":"Лоуэлл","fr":"Lowell","cs":"Lowell","da":"Lowell","es":"Lowell","fi":"Lowell","hu":"Lowell","it":"Lowell","ja":"ローウェル","nb":"Lowell","nl":"Lowell","pt":"Lowell","ro":"Lowell","sk":"Lowell","sv":"Lowell","tr":"Lowell","he":"לוול","zh":"洛厄尔","fa":"لوول","sr":"Лоуел","ko":"로웰","bg":"Лоуъл","kk":"Лауэлл","ar":"لوويل","el":"Λόουελ"},
+"country":"US",
+"timezone":"America/New_York",
+"population":110699,
+"names":{"local":"Lowell"},
+"aliases":[],
+"center":[-71.31197,42.64602],
+"operators":[
+{"id":"national-park-service","name":"National Park Service"}
+],
+"lines":[
+{"id":"lowell-national-park-trolley","ref":"Lowell National Park Tro","names":{"local":"Lowell National Park Trolley"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"national-park-service","heritage":true,"sourceIds":["osm:r8251687"]}
+],
+"stations":[
+{"id":"t-n5582894768","names":{"local":"Swamp Locks"},"altNames":[],"coord":[-71.31596,42.641929],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5582894768"]},
+{"id":"t-n1134702529","names":{"local":"Visitor Center"},"altNames":[],"coord":[-71.313206,42.645189],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1134702529"]},
+{"id":"t-n5582894859","names":{"local":"Moody Street Gatehouse"},"altNames":[],"coord":[-71.312453,42.646061],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5582894859"]},
+{"id":"t-n5582894901","names":{"local":"George Ayotte Parking Facility"},"altNames":[],"coord":[-71.311694,42.648257],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5582894901"]},
+{"id":"t-n1134702398","names":{"local":"Suffolk Mill"},"altNames":[],"coord":[-71.315669,42.648836],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1134702398"]},
+{"id":"t-n1134702292","names":{"local":"Boott Mills"},"altNames":[],"coord":[-71.307572,42.647357],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1134702292"]},
+{"id":"t-n5582942229","names":{"local":"Lower Locks"},"altNames":[],"coord":[-71.307236,42.644513],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5582942229"]}
+],
+"services":[
+{"id":"lowell-national-park-trolley.1","lineId":"lowell-national-park-trolley","stations":"0,1,2,3,4,5,6","status":"open","sourceIds":["osm:r8251687"]},
+{"id":"lowell-national-park-trolley.2","lineId":"lowell-national-park-trolley","stations":"6,5,4,3,2,1,0","status":"open","sourceIds":["osm:r8251687#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"lowell-national-park-trolley":"0,1,85,427,0;1,2,49,95,0;2,3,76,341,0;3,4,78,363,0;4,5,126,796,0;5,6,84,414,0;6,5,84,414,0;5,4,126,796,0;4,3,78,363,0;3,2,76,341,0;2,1,49,95,0;1,0,85,427,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","7 of 7 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

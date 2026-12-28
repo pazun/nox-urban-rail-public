@@ -1,0 +1,16 @@
+{
+"schemaVersion":2,
+"networkId":"llandudno",
+"origin":"generated",
+"nodes":[
+{"id":"t-n474764582","stations":["t-n474764582"],"x":190.1,"y":56},
+{"id":"t-n298820079","stations":["t-n298820079"],"x":190.1,"y":112},
+{"id":"t-n474764534","stations":["t-n474764534"],"x":0,"y":56},
+{"id":"t-n474764512","stations":["t-n474764512"],"x":0,"y":0}
+],
+"edges":[
+{"a":"t-n298820079","b":"t-n474764582","lines":["great-orme-tramway"],"points":[]},
+{"a":"t-n474764512","b":"t-n474764534","lines":["great-orme-tramway"],"points":[]}
+],
+"labels":{}
+}

@@ -1,0 +1,42 @@
+{
+"schemaVersion":2,
+"id":"krasnoturyinsk",
+"city":{"local":"Krasnoturinsk","ar":"كراسنوتوريينسك","bg":"Краснотуринск","cs":"Krasnoturjinsk","da":"Krasnoturjinsk","de":"Krasnoturjinsk","el":"Κρασνοτουριγίνσκ","en":"Krasnoturyinsk","es":"Krasnoturyinsk","fa":"کراسنوتورینسک","fi":"Krasnoturjinsk","fr":"Krasnotourinsk","it":"Krasnotur'insk","ja":"クラスノトゥリインスク","nb":"Krasnoturjinsk","nl":"Krasnotoerinsk","pl":"Krasnoturjinsk","pt":"Krasnoturyinsk","ro":"Krasnoturinsk","ru":"Краснотурьинск","sr":"Краснотуринск","sv":"Krasnoturinsk","tr":"Krasnoturinsk","uk":"Краснотур'їнськ","zh":"克拉斯诺图林斯克"},
+"country":"RU",
+"timezone":"Asia/Yekaterinburg",
+"population":62600,
+"names":{"local":"Krasnoturyinsk"},
+"aliases":[],
+"center":[60.20209,59.76696],
+"operators":[
+{"id":"op-1","name":"Городской трамвай"}
+],
+"lines":[
+{"id":"tram-1","ref":"1","names":{"local":"Трамвай 1","fr":"tramway de Krasnotourinsk"},"mode":"tram","status":"open","color":"#ec1313","style":"solid","operatorId":"op-1","sourceIds":["osm:r21068132"]}
+],
+"stations":[
+{"id":"t-n1369427166","names":{"local":"Фабрика-кухня"},"altNames":[],"coord":[60.18065,59.77272],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1369427166"]},
+{"id":"t-n5291729367","names":{"local":"Улица Металлургов"},"altNames":[],"coord":[60.184274,59.766815],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5291729367"]},
+{"id":"t-n5293495952","names":{"local":"Трамвайный парк"},"altNames":[],"coord":[60.188529,59.767],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5293495952","coord":[60.188802,59.767066]},{"id":"t-n5293495953","coord":[60.188255,59.766934]}],"interchangeSec":61,"interchangeBasis":"estimated","sourceIds":["osm:n5293495952","osm:n5293495953"]},
+{"id":"t-n5291729365","names":{"local":"Улица Ленинского Комсомола"},"altNames":[],"coord":[60.203527,59.766869],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5291729365"]},
+{"id":"t-n5293496006","names":{"local":"Россия"},"altNames":[],"coord":[60.209589,59.766087],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5293496006","coord":[60.209797,59.766033]},{"id":"t-n5293496010","coord":[60.20938,59.766141]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5293496006","osm:n5293496010"]},
+{"id":"t-n5291729363","names":{"local":"Рынок"},"altNames":[],"coord":[60.213272,59.765594],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5291729363"]},
+{"id":"t-n1583879962","names":{"local":"Набережная улица"},"altNames":[],"coord":[60.231883,59.763419],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1583879962"]},
+{"id":"t-n6472531922","names":{"local":"Хлебозавод"},"altNames":[],"coord":[60.182843,59.77004],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6472531922"]},
+{"id":"t-n6472531924","names":{"local":"Улица Гоголя"},"altNames":[],"coord":[60.22422,59.764132],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6472531924"]}
+],
+"services":[
+{"id":"tram-1.1","lineId":"tram-1","stations":"0,7,1,2,3,4,5,6","status":"open","headsign":"Набережная улица","sourceIds":["osm:r7821579"]},
+{"id":"tram-1.2","lineId":"tram-1","stations":"6,8,5,4,3,2,1,7,0","status":"open","headsign":"Богословский алюминиевый завод","sourceIds":["osm:r7821580"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"tram-1":"0,7,76,343,0;7,1,80,379,0;1,2,69,278,0;2,3,137,894,0;3,4,77,350,0;4,5,62,213,0;5,6,158,1081,0;6,8,88,446,0;8,5,108,634,0;5,4,62,213,0;4,3,77,350,0;3,2,137,894,0;2,1,69,278,0;1,7,80,379,0;7,0,76,343,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","2 route variant(s) were put in order from their track because the source lists stops out of order.","9 of 9 stations have no step-free access information.","9 station(s) have no English or romanised name in the source."],"updated":"2026-12-25"}
+}

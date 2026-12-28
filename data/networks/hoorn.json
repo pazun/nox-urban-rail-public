@@ -1,0 +1,38 @@
+{
+"schemaVersion":2,
+"id":"hoorn",
+"city":{"local":"Hoorn","nl":"Hoorn","de":"Hoorn","en":"Hoorn"},
+"country":"NL",
+"timezone":"Europe/Amsterdam",
+"population":68852,
+"names":{"local":"Hoorn"},
+"aliases":[],
+"center":[5.06804,52.72248],
+"operators":[
+{"id":"stichting-museumstoomtram-hoorn-medemblik","name":"Stichting Museumstoomtram Hoorn-Medemblik"}
+],
+"lines":[
+{"id":"shm","ref":"SHM","names":{"local":"Hoorn - Medemblik"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"stichting-museumstoomtram-hoorn-medemblik","heritage":true,"sourceIds":["osm:r11192060"]}
+],
+"stations":[
+{"id":"t-n5787901375","names":{"local":"Medemblik"},"altNames":[],"coord":[5.106217,52.774079],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5787901375"]},
+{"id":"t-n7610706021","names":{"local":"Opperdoes"},"altNames":[],"coord":[5.073763,52.760377],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7610706021"]},
+{"id":"t-n5082712319","names":{"local":"Twisk"},"altNames":[],"coord":[5.071914,52.750219],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5082712319"]},
+{"id":"t-n5082712081","names":{"local":"Wognum-Nibbixwoud"},"altNames":[],"coord":[5.033363,52.682458],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5082712081"]},
+{"id":"t-n5097608907","names":{"local":"Hoorn"},"altNames":[],"coord":[5.05495,52.645288],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5097608907"]}
+],
+"services":[
+{"id":"shm.1","lineId":"shm","stations":"0,1,2,3,4","status":"open","headsign":"Hoorn","sourceIds":["osm:r11192059"]},
+{"id":"shm.2","lineId":"shm","stations":"4,3,2,1,0","status":"open","headsign":"Medemblik","sourceIds":["osm:r11192081"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"shm":"0,1,343,2747,0;1,2,174,1221,0;2,3,1147,9977,0;3,4,731,6237,0;4,3,731,6237,0;3,2,1147,9977,0;2,1,174,1221,0;1,0,343,2747,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","5 of 5 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

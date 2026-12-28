@@ -1,0 +1,72 @@
+{
+"schemaVersion":2,
+"id":"zaporizhzhia",
+"city":{"local":"Zaporizhzhya","ro":"Zaporojia","uk":"Запоріжжя","cs":"Záporoží","es":"Zaporiyia","pl":"Zaporoże","de":"Saporischschja","en":"Zaporizhzhia","kk":"Запорожье","ru":"Запорожье","ar":"زاباروجيا","bg":"Запорожие","da":"Zaporizjzja","el":"Ζαπορίζια","fa":"زاپروژیا","fi":"Zaporižžja","fr":"Zaporijjia","he":"זפוריז'יה","hr":"Zaporožje","hu":"Zaporizzsja","it":"Zaporižžja","ja":"ザポリージャ","ko":"자포리자","nb":"Zaporizjzja","nl":"Zaporizja","pt":"Zaporíjia","sk":"Záporožie","sr":"Запорожје","sv":"Zaporizjzja","tr":"Zaporijya","zh":"扎波罗热"},
+"country":"UA",
+"timezone":"Europe/Kyiv",
+"population":710052,
+"names":{"local":"Zaporizhzhia"},
+"aliases":[],
+"center":[35.20045,47.82244],
+"operators":[],
+"lines":[
+{"id":"tram-3","ref":"3","names":{"local":"3"},"mode":"tram","status":"open","color":"#7b3fb5","colorAssigned":true,"style":"solid","sourceIds":["osm:r11529446"]},
+{"id":"tram-10","ref":"10","names":{"local":"10"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","sourceIds":["osm:r11529348"]},
+{"id":"tram-12","ref":"12","names":{"local":"12"},"mode":"tram","status":"open","color":"#d62f3a","colorAssigned":true,"style":"solid","loop":true,"sourceIds":["osm:r11529346"]},
+{"id":"tram-14","ref":"14","names":{"local":"14"},"mode":"tram","status":"open","color":"#d4a514","colorAssigned":true,"style":"solid","sourceIds":["osm:r11529349"]},
+{"id":"tram-15","ref":"15","names":{"local":"15"},"mode":"tram","status":"open","color":"#1f9148","colorAssigned":true,"style":"solid","sourceIds":["osm:r11529347"]}
+],
+"stations":[
+{"id":"t-n1262435641","names":{"local":"Вул. Іванова","ru":"ул. Иванова"},"altNames":[],"coord":[35.199206,47.830704],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1262435641","coord":[35.1991801,47.8306974]},{"id":"t-n9281023153","coord":[35.199232,47.8307102]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1262435641","osm:n9281023153"]},
+{"id":"t-n1738071207","names":{"local":"Андріївський собор"},"altNames":[],"coord":[35.19843,47.82839],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1738071207"]},
+{"id":"t-n442092294","names":{"local":"Центральна прохідна \"Мотор Січ\"","ru":"Центральная проходная \"Мотор Сич\""},"altNames":[],"coord":[35.196719,47.82231],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n442092294"]},
+{"id":"t-n1738062361","names":{"local":"Парк Авіаторів"},"altNames":[],"coord":[35.195762,47.819035],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1738062361"]},
+{"id":"t-n442092296","names":{"local":"Unnamed stop"},"altNames":[],"coord":[35.194843,47.815784],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n442092296"]},
+{"id":"t-n1735563351","names":{"local":"Міськпаливо","ru":"Гортоп"},"altNames":[],"coord":[35.194235,47.813601],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1735563351"]},
+{"id":"t-n1735563345","names":{"local":"вул. Університетська"},"altNames":[],"coord":[35.189937,47.812103],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1735563345"]},
+{"id":"t-n7459654855","names":{"local":"Ринок Європейський","ru":"Рынок Европейский"},"altNames":[],"coord":[35.187606,47.814095],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7459654855"]},
+{"id":"t-n7123022642","names":{"local":"вул. Троїцька"},"altNames":[],"coord":[35.180714,47.811807],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n7123022642","coord":[35.1809277,47.8116372]},{"id":"t-n7123022643","coord":[35.1805012,47.8119761]}],"interchangeSec":75,"interchangeBasis":"estimated","sourceIds":["osm:n7123022642","osm:n7123022643"]},
+{"id":"t-n7459654856","names":{"local":"вул. Троїцька"},"altNames":[],"coord":[35.18666,47.81489],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7459654856"]},
+{"id":"t-n7459654857","names":{"local":"Університет"},"altNames":[],"coord":[35.182759,47.818144],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7459654857"]},
+{"id":"t-n1738585406","names":{"local":"Майдан Волі"},"altNames":[],"coord":[35.177294,47.815212],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1738585406","coord":[35.1772516,47.8156409]},{"id":"t-n7123022644","coord":[35.1773361,47.8147822]}],"interchangeSec":117,"interchangeBasis":"estimated","sourceIds":["osm:n1738585406","osm:n7123022644"]},
+{"id":"t-n7123022640","names":{"local":"Пл. Соборна"},"altNames":[],"coord":[35.183491,47.8096],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7123022640"]},
+{"id":"t-n4189605676","names":{"local":"Unnamed stop","uk":"вул. Університетська"},"altNames":[],"coord":[35.191133,47.81139],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4189605676"]},
+{"id":"t-n7459654836","names":{"local":"Стадіон \"Стріла\"","ru":"Стадион \"Стрела\""},"altNames":[],"coord":[35.205328,47.831404],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7459654836"]},
+{"id":"t-n13051892842","names":{"local":"вул. Карпенка-Карого"},"altNames":[],"coord":[35.216497,47.833071],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n13051892842","coord":[35.2164807,47.8331607]},{"id":"t-n13051892843","coord":[35.2165138,47.8329819]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n13051892842","osm:n13051892843"]},
+{"id":"t-n1262423599","names":{"local":"вул. Олексія Поради"},"altNames":[],"coord":[35.219026,47.833031],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1262423599"]},
+{"id":"t-n1262423473","names":{"local":"Медіко-Санітарна частина","ru":"Медсанчасть"},"altNames":[],"coord":[35.221439,47.827768],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1262423473"]},
+{"id":"t-n7459654841","names":{"local":"Абразивний Комбінат","ru":"Абразивный Комбинат"},"altNames":[],"coord":[35.226522,47.826118],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7459654841"]},
+{"id":"t-n1235116634","names":{"local":"Unnamed stop"},"altNames":[],"coord":[35.235475,47.823268],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1235116634"]},
+{"id":"t-n7459654840","names":{"local":"М'ясокомбінат","ru":"Мясокомбинат"},"altNames":[],"coord":[35.238147,47.822401],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7459654840"]},
+{"id":"t-n7459654839","names":{"local":"вул. Залізнична","uk":"вуул. Залізнична"},"altNames":[],"coord":[35.20856,47.831623],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7459654839"]},
+{"id":"t-n9182235342","names":{"local":"Шевченківський мікрорайон (посадка)"},"altNames":[],"coord":[35.221059,47.847282],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n9182235342"]},
+{"id":"t-n9182235343","names":{"local":"Шевченківський мікрорайон (висадка)"},"altNames":[],"coord":[35.221133,47.846539],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n9182235343"]},
+{"id":"t-n5081338838","names":{"local":"вул. Шкільна"},"altNames":[],"coord":[35.153991,47.828999],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5081338838"]},
+{"id":"t-n1411670693","names":{"local":"Вокзал \"Запоріжжя-1\""},"altNames":[],"coord":[35.185649,47.79499],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1411670693","coord":[35.185456,47.794933]},{"id":"t-n9285536447","coord":[35.185843,47.795047]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1411670693","osm:n9285536447"]}
+],
+"services":[
+{"id":"tram-12.1","lineId":"tram-12","stations":"0,13,12,8,11,10,9,7,6,5,4,3,2,1,0","status":"open","headsign":"Зелений Яр","sourceIds":["osm:r11529346"]},
+{"id":"tram-15.1","lineId":"tram-15","stations":"13,12,8,11,10,9,7,6,5,4,3,2,1,0,22,23","status":"open","headsign":"Шевченківський мікрорайон","sourceIds":["osm:r11529347"]},
+{"id":"tram-15.2","lineId":"tram-15","stations":"23,22,0,1,2,3,4,5,6,7,9,10,11,8,12,13","status":"open","sourceIds":["osm:r11529347#reverse"]},
+{"id":"tram-10.1","lineId":"tram-10","stations":"0,1,2,3,4,5,6,7,9,10,11,8,12,13,0,14,15,16,17,18,19,20,15,21","status":"open","headsign":"М'ясокомбінат","sourceIds":["osm:r11529348"]},
+{"id":"tram-10.2","lineId":"tram-10","stations":"21,15,20,19,18,17,16,15,14,0,13,12,8,11,10,9,7,6,5,4,3,2,1,0","status":"open","sourceIds":["osm:r11529348#reverse"]},
+{"id":"tram-14.1","lineId":"tram-14","stations":"0,24","status":"open","headsign":"Автомагістраль","sourceIds":["osm:r11529349"]},
+{"id":"tram-14.2","lineId":"tram-14","stations":"24,0","status":"open","sourceIds":["osm:r11529349#reverse"]},
+{"id":"tram-3.1","lineId":"tram-3","stations":"25,24","status":"open","headsign":"Запоріжжя-ліве","sourceIds":["osm:r11529446"]},
+{"id":"tram-3.2","lineId":"tram-3","stations":"24,25","status":"open","sourceIds":["osm:r11529446#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"tram-12":"0,13,299,2352,0;13,12,131,836,0;12,8,74,321,0;8,11,90,467,0;11,10,102,577,0;10,9,90,464,0;9,7,51,113,0;7,6,69,282,0;6,5,97,531,0;5,4,65,247,0;4,3,79,368,0;3,2,79,371,0;2,1,114,688,0;1,0,67,264,0",
+"tram-15":"13,12,131,836,0;12,8,74,321,0;8,11,90,467,0;11,10,102,576,0;10,9,90,464,0;9,7,51,113,0;7,6,69,282,0;6,5,97,530,0;5,4,65,247,0;4,3,79,368,0;3,2,79,371,0;2,1,114,688,0;1,0,67,264,0;0,22,367,2965,0;22,23,54,143,0;23,22,54,143,0;22,0,367,2965,0;0,1,67,264,0;1,2,114,688,0;2,3,79,371,0;3,4,79,368,0;4,5,65,247,0;5,6,97,530,0;6,7,69,282,0;7,9,51,113,0;9,10,90,464,0;10,11,102,576,0;11,8,90,467,0;8,12,74,321,0;12,13,131,836,0",
+"tram-10":"0,1,67,264,0;1,2,114,688,0;2,3,79,371,0;3,4,79,368,0;4,5,65,247,0;5,6,97,530,0;6,7,69,282,0;7,9,51,113,0;9,10,90,464,0;10,11,102,577,0;11,8,90,467,0;8,12,74,321,0;12,13,131,836,0;13,0,299,2353,0;0,14,92,486,0;14,15,140,921,0;15,16,60,200,0;16,17,110,645,0;17,18,85,421,0;18,19,120,739,0;19,20,63,221,0;20,15,285,2227,0;15,21,113,679,0;21,15,113,679,0;15,20,285,2227,0;20,19,63,221,0;19,18,120,739,0;18,17,85,421,0;17,16,110,645,0;16,15,60,200,0;15,14,140,921,0;14,0,92,486,0;0,13,299,2353,0;13,12,131,836,0;12,8,74,321,0;8,11,90,467,0;11,10,102,577,0;10,9,90,464,0;9,7,51,113,0;7,6,69,282,0;6,5,97,530,0;5,4,65,247,0;4,3,79,368,0;3,2,79,371,0;2,1,114,688,0;1,0,67,264,0",
+"tram-14":"0,24,746,6374,0;24,0,746,6374,0",
+"tram-3":"25,24,601,5067,0;24,25,601,5067,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"partial","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":false,"text":"3 stop(s) have no name in the source"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","1 route variant(s) listed a stop a second time at the end; the extra call was dropped.","Stops of 10, 12, 15 were read off the mapped track, because the route itself lists none.","26 of 26 stations have no step-free access information.","5 line(s) have no operator colour in the source; Nox Urban Rail assigned one.","23 station(s) have no English or romanised name in the source."],"updated":"2026-12-25"}
+}

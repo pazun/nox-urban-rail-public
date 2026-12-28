@@ -1,0 +1,40 @@
+{
+"schemaVersion":2,
+"id":"aydin",
+"city":{"local":"Aydın","en":"Aydın","tr":"Aydın","de":"Aydın","ru":"Айдын","he":"איידן","fa":"آیدین","uk":"Айдин","ko":"아이든","el":"Αϊδίνιο","ja":"アイドゥン","zh":"艾登","ar":"أيدن","bg":"Айдън","cs":"Aydın","da":"Aydın","es":"Aydin","fi":"Aydın","fr":"Aydın","hu":"Aydın","it":"Aydın","nb":"Aydın","nl":"Aydın","pl":"Aydın","pt":"Aidim","ro":"Aydın","sr":"Ајдин","sv":"Aydın"},
+"country":"TR",
+"timezone":"Europe/Istanbul",
+"population":163022,
+"names":{"local":"Aydın"},
+"aliases":[],
+"center":[27.88631,37.8503],
+"operators":[
+{"id":"tcdd-tasimacilik","name":"TCDD Taşımacılık"}
+],
+"lines":[
+{"id":"ayban","ref":"AYBAN","names":{"local":"AYBAN"},"mode":"commuter","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"tcdd-tasimacilik","openingHours":"Mo-Su 06:00-18:59","sourceIds":["osm:r21114492"]}
+],
+"stations":[
+{"id":"r-n14024106162","names":{"local":"Umurlu"},"altNames":[],"coord":[27.955217,37.852866],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q124036137","sourceIds":["osm:n14024106162"]},
+{"id":"r-n14024106161","names":{"local":"Aydın OSB"},"altNames":[],"coord":[27.984994,37.855893],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n14024106161"]},
+{"id":"r-n12954844602","names":{"local":"Köşk"},"altNames":[],"coord":[28.051524,37.851584],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q124031891","sourceIds":["osm:n12954844602"]},
+{"id":"r-n14024106160","names":{"local":"Astim OSB"},"altNames":[],"coord":[27.886964,37.844582],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n14024106160"]},
+{"id":"r-n14024106156","names":{"local":"Tekstil Park"},"altNames":[],"coord":[27.85747,37.846585],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n14024106156"]},
+{"id":"r-n14024106157","names":{"local":"Şehir Hastanesi"},"altNames":[],"coord":[27.78721,37.848964],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n14024106157"]},
+{"id":"r-n14024106163","names":{"local":"İncirliova"},"altNames":[],"coord":[27.725088,37.853718],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q50922056","sourceIds":["osm:n14024106163"]},
+{"id":"r-n14024106164","names":{"local":"Aydın"},"altNames":[],"coord":[27.842018,37.848205],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n14024106164"]}
+],
+"services":[
+{"id":"ayban.1","lineId":"ayban","stations":"0,1,2,3,4,5,6,7","status":"open","headsign":"Köşk","sourceIds":["osm:r21114490","osm:r21114491"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"ayban":"0,1,199,2641,0;1,2,349,5939,0;2,3,746,14669,0;3,4,209,2847,0;4,5,377,6552,0;5,6,329,5485,0;6,7,548,10315,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","1 line(s) are mapped in one direction only.","8 of 8 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

@@ -1,0 +1,49 @@
+{
+"schemaVersion":2,
+"id":"sancti-spiritus",
+"city":{"local":"Sancti Spíritus","en":"Sancti Spíritus","sv":"Sancti Spíritus"},
+"country":"CU",
+"timezone":"America/Havana",
+"population":127069,
+"names":{"local":"Sancti Spíritus"},
+"aliases":[],
+"center":[-79.46333,21.8518],
+"operators":[
+{"id":"ferrocarriles-de-cuba-fc","name":"Ferrocarriles de Cuba (FC)"}
+],
+"lines":[
+{"id":"tunas-de-zaza","ref":"Tunas de Zaza","names":{"local":"Tren Sancti Spiritus - Tunas de Zaza"},"mode":"commuter","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"ferrocarriles-de-cuba-fc","sourceIds":["osm:r6535084"]}
+],
+"stations":[
+{"id":"r-n3822067548","names":{"local":"Zaza del Medio"},"altNames":[],"coord":[-79.369228,21.994672],"status":"open","wheelchair":"limited","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n3822067548"]},
+{"id":"r-n3238586268","names":{"local":"Tuinicu"},"altNames":[],"coord":[-79.416321,21.994587],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n3238586268"]},
+{"id":"r-n4755618589","names":{"local":"Combinado"},"altNames":[],"coord":[-79.439532,21.953693],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4755618589"]},
+{"id":"r-n7099211117","names":{"local":"Ranfla"},"altNames":[],"coord":[-79.443657,21.944004],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n7099211117"]},
+{"id":"r-n4755618588","names":{"local":"Camino de La Habana"},"altNames":[],"coord":[-79.449606,21.938492],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4755618588"]},
+{"id":"r-n7099203996","names":{"local":"Sancti Spíritus"},"altNames":[],"coord":[-79.446436,21.922811],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n7099203996"]},
+{"id":"r-n4370467583","names":{"local":"Unnamed stop"},"altNames":[],"coord":[-79.45143,21.908823],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4370467583"]},
+{"id":"r-n4370468021","names":{"local":"Banao"},"altNames":[],"coord":[-79.473694,21.884721],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4370468021"]},
+{"id":"r-n7216907678","names":{"local":"Petronila"},"altNames":[],"coord":[-79.481019,21.862532],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n7216907678"]},
+{"id":"r-n4331623368","names":{"local":"Jarao"},"altNames":[],"coord":[-79.473378,21.852331],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4331623368"]},
+{"id":"r-n4331624314","names":{"local":"Paredes"},"altNames":[],"coord":[-79.460657,21.814779],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4331624314"]},
+{"id":"r-n4331623373","names":{"local":"Las Bocas"},"altNames":[],"coord":[-79.458499,21.786531],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4331623373"]},
+{"id":"r-n3692173323","names":{"local":"Guasimal"},"altNames":[],"coord":[-79.462583,21.74096],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n3692173323"]},
+{"id":"r-n4331624320","names":{"local":"Tayabacoa"},"altNames":[],"coord":[-79.510133,21.701572],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4331624320"]},
+{"id":"r-n4331618277","names":{"local":"El Salado"},"altNames":[],"coord":[-79.526204,21.693256],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4331618277"]},
+{"id":"r-n4331624438","names":{"local":"Tunas de Zaza"},"altNames":[],"coord":[-79.550975,21.635116],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4331624438"]}
+],
+"services":[
+{"id":"tunas-de-zaza.1","lineId":"tunas-de-zaza","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15","status":"open","headsign":"Tunas de Zaza","sourceIds":["osm:r6535084"]},
+{"id":"tunas-de-zaza.2","lineId":"tunas-de-zaza","stations":"15,14,13,12,11,10,9,8,7,6,5,4,3,2,1,0","status":"open","sourceIds":["osm:r6535084#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"tunas-de-zaza":"0,1,316,5207,0;1,2,342,5776,0;2,3,134,1211,0;3,4,125,1012,0;4,5,163,1840,0;5,6,155,1653,0;6,7,243,3593,0;7,8,201,2686,0;8,9,150,1552,0;9,10,291,4651,0;10,11,224,3170,0;11,12,316,5200,0;12,13,386,6755,0;13,14,166,1910,0;14,15,442,7967,0;15,14,442,7967,0;14,13,166,1910,0;13,12,386,6755,0;12,11,316,5200,0;11,10,224,3170,0;10,9,291,4651,0;9,8,150,1552,0;8,7,201,2686,0;7,6,243,3593,0;6,5,155,1653,0;5,4,163,1840,0;4,3,125,1012,0;3,2,134,1211,0;2,1,342,5776,0;1,0,316,5207,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"partial","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":false,"text":"1 stop(s) have no name in the source"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","15 of 16 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

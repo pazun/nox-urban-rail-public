@@ -1,0 +1,47 @@
+{
+"schemaVersion":2,
+"id":"gyor",
+"city":{"local":"Győr","he":"גיור","en":"Győr","de":"Győr","hu":"Győr","fr":"Győr","nl":"Győr","sv":"Győr","tr":"Yanıkkale","pl":"Győr","hr":"Jura","uk":"Дьєр","ar":"جيور","bg":"Дьор","cs":"Győr","da":"Győr","el":"Γκιούρ","es":"Győr","fa":"گیور","fi":"Győr","it":"Győr","ja":"ジェール","kk":"Дьер","ko":"죄르","nb":"Győr","pt":"Győr","ro":"Győr","ru":"Дьёр","sk":"Győr","sr":"Ђер","zh":"杰尔"},
+"country":"HU",
+"timezone":"Europe/Budapest",
+"population":129301,
+"names":{"local":"Győr"},
+"aliases":[],
+"center":[18.08707,47.68733],
+"operators":[
+{"id":"mav-start","name":"MÁV-Start"}
+],
+"lines":[
+{"id":"s10","ref":"S10","names":{"local":"S10"},"mode":"commuter","status":"open","color":"#00a0e3","style":"solid","operatorId":"mav-start","sourceIds":["osm:r4543849"]}
+],
+"stations":[
+{"id":"r-n1752911236","names":{"local":"Tatabánya"},"altNames":[],"coord":[18.39264,47.58578],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n1752911236","ref":"3","coord":[18.392021,47.586422]},{"id":"r-n3205896563","ref":"4","coord":[18.393258,47.585138]}],"interchangeSec":230,"interchangeBasis":"estimated","sourceIds":["osm:n1752911236","osm:n3205896563"]},
+{"id":"r-n1764325016","names":{"local":"Vértesszőlős"},"altNames":[],"coord":[18.375161,47.619377],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n1764325016","coord":[18.374896,47.619666]},{"id":"r-n3543646179","coord":[18.375426,47.619089]}],"interchangeSec":144,"interchangeBasis":"estimated","sourceIds":["osm:n1764325016","osm:n3543646179"]},
+{"id":"r-n1684065429","names":{"local":"Tóvároskert"},"altNames":[],"coord":[18.348183,47.646586],"status":"open","wheelchair":"limited","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"r-n1684065429","coord":[18.34821,47.646586],"wheelchair":"limited"},{"id":"r-n3543646175","coord":[18.348155,47.646587],"wheelchair":"limited"}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n1684065429","osm:n3543646175"]},
+{"id":"r-n3323412396","names":{"local":"Tata"},"altNames":[],"coord":[18.327827,47.664085],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n3323412396","coord":[18.327697,47.664565]},{"id":"r-n831180208","coord":[18.327958,47.663605]}],"interchangeSec":174,"interchangeBasis":"estimated","sourceIds":["osm:n3323412396","osm:n831180208"]},
+{"id":"r-n1648162937","names":{"local":"Almásfüzitő"},"altNames":[],"coord":[18.26182,47.725192],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n1648162937","coord":[18.261951,47.725172]},{"id":"r-n3323460119","coord":[18.261689,47.725212]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n1648162937","osm:n3323460119"]},
+{"id":"r-n3016565401","names":{"local":"Almásfüzitő felső"},"altNames":[],"coord":[18.215488,47.73146],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n3016565401","coord":[18.217205,47.731224]},{"id":"r-n91686879","coord":[18.213772,47.731696]}],"interchangeSec":313,"interchangeBasis":"estimated","sourceIds":["osm:n3016565401","osm:n91686879"]},
+{"id":"r-n3543646166","names":{"local":"Szőny"},"altNames":[],"coord":[18.178002,47.735665],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n3543646166","coord":[18.178888,47.73558]},{"id":"r-n91686893","coord":[18.177115,47.73575]}],"interchangeSec":197,"interchangeBasis":"estimated","sourceIds":["osm:n3543646166","osm:n91686893"]},
+{"id":"r-n3205895294","names":{"local":"Komárom"},"altNames":[],"coord":[18.112996,47.749527],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n3205895294","coord":[18.111614,47.749606]},{"id":"r-n91686917","coord":[18.114378,47.749448]}],"interchangeSec":264,"interchangeBasis":"estimated","sourceIds":["osm:n3205895294","osm:n91686917"]},
+{"id":"r-n3543646798","names":{"local":"Ács","de":"Atsch"},"altNames":[],"coord":[18.004423,47.717033],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n3543646798","coord":[18.004416,47.717057]},{"id":"r-n50821993","coord":[18.00443,47.717009]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n3543646798","osm:n50821993"]},
+{"id":"r-n3543646150","names":{"local":"Nagyszentjános"},"altNames":[],"coord":[17.871088,47.70541],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n3543646150","coord":[17.871523,47.705446]},{"id":"r-n50819911","coord":[17.870652,47.705374]}],"interchangeSec":135,"interchangeBasis":"estimated","sourceIds":["osm:n3543646150","osm:n50819911"]},
+{"id":"r-n3543646138","names":{"local":"Győrszentiván"},"altNames":[],"coord":[17.74456,47.688385],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n3543646138","coord":[17.743212,47.688224]},{"id":"r-n3543646139","coord":[17.745908,47.688546]}],"interchangeSec":261,"interchangeBasis":"estimated","sourceIds":["osm:n3543646138","osm:n3543646139"]},
+{"id":"r-n1752556258","names":{"local":"Győr-Gyárváros"},"altNames":[],"coord":[17.664372,47.684511],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n1752556258","coord":[17.663862,47.68454]},{"id":"r-n3167296530","coord":[17.664882,47.684481]}],"interchangeSec":145,"interchangeBasis":"estimated","sourceIds":["osm:n1752556258","osm:n3167296530"]},
+{"id":"r-n1752887507","names":{"local":"Győr"},"altNames":[],"coord":[17.635364,47.682264],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n1752887507","coord":[17.63533,47.68231]},{"id":"r-n3166254509","coord":[17.635397,47.682218]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n1752887507","osm:n3166254509"]}
+],
+"services":[
+{"id":"s10.1","lineId":"s10","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12","status":"open","headsign":"Győr","platforms":["3","","","","","","","","","","","",""],"sourceIds":["osm:r5189469"]},
+{"id":"s10.2","lineId":"s10","stations":"12,11,10,9,8,7","status":"open","headsign":"Komárom","sourceIds":["osm:r5875710"]},
+{"id":"s10.3","lineId":"s10","stations":"12,11,10,9,8,7,6,5,4,3,2,1,0","status":"open","headsign":"Tatabánya","platforms":["","","","","","","","","","","","","4"],"sourceIds":["osm:r14311395"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"s10":"0,1,263,4035,0;1,2,248,3714,0;2,3,201,2667,0;3,4,470,8586,0;4,5,242,3566,0;5,6,209,2847,0;6,7,313,5146,0;7,8,492,9070,0;8,9,537,10075,0;9,10,518,9659,0;10,11,355,6054,0;11,12,181,2234,0;12,11,181,2234,0;11,10,355,6054,0;10,9,518,9659,0;9,8,537,10075,0;8,7,492,9070,0;7,6,313,5146,0;6,5,209,2847,0;5,4,242,3566,0;4,3,470,8586,0;3,2,201,2667,0;2,1,248,3714,0;1,0,263,4035,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","12 of 13 stations have no step-free access information."],"updated":"2026-12-25"}
+}

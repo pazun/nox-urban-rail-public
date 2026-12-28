@@ -1,0 +1,62 @@
+{
+"schemaVersion":2,
+"id":"jiaxing",
+"city":{"local":"Jiaxing","cs":"Ťia-sing","en":"Jiaxing","fr":"Jiaxing","ar":"جياشينغ","bg":"Дзясин","da":"Jiaxing","de":"Jiaxing","es":"Jiaxing","fa":"جیشانگ","fi":"Jiaxing","hu":"Csiahszing","it":"Jiaxing","ja":"嘉興市","ko":"자싱시","pl":"Jiaxing","pt":"Jiaxing","ru":"Цзясин","sv":"Jiaxing","tr":"Jiaxing","uk":"Цзясін","zh":"嘉兴市","el":"Τζίαξινγκ","nb":"Jiaxing","nl":"Jiaxing","sr":"Ђасинг","he":"ג'יאשינג"},
+"country":"CN",
+"timezone":"Asia/Shanghai",
+"population":1180000,
+"names":{"local":"Jiaxing"},
+"aliases":[],
+"center":[120.77424,30.73945],
+"operators":[
+{"id":"op-1","name":"嘉兴有轨电车"}
+],
+"lines":[
+{"id":"t1","ref":"T1","names":{"local":"line 1 of Jiaxing"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"op-1","sourceIds":["osm:r19455655"]}
+],
+"stations":[
+{"id":"t-n14504078915","names":{"local":"庆丰路三环南路"},"altNames":[],"coord":[120.796995,30.704286],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n14504078915"]},
+{"id":"t-n14504078912","names":{"local":"庆丰路五环洞路"},"altNames":[],"coord":[120.796879,30.708428],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n14504078912"]},
+{"id":"t-n14504078909","names":{"local":"庆丰路槜李路"},"altNames":[],"coord":[120.796373,30.71215],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n14504078909"]},
+{"id":"t-n10542599065","names":{"local":"庆丰路基地"},"altNames":[],"coord":[120.796451,30.716138],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10542599065"]},
+{"id":"t-n14504078903","names":{"local":"庆丰路万兴路"},"altNames":[],"coord":[120.796283,30.717189],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n14504078903"]},
+{"id":"t-n14504078897","names":{"local":"庆丰路长水路"},"altNames":[],"coord":[120.796123,30.722907],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n14504078897"]},
+{"id":"t-n14504078893","names":{"local":"庆丰路文贤路"},"altNames":[],"coord":[120.796152,30.728454],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n14504078893","coord":[120.7962844,30.7295823]},{"id":"t-n14504078895","coord":[120.7960188,30.7273251]}],"interchangeSec":259,"interchangeBasis":"estimated","sourceIds":["osm:n14504078893","osm:n14504078895"]},
+{"id":"t-n14504078891","names":{"local":"庆丰路由拳路"},"altNames":[],"coord":[120.79592,30.731219],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n14504078891"]},
+{"id":"t-n14518736297","names":{"local":"由拳路云东路"},"altNames":[],"coord":[120.793225,30.731655],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n14518736297"]},
+{"id":"t-n14518736293","names":{"local":"由拳路双溪路"},"altNames":[],"coord":[120.78681,30.731785],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n14518736293"]},
+{"id":"t-n14518736225","names":{"local":"中南公寓"},"altNames":[],"coord":[120.782262,30.731873],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n14518736225"]},
+{"id":"t-n14518736221","names":{"local":"由拳路商务大道"},"altNames":[],"coord":[120.778987,30.731879],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n14518736221"]},
+{"id":"t-n14518736213","names":{"local":"由拳路富润路"},"altNames":[],"coord":[120.771782,30.731969],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n14518736213"]},
+{"id":"t-n10542606502","names":{"local":"纺工路由拳路 中央公园"},"altNames":[],"coord":[120.76684,30.732969],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10542606502"]},
+{"id":"t-n12768631696","names":{"local":"中央公园"},"altNames":[],"coord":[120.766705,30.735458],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12768631696"]},
+{"id":"t-n14498603562","names":{"local":"嘉兴一中"},"altNames":[],"coord":[120.767062,30.741543],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n14498603562"]},
+{"id":"t-n14498603565","names":{"local":"纺工路凌工塘路"},"altNames":[],"coord":[120.766139,30.746151],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n14498603565"]},
+{"id":"t-n14498603572","names":{"local":"纺工路烟雨路"},"altNames":[],"coord":[120.765332,30.748249],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n14498603572"]},
+{"id":"t-n14498603573","names":{"local":"纺工路南溪西路"},"altNames":[],"coord":[120.764157,30.753173],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n14498603573"]},
+{"id":"t-n14498603576","names":{"local":"纺工路景湖路"},"altNames":[],"coord":[120.76373,30.757227],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n14498603576"]},
+{"id":"t-n14498603580","names":{"local":"纺工路滨河路"},"altNames":[],"coord":[120.762368,30.762097],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n14498603580"]},
+{"id":"t-n11893013048","names":{"local":"嘉兴火车站南广场东"},"altNames":[],"coord":[120.762075,30.765868],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11893013048"]},
+{"id":"t-n14489705326","names":{"local":"中山东路秀州路"},"altNames":[],"coord":[120.752932,30.765075],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n14489705326"]},
+{"id":"t-n14489705328","names":{"local":"中山东路建国南路"},"altNames":[],"coord":[120.751215,30.765216],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n14489705328"]},
+{"id":"t-n10803422836","names":{"local":"中山东路禾兴南路","en":"East Zhongshan Rd. South Hexing Rd."},"altNames":[],"coord":[120.746436,30.764584],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"group":"t-n10803422836","interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10803422836"]},
+{"id":"t-n10803422837","names":{"local":"中山东路禾兴南路","en":"East Zhongshan Rd. South Hexing Rd."},"altNames":[],"coord":[120.743692,30.763895],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"group":"t-n10803422836","interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10803422837"]},
+{"id":"t-n10803337162","names":{"local":"旭辉广场","en":"Xuhui Guangchang (CIFI PLAZA)"},"altNames":[],"coord":[120.741648,30.763582],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10803337162"]}
+],
+"services":[
+{"id":"t1.1","lineId":"t1","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26","status":"open","sourceIds":["osm:r15711260"]},
+{"id":"t1.2","lineId":"t1","stations":"26,25,24,23,22,21,20,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2,1,0","status":"open","sourceIds":["osm:r15711260#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"t1":"0,1,89,461,0;1,2,84,415,0;2,3,87,443,0;3,4,51,117,0;4,5,109,636,0;5,6,107,617,0;6,7,72,308,0;7,8,72,302,0;8,9,106,613,0;9,10,86,435,0;10,11,73,313,0;11,12,115,689,0;12,13,100,555,0;13,14,69,276,0;14,15,113,677,0;15,16,96,520,0;16,17,65,243,0;17,18,100,558,0;18,19,88,452,0;19,20,102,579,0;20,21,84,418,0;21,22,199,1445,0;22,23,56,162,0;23,24,89,461,0;24,25,68,271,0;25,26,60,198,0;26,25,60,198,0;25,24,68,271,0;24,23,89,461,0;23,22,56,162,0;22,21,199,1445,0;21,20,84,418,0;20,19,102,579,0;19,18,88,452,0;18,17,100,558,0;17,16,65,243,0;16,15,96,520,0;15,14,113,677,0;14,13,69,276,0;13,12,100,555,0;12,11,115,689,0;11,10,73,313,0;10,9,86,435,0;9,8,106,613,0;8,7,72,302,0;7,6,72,308,0;6,5,107,617,0;5,4,109,636,0;4,3,51,117,0;3,2,87,443,0;2,1,84,415,0;1,0,89,461,0"
+}},
+"transfers":[
+{"from":"t-n10803422836","to":"t-n10803422837","seconds":308,"meters":273,"basis":"estimated","kind":"in-station","evidence":"inferred","wheelchair":"unknown"}
+],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","Stops of T1 were read off the mapped track, because the route itself lists none.","27 of 27 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one.","1 walking transfer(s) are inferred from names and distance, not mapped.","24 station(s) have no English or romanised name in the source."],"updated":"2026-12-25"}
+}

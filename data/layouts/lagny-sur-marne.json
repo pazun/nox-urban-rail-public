@@ -1,0 +1,13 @@
+{
+"schemaVersion":2,
+"networkId":"lagny-sur-marne",
+"origin":"generated",
+"nodes":[
+{"id":"t-n11310238083","stations":["t-n11310238083"],"x":56,"y":56},
+{"id":"t-n11310238082","stations":["t-n11310238082"],"x":0,"y":0}
+],
+"edges":[
+{"a":"t-n11310238082","b":"t-n11310238083","lines":["horse-drawn-streetcars"],"points":[]}
+],
+"labels":{}
+}

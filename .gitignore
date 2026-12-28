@@ -1,0 +1,25 @@
+node_modules/
+dist/
+dist-server/
+.cache/
+*.log
+.env
+.env.*
+!.env.example
+/var/
+*.sqlite
+*.sqlite-*
+.DS_Store
+test-results/
+playwright-report/
+.claude/
+
+# Never distribute local credentials, test sessions or generated output.
+*.pem
+*.key
+*.p12
+*.pfx
+*.db
+*.db-*
+.auth/
+playwright/.auth/

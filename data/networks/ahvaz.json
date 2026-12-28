@@ -1,0 +1,40 @@
+{
+"schemaVersion":2,
+"id":"ahvaz",
+"city":{"local":"Ahvaz","ar":"الأهواز","fr":"Ahvaz","ru":"Ахваз","bg":"Ахваз","cs":"Ahváz","da":"Ahvaz","de":"Ahvaz","el":"Αχβάζ","en":"Ahvaz","es":"Ahvaz","fa":"اهواز","fi":"Ahvāz","he":"אהוואז","hr":"Ahvaz","hu":"Ahváz","it":"Ahvaz","ja":"アフヴァーズ","kk":"Ахваз","ko":"아바즈","nb":"Ahvaz","nl":"Ahvaz","pl":"Ahwaz","pt":"Ahvaz","ro":"Ahvaz","sr":"Ахваз","sv":"Ahvaz","tr":"Ahvaz","uk":"Ахваз","zh":"阿瓦士"},
+"country":"IR",
+"timezone":"Asia/Tehran",
+"population":841145,
+"names":{"local":"Ahvaz"},
+"aliases":[],
+"center":[48.64678,31.31432],
+"operators":[
+{"id":"rai","name":"RAI"}
+],
+"lines":[
+{"id":"ahvaz-city-railbus","ref":"ریل باس شهری اهواز","names":{"en":"Ahvaz City Railbus","local":"ریل باس شهری اهواز"},"mode":"commuter","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"rai","sourceIds":["osm:r11291516"]}
+],
+"stations":[
+{"id":"r-n695272358","names":{"local":"قدس","en":"Qods"},"altNames":[],"coord":[48.583016,31.290348],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n695272358"]},
+{"id":"r-n7703884498","names":{"local":"دانشگاه پیام نور","en":"Payam-e Noor University"},"altNames":[],"coord":[48.600804,31.297119],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n7703884498"]},
+{"id":"r-n7703884499","names":{"local":"دانشگاه آزاد اهواز","en":"Ahvaz Azad University"},"altNames":[],"coord":[48.618276,31.303811],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n7703884499"]},
+{"id":"r-n3592924592","names":{"local":"ایستگاه راه آهن اهواز","en":"Ahvaz"},"altNames":[],"coord":[48.663776,31.324007],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n3592924592"]},
+{"id":"r-n7703884500","names":{"local":"موحدین (کیانپارس)","en":"Movahedin (Kianpars)"},"altNames":[],"coord":[48.67548,31.333934],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n7703884500"]},
+{"id":"r-n7703884516","names":{"local":"علی بن مهزیار اهوازی","en":"Ali ebn mahziyar Ahwazi"},"altNames":[],"coord":[48.688006,31.33091],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n7703884516"]},
+{"id":"r-n703746660","names":{"local":"ایستگاه راه آهن کارون","en":"Karun"},"altNames":[],"coord":[48.698135,31.320122],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n703746660"]}
+],
+"services":[
+{"id":"ahvaz-city-railbus.1","lineId":"ahvaz-city-railbus","stations":"0,1,2,3,4,5,6","status":"open","headsign":"Miandasht","sourceIds":["osm:r11291516"]},
+{"id":"ahvaz-city-railbus.2","lineId":"ahvaz-city-railbus","stations":"6,5,4,3,2,1,0","status":"open","sourceIds":["osm:r11291516#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"ahvaz-city-railbus":"0,1,163,1849,0;1,2,162,1819,0;2,3,305,4961,0;3,4,162,1808,0;4,5,136,1237,0;5,6,154,1634,0;6,5,154,1634,0;5,4,136,1237,0;4,3,162,1808,0;3,2,305,4961,0;2,1,162,1819,0;1,0,163,1849,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","7 of 7 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

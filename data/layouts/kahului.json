@@ -1,0 +1,15 @@
+{
+"schemaVersion":2,
+"networkId":"kahului",
+"origin":"generated",
+"nodes":[
+{"id":"t-n7223933271","stations":["t-n7223933271"],"x":112,"y":0},
+{"id":"t-n7223933273","stations":["t-n7223933273"],"x":56,"y":0},
+{"id":"t-n7223933272","stations":["t-n7223933272"],"x":0,"y":0}
+],
+"edges":[
+{"a":"t-n7223933271","b":"t-n7223933273","lines":["kahului-airport-rent-a-car-center-tram"],"points":[]},
+{"a":"t-n7223933272","b":"t-n7223933273","lines":["kahului-airport-rent-a-car-center-tram"],"points":[]}
+],
+"labels":{}
+}

@@ -1,0 +1,33 @@
+{
+"schemaVersion":2,
+"id":"kristiansand",
+"city":{"local":"Kristiansand","en":"Kristiansand","nb":"Kristiansand","de":"Kristiansand","ar":"كريستيانساند","da":"Kristiansand","es":"Kristiansand","fr":"Kristiansand","hu":"Kristiansand","it":"Kristiansand","ru":"Кристиансанн","sv":"Kristiansand"},
+"country":"NO",
+"timezone":"Europe/Oslo",
+"population":117237,
+"names":{"local":"Kristiansand"},
+"aliases":[],
+"center":[8.1398,58.18746],
+"operators":[],
+"lines":[
+{"id":"tram-1","ref":"1","names":{"local":"Linje 1"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","sourceIds":["osm:r3887067"]}
+],
+"stations":[
+{"id":"t-n1257106270","names":{"local":"Kardemomme by"},"altNames":[],"coord":[8.139491,58.187425],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1257106270"]},
+{"id":"t-n1257106372","names":{"local":"Kardemomme bru"},"altNames":[],"coord":[8.140101,58.187498],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1257106372"]}
+],
+"services":[
+{"id":"tram-1.1","lineId":"tram-1","stations":"0,1","status":"open","sourceIds":["osm:r3887067"]},
+{"id":"tram-1.2","lineId":"tram-1","stations":"1,0","status":"open","sourceIds":["osm:r3887067#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"tram-1":"0,1,53,139,0;1,0,53,139,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","2 of 2 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

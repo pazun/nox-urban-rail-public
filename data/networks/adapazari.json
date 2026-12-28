@@ -1,0 +1,39 @@
+{
+"schemaVersion":2,
+"id":"adapazari",
+"city":{"local":"Adapazarı","it":"Adapazarı","ja":"アダパザル","ko":"아다파자리","nb":"Adapazarı","nl":"Adapazarı","pl":"Adapazarı","pt":"Adapazarı","ro":"Adapazarı","ru":"Адапазары","sk":"Adapazarı","sr":"Адапазари","sv":"Adapazarı","tr":"Adapazarı","uk":"Адапазари","zh":"阿达帕扎勒","ar":"آطة بازاري","cs":"Sakarya","bg":"Адапазаръ","da":"Adapazarı","de":"Adapazarı","el":"Ανταπαζαρί","en":"Adapazarı","es":"Adapazarı","fa":"آداپازاری","fi":"Adapazarı","fr":"Adapazarı","he":"אדאפזרי","hu":"Adapazarı"},
+"country":"TR",
+"timezone":"Europe/Istanbul",
+"population":286787,
+"names":{"local":"Adapazarı"},
+"aliases":[],
+"center":[30.3777,40.74274],
+"operators":[
+{"id":"tcdd-tasimacilik","name":"TCDD Taşımacılık"}
+],
+"lines":[
+{"id":"adaray","ref":"Adaray","names":{"local":"Adaray"},"mode":"commuter","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"tcdd-tasimacilik","sourceIds":["osm:r18226493"]}
+],
+"stations":[
+{"id":"r-n12297310091","names":{"local":"Adapazarı"},"altNames":[],"coord":[30.398846,40.774494],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q4680650","sourceIds":["osm:n12297310091"]},
+{"id":"r-n3399819525","names":{"local":"Aziz Duran Parkı"},"altNames":[],"coord":[30.391014,40.771066],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n3399819525"]},
+{"id":"r-n2695641021","names":{"local":"32 Evler"},"altNames":[],"coord":[30.376586,40.750187],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n2695641021"]},
+{"id":"r-n2695557441","names":{"local":"Terminal"},"altNames":[],"coord":[30.376187,40.72966],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n2695557441"]},
+{"id":"r-n6169298585","names":{"local":"Bahçelievler"},"altNames":[],"coord":[30.367486,40.717818],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n6169298585"]},
+{"id":"r-n12297310092","names":{"local":"Arifiye"},"altNames":[],"coord":[30.356094,40.71324],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n12297310092"]}
+],
+"services":[
+{"id":"adaray.1","lineId":"adaray","stations":"0,1,2,3,4,5","status":"open","headsign":"Arifiye","sourceIds":["osm:r9111421"]},
+{"id":"adaray.2","lineId":"adaray","stations":"5,4,3,2,1,0","status":"open","headsign":"Adapazarı","sourceIds":["osm:r18226425"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"adaray":"0,1,115,780,0;1,2,203,2715,0;2,3,186,2346,0;3,4,150,1551,0;4,5,134,1196,0;5,4,134,1196,0;4,3,150,1551,0;3,2,186,2346,0;2,1,203,2715,0;1,0,115,780,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","6 of 6 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

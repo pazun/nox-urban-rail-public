@@ -1,0 +1,46 @@
+{
+"schemaVersion":2,
+"id":"liepaja",
+"city":{"local":"Liepāja","de":"Libau","ru":"Лиепая","uk":"Лієпая","ar":"ليباجا","bg":"Лиепая","cs":"Liepāja","da":"Liepāja","el":"Λιεπάγια","en":"Liepāja","es":"Liepāja","fa":"لیپایا","fi":"Liepāja","fr":"Liepāja","he":"לייפאיה","hr":"Liepāja","hu":"Liepāja","it":"Liepāja","ja":"リエパーヤ","kk":"Лиепая","ko":"리예파야","nb":"Liepāja","nl":"Liepāja","pl":"Lipawa","pt":"Liepāja","ro":"Liepāja","sk":"Liepāja","sr":"Лијепаја","sv":"Liepāja","tr":"Liepāja","zh":"利耶帕亚"},
+"country":"LV",
+"timezone":"Europe/Riga",
+"population":67421,
+"names":{"local":"Liepāja"},
+"aliases":[],
+"center":[21.01487,56.50215],
+"operators":[],
+"lines":[
+{"id":"tram-1","ref":"1","names":{"local":"Tram 1"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","sourceIds":["osm:r21238958"]}
+],
+"stations":[
+{"id":"t-n2633774441","names":{"local":"Mirdzas Ķempes iela"},"altNames":[],"coord":[21.02637,56.481817],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n2633774441","coord":[21.026745,56.481734]},{"id":"t-n4435104049","coord":[21.025994,56.481899]}],"interchangeSec":75,"interchangeBasis":"estimated","sourceIds":["osm:n2633774441","osm:n4435104049"]},
+{"id":"t-n4435104046","names":{"local":"Cieceres iela"},"altNames":[],"coord":[21.021605,56.482701],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n4435104046","coord":[21.021248,56.482778]},{"id":"t-n4435114122","coord":[21.021962,56.482624]}],"interchangeSec":73,"interchangeBasis":"estimated","sourceIds":["osm:n4435104046","osm:n4435114122"]},
+{"id":"t-n4435105197","names":{"local":"Ganību iela"},"altNames":[],"coord":[21.016136,56.4837],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n4435105197","coord":[21.015812,56.483772]},{"id":"t-n4435105200","coord":[21.016459,56.483628]}],"interchangeSec":69,"interchangeBasis":"estimated","sourceIds":["osm:n4435105197","osm:n4435105200"]},
+{"id":"t-n4444529467","names":{"local":"Vaiņodes iela"},"altNames":[],"coord":[21.012889,56.485275],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n4444529467","coord":[21.013037,56.485138]},{"id":"t-n4444529468","coord":[21.012742,56.485411]}],"interchangeSec":62,"interchangeBasis":"estimated","sourceIds":["osm:n4444529467","osm:n4444529468"]},
+{"id":"t-n4347409456","names":{"local":"Tukuma iela"},"altNames":[],"coord":[21.009692,56.48719],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n4347409456","coord":[21.009352,56.487158]},{"id":"t-n4347409457","coord":[21.010033,56.487223]}],"interchangeSec":69,"interchangeBasis":"estimated","sourceIds":["osm:n4347409456","osm:n4347409457"]},
+{"id":"t-n1457719509","names":{"local":"Ventas iela"},"altNames":[],"coord":[21.005437,56.491293],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1457719509","coord":[21.005392,56.491707]},{"id":"t-n2958667249","coord":[21.005482,56.49088]}],"interchangeSec":114,"interchangeBasis":"estimated","sourceIds":["osm:n1457719509","osm:n2958667249"]},
+{"id":"t-n4435035971","names":{"local":"Līvas laukums"},"altNames":[],"coord":[21.006592,56.497715],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n4435035971","coord":[21.006468,56.497434]},{"id":"t-n4435035972","coord":[21.006716,56.497995]}],"interchangeSec":88,"interchangeBasis":"estimated","sourceIds":["osm:n4435035971","osm:n4435035972"]},
+{"id":"t-n4448132471","names":{"local":"Jūrmalas iela"},"altNames":[],"coord":[21.006208,56.500763],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n4448132471","coord":[21.00621,56.500635]},{"id":"t-n4448137599","coord":[21.006207,56.500891]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4448132471","osm:n4448137599"]},
+{"id":"t-n11012919822","names":{"local":"Koncertzāle"},"altNames":[],"coord":[21.013786,56.510929],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n11012919822","coord":[21.013813,56.51097]},{"id":"t-n11012919823","coord":[21.013759,56.510888]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11012919822","osm:n11012919823"]},
+{"id":"t-n11012838430","names":{"local":"Esperanto iela"},"altNames":[],"coord":[21.015074,56.516053],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11012838430"]},
+{"id":"t-n11012884311","names":{"local":"Olimpiskais centrs"},"altNames":[],"coord":[21.016222,56.520437],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n11012884311","coord":[21.016293,56.52062]},{"id":"t-n3647433080","coord":[21.016151,56.520253]}],"interchangeSec":68,"interchangeBasis":"estimated","sourceIds":["osm:n11012884311","osm:n3647433080"]},
+{"id":"t-n4435017962","names":{"local":"Stacija"},"altNames":[],"coord":[21.017497,56.523427],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n4435017962","coord":[21.016926,56.523175]},{"id":"t-n4435017963","coord":[21.018067,56.52368]}],"interchangeSec":112,"interchangeBasis":"estimated","sourceIds":["osm:n4435017962","osm:n4435017963"]},
+{"id":"t-n4592664077","names":{"local":"Metalurgs"},"altNames":[],"coord":[21.027102,56.524174],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4592664077"]},
+{"id":"t-n14100916829","names":{"local":"Dzelzceļnieku iela"},"altNames":[],"coord":[21.021701,56.521847],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n14100916829"]},
+{"id":"t-n904214120","names":{"local":"Pētertirgus"},"altNames":[],"coord":[21.006668,56.504883],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n904214120"]}
+],
+"services":[
+{"id":"tram-1.1","lineId":"tram-1","stations":"0,1,2,3,4,5,6,7,8,9,10,11","status":"open","sourceIds":["osm:r15698531"]},
+{"id":"tram-1.2","lineId":"tram-1","stations":"12,13,10,11,8,14,7,6,5,4,3,2,1,0","status":"open","sourceIds":["osm:r21238957"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"tram-1":"0,1,72,308,0;1,2,77,354,0;2,3,69,278,0;3,4,73,311,0;4,5,120,742,0;5,6,118,721,0;6,7,76,341,0;7,8,181,1285,0;8,9,102,579,0;9,10,93,493,0;10,11,76,340,0;12,13,85,420,0;13,10,122,757,0;11,8,195,1412,0;8,14,130,826,0;14,7,89,460,0;7,6,76,341,0;6,5,118,721,0;5,4,120,742,0;4,3,73,311,0;3,2,69,278,0;2,1,77,354,0;1,0,72,308,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","15 of 15 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

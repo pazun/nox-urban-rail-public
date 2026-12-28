@@ -1,0 +1,48 @@
+{
+"schemaVersion":2,
+"id":"bayamo",
+"city":{"local":"Bayamo","en":"Bayamo","sv":"Bayamo"},
+"country":"CU",
+"timezone":"America/Havana",
+"population":192632,
+"names":{"local":"Bayamo"},
+"aliases":[],
+"center":[-76.87483,20.33618],
+"operators":[
+{"id":"ferrocarriles-de-cuba-fc","name":"Ferrocarriles de Cuba (FC)"}
+],
+"lines":[
+{"id":"651-652","ref":"651/652","names":{"local":"Tren Bayamo - Manzanillo"},"mode":"commuter","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"ferrocarriles-de-cuba-fc","sourceIds":["osm:r10522385"]}
+],
+"stations":[
+{"id":"r-n1738921127","names":{"local":"Bayamo"},"altNames":[],"coord":[-76.643871,20.375372],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n1738921127"]},
+{"id":"r-n4756944199","names":{"local":"Infantil"},"altNames":[],"coord":[-76.652123,20.386761],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4756944199"]},
+{"id":"r-n9778334634","names":{"local":"Tamayito"},"altNames":[],"coord":[-76.665312,20.386302],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n9778334634"]},
+{"id":"r-n4756944195","names":{"local":"Malvango"},"altNames":[],"coord":[-76.716267,20.367543],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4756944195"]},
+{"id":"r-n6180890554","names":{"local":"Mabay"},"altNames":[],"coord":[-76.775839,20.345625],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n6180890554"]},
+{"id":"r-n3547846626","names":{"local":"Julia"},"altNames":[],"coord":[-76.792103,20.3396],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n3547846626"]},
+{"id":"r-n4756944194","names":{"local":"ESBEC 11"},"altNames":[],"coord":[-76.856546,20.315822],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4756944194"]},
+{"id":"r-n4317193095","names":{"local":"Río Buey"},"altNames":[],"coord":[-76.878069,20.308013],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4317193095"]},
+{"id":"r-n1324110538","names":{"local":"Veguitas"},"altNames":[],"coord":[-76.902445,20.307426],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n1324110538"]},
+{"id":"r-n1324114199","names":{"local":"Yara"},"altNames":[],"coord":[-76.957763,20.277966],"status":"open","wheelchair":"no","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n1324114199"]},
+{"id":"r-n4756944190","names":{"local":"Coboa"},"altNames":[],"coord":[-76.986452,20.289326],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4756944190"]},
+{"id":"r-n4368860708","names":{"local":"Jiménez"},"altNames":[],"coord":[-77.01024,20.303701],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4368860708"]},
+{"id":"r-n4330198408","names":{"local":"Faxas"},"altNames":[],"coord":[-77.072268,20.340456],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4330198408"]},
+{"id":"r-n4756945169","names":{"local":"El Palmar"},"altNames":[],"coord":[-77.098127,20.3482],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4756945169"]},
+{"id":"r-n1324114606","names":{"local":"Manzanillo"},"altNames":[],"coord":[-77.11504,20.350644],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n1324114606"]}
+],
+"services":[
+{"id":"651-652.1","lineId":"651-652","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12,13,14","status":"open","headsign":"Manzanillo","sourceIds":["osm:r10522385"]},
+{"id":"651-652.2","lineId":"651-652","stations":"14,13,12,11,10,9,8,7,6,5,4,3,2,1,0","status":"open","sourceIds":["osm:r10522385#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"651-652":"0,1,149,1533,0;1,2,145,1437,0;2,3,339,5706,0;3,4,383,6671,0;4,5,162,1823,0;5,6,408,7219,0;6,7,189,2406,0;7,8,198,2606,0;8,9,388,6780,0;9,10,235,3433,0;10,11,214,2950,0;11,12,427,7651,0;12,13,212,2915,0;13,14,161,1805,0;14,13,161,1805,0;13,12,212,2915,0;12,11,427,7651,0;11,10,214,2950,0;10,9,235,3433,0;9,8,388,6780,0;8,7,198,2606,0;7,6,189,2406,0;6,5,408,7219,0;5,4,162,1823,0;4,3,383,6671,0;3,2,339,5706,0;2,1,145,1437,0;1,0,149,1533,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","14 of 15 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

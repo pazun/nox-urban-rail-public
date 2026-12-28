@@ -1,0 +1,57 @@
+{
+"schemaVersion":2,
+"id":"ploiesti",
+"city":{"local":"Ploieşti","en":"Ploiești","ro":"Ploiești","uk":"Плоєшті"},
+"country":"RO",
+"timezone":"Europe/Bucharest",
+"population":180540,
+"names":{"local":"Ploiești"},
+"aliases":[],
+"center":[26.00853,44.94342],
+"operators":[
+{"id":"transport-calatori-express-ploiesti","name":"Transport Călători Express Ploiești"}
+],
+"lines":[
+{"id":"tram-101","ref":"101","names":{"local":"Tram 101"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"transport-calatori-express-ploiesti","sourceIds":["osm:r13397151"]},
+{"id":"tram-102","ref":"102","names":{"local":"Tram 102"},"mode":"tram","status":"open","color":"#d62f3a","colorAssigned":true,"style":"solid","operatorId":"transport-calatori-express-ploiesti","sourceIds":["osm:r13397152"]}
+],
+"stations":[
+{"id":"t-n1877606854","names":{"local":"Gara de Sud"},"altNames":[],"coord":[26.031147,44.925862],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1877606854"]},
+{"id":"t-n6164103430","names":{"local":"13 Decembrie"},"altNames":[],"coord":[26.031737,44.930952],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n6164103430","coord":[26.031689,44.931042]},{"id":"t-n8232251826","coord":[26.031785,44.930862]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6164103430","osm:n8232251826"]},
+{"id":"t-n492794807","names":{"local":"Covurlui"},"altNames":[],"coord":[26.030803,44.935328],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n492794807","coord":[26.030814,44.935335]},{"id":"t-n8237870120","coord":[26.030791,44.935322]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n492794807","osm:n8237870120"]},
+{"id":"t-n1286736330","names":{"local":"Muzeul de Istorie"},"altNames":[],"coord":[26.028309,44.938489],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1286736330","coord":[26.028304,44.938173]},{"id":"t-n2309316205","coord":[26.028314,44.938805]}],"interchangeSec":94,"interchangeBasis":"estimated","sourceIds":["osm:n1286736330","osm:n2309316205"]},
+{"id":"t-n1602536841","names":{"local":"Hale"},"altNames":[],"coord":[26.023963,44.944046],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1602536841","coord":[26.023911,44.944055]},{"id":"t-n1602536857","coord":[26.024015,44.944038]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1602536841","osm:n1602536857"]},
+{"id":"t-n1923830210","names":{"local":"Colinii"},"altNames":[],"coord":[26.01611,44.946472],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1923830210","coord":[26.016313,44.946439]},{"id":"t-n8188414753","coord":[26.015907,44.946504]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1923830210","osm:n8188414753"]},
+{"id":"t-n1923830232","names":{"local":"Piața Mihai Viteazul"},"altNames":[],"coord":[26.012037,44.947449],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1923830232","coord":[26.012238,44.947417]},{"id":"t-n8188414741","coord":[26.011835,44.94748]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1923830232","osm:n8188414741"]},
+{"id":"t-n1872642952","names":{"local":"Mega Image"},"altNames":[],"coord":[26.006715,44.949073],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1872642952"]},
+{"id":"t-n1256855679","names":{"local":"Complex Nord"},"altNames":[],"coord":[26.000974,44.953062],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1256855679","coord":[26.001099,44.95317]},{"id":"t-n2305977339","coord":[26.000849,44.952954]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1256855679","osm:n2305977339"]},
+{"id":"t-n1256855676","names":{"local":"Complexul Mic"},"altNames":[],"coord":[26.00435,44.955951],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1256855676","coord":[26.004357,44.955943]},{"id":"t-n1256855681","coord":[26.004343,44.95596]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1256855676","osm:n1256855681"]},
+{"id":"t-n2353391499","names":{"local":"Complex Meșteșugăresc"},"altNames":[],"coord":[26.01043,44.958001],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n2353391499","coord":[26.009386,44.957702]},{"id":"t-n5840244640","coord":[26.011474,44.9583]}],"interchangeSec":191,"interchangeBasis":"estimated","sourceIds":["osm:n2353391499","osm:n5840244640"]},
+{"id":"t-n1256855661","names":{"local":"Cramele Halewood"},"altNames":[],"coord":[26.010077,44.960345],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1256855661","coord":[26.01006,44.960338]},{"id":"t-n8207345587","coord":[26.010093,44.960352]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1256855661","osm:n8207345587"]},
+{"id":"t-n1256863479","names":{"local":"Spitalul Județean"},"altNames":[],"coord":[26.007268,44.963042],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1256863479","coord":[26.007092,44.963152]},{"id":"t-n1256863481","coord":[26.007444,44.962932]}],"interchangeSec":64,"interchangeBasis":"estimated","sourceIds":["osm:n1256863479","osm:n1256863481"]},
+{"id":"t-n2179910292","names":{"local":"Malu Roşu"},"altNames":[],"coord":[25.994603,44.946853],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n2179910292","coord":[25.994593,44.946858]},{"id":"t-n5840186324","coord":[25.994614,44.946848]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n2179910292","osm:n5840186324"]},
+{"id":"t-n8171749781","names":{"local":"ACR"},"altNames":[],"coord":[25.991945,44.942336],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8171749781"]},
+{"id":"t-n1256843839","names":{"local":"Biserica Înălțarea Domnului"},"altNames":[],"coord":[25.989635,44.935852],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1256843839","coord":[25.989619,44.935852]},{"id":"t-n263061223","coord":[25.98965,44.935853]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1256843839","osm:n263061223"]},
+{"id":"t-n1256843834","names":{"local":"Lămâița"},"altNames":[],"coord":[25.98916,44.931338],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1256843834","coord":[25.989175,44.93134]},{"id":"t-n475982956","coord":[25.989145,44.931336]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1256843834","osm:n475982956"]},
+{"id":"t-n1256843832","names":{"local":"Gara de Vest"},"altNames":[],"coord":[25.995084,44.92567],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1256843832","coord":[25.994857,44.92591]},{"id":"t-n2173488550","coord":[25.995311,44.92543]}],"interchangeSec":88,"interchangeBasis":"estimated","sourceIds":["osm:n1256843832","osm:n2173488550"]},
+{"id":"t-n8188193717","names":{"local":"8 Martie"},"altNames":[],"coord":[26.003695,44.950236],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8188193717"]},
+{"id":"t-n8237684968","names":{"local":"Bariera Mărăşeşti"},"altNames":[],"coord":[25.992487,44.927958],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8237684968"]}
+],
+"services":[
+{"id":"tram-101.1","lineId":"tram-101","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12","status":"open","headsign":"Spitalul Județean","sourceIds":["osm:r2203608"]},
+{"id":"tram-101.2","lineId":"tram-101","stations":"12,11,10,9,8,18,6,5,4,3,2,1,0","status":"open","headsign":"Gara de Sud","sourceIds":["osm:r13397149"]},
+{"id":"tram-102.1","lineId":"tram-102","stations":"12,11,10,9,8,13,14,15,16,17","status":"open","headsign":"Gara de Vest","sourceIds":["osm:r2929615"]},
+{"id":"tram-102.2","lineId":"tram-102","stations":"17,19,16,15,13,8,9,10,11,12","status":"open","headsign":"Spitalul Județean","sourceIds":["osm:r13397150"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"tram-101":"0,1,113,679,0;1,2,94,508,0;2,3,84,411,0;3,4,130,826,0;4,5,113,678,0;5,6,76,338,0;6,7,89,458,0;7,8,123,763,0;8,9,84,417,0;9,10,97,533,0;10,11,79,372,0;11,12,79,373,0;12,11,79,373,0;11,10,79,372,0;10,9,97,533,0;9,8,84,417,0;8,18,93,496,0;18,6,119,729,0;6,5,76,338,0;5,4,113,678,0;4,3,130,826,0;3,2,84,411,0;2,1,94,508,0;1,0,113,679,0",
+"tram-102":"12,11,79,373,0;11,10,79,372,0;10,9,97,533,0;9,8,84,417,0;8,13,133,855,0;13,14,99,545,0;14,15,121,748,0;15,16,94,505,0;16,17,127,805,0;17,19,75,334,0;19,16,90,470,0;16,15,94,505,0;15,13,182,1294,0;13,8,133,855,0;8,9,84,417,0;9,10,97,533,0;10,11,79,372,0;11,12,79,373,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","20 of 20 stations have no step-free access information.","2 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

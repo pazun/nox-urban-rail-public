@@ -1,0 +1,41 @@
+{
+"schemaVersion":2,
+"id":"maraimalainagar",
+"city":{"local":"Maraimalainagar","en":"Maraimalainagar"},
+"country":"IN",
+"timezone":"Asia/Kolkata",
+"population":81872,
+"names":{"local":"Maraimalainagar"},
+"aliases":[],
+"center":[80.0297,12.80087],
+"operators":[
+{"id":"southern-railway","name":"Southern Railway"}
+],
+"lines":[
+{"id":"south-line","ref":"South Line","names":{"local":"South Line"},"mode":"commuter","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"southern-railway","sourceIds":["osm:r20986092"]}
+],
+"stations":[
+{"id":"r-n5311775875","names":{"local":"Paranur"},"altNames":[],"coord":[79.983963,12.73012],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q15265392","sourceIds":["osm:n5311775875"]},
+{"id":"r-n5311775876","names":{"local":"Singaperumal Koil"},"altNames":[],"coord":[80.00078,12.761923],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q15277868","sourceIds":["osm:n5311775876"]},
+{"id":"r-n5311775877","names":{"local":"Maraimalai Nagar Kamarajar"},"altNames":[],"coord":[80.020191,12.796482],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q15246324","sourceIds":["osm:n5311775877"]},
+{"id":"r-n5311775878","names":{"local":"Potheri"},"altNames":[],"coord":[80.036874,12.820757],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q15268202","sourceIds":["osm:n5311775878"]},
+{"id":"r-n5274260962","names":{"local":"Guduvancheri"},"altNames":[],"coord":[80.05765,12.84523],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q15222239","sourceIds":["osm:n5274260962"]},
+{"id":"r-n5287023930","names":{"local":"Urappakkam"},"altNames":[],"coord":[80.072022,12.867366],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q16902399","sourceIds":["osm:n5287023930"]},
+{"id":"r-n5311775879","names":{"local":"Vandalur"},"altNames":[],"coord":[80.084974,12.891606],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q7914337","sourceIds":["osm:n5311775879"]},
+{"id":"r-n1120109356","names":{"local":"Chengalpattu Junction"},"altNames":[],"coord":[79.981142,12.693446],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n1120109356","coord":[79.981235,12.693483]},{"id":"r-n1120146473","coord":[79.981048,12.693409]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n1120109356","osm:n1120146473"]}
+],
+"services":[
+{"id":"south-line.1","lineId":"south-line","stations":"0,1,2,3,4,5,6,7","status":"open","sourceIds":["osm:r1289048"]},
+{"id":"south-line.2","lineId":"south-line","stations":"7,6,5,4,3,2,1,0","status":"open","sourceIds":["osm:r1289048#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"south-line":"0,1,265,4084,0;1,2,280,4402,0;2,3,227,3250,0;3,4,241,3548,0;4,5,212,2914,0;5,6,218,3046,0;6,7,1242,25575,0;7,6,1242,25575,0;6,5,218,3046,0;5,4,212,2914,0;4,3,241,3548,0;3,2,227,3250,0;2,1,280,4402,0;1,0,265,4084,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","8 of 8 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

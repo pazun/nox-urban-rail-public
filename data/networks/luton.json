@@ -1,0 +1,33 @@
+{
+"schemaVersion":2,
+"id":"luton",
+"city":{"local":"Luton","en":"Luton","da":"Luton","es":"Luton","it":"Luton","fr":"Luton","nl":"Luton","sv":"Luton","de":"Luton","nb":"Luton","ko":"루턴","ar":"لوتن","bg":"Лутън","cs":"Luton","el":"Λούτον","fa":"لوتن","fi":"Luton","he":"לוטון","hu":"Luton","ja":"ルートン","pl":"Luton","pt":"Luton","ro":"Luton","ru":"Лутон","sk":"Luton","sr":"Лутон","tr":"Luton","uk":"Лутон","zh":"卢顿"},
+"country":"GB",
+"timezone":"Europe/London",
+"population":225262,
+"names":{"local":"Luton"},
+"aliases":[],
+"center":[-0.38438,51.87574],
+"operators":[],
+"lines":[
+{"id":"dart","ref":"DART","names":{"local":"Luton DART"},"mode":"light_rail","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","sourceIds":["osm:r12354070"]}
+],
+"stations":[
+{"id":"t-n8689309899","names":{"local":"Luton DART Parkway"},"altNames":[],"coord":[-0.39558,51.87285],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8689309899"]},
+{"id":"t-n8689309900","names":{"local":"Luton Airport"},"altNames":[],"coord":[-0.373187,51.878631],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8689309900"]}
+],
+"services":[
+{"id":"dart.1","lineId":"dart","stations":"0,1","status":"open","headsign":"Luton Airport","sourceIds":["osm:r12657455"]},
+{"id":"dart.2","lineId":"dart","stations":"1,0","status":"open","headsign":"Luton Airport Parkway","sourceIds":["osm:r12657456"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"dart":"0,1,184,2017,0;1,0,184,2017,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","1 of 2 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

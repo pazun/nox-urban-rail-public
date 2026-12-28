@@ -1,0 +1,44 @@
+{
+"schemaVersion":2,
+"id":"chongjin",
+"city":{"local":"Chongjin","ar":"تشونغجين","bg":"Чхънджин","cs":"Čchongdžin","da":"Chongjin","de":"Ch’ŏngjin","el":"Τσόνγκτζιν","en":"Chongjin","es":"Ch'ŏngjin","fa":"چونگجین","fi":"Ch'ŏngjin","fr":"Ch'ŏngjin","he":"צ'ונגג'ין","hu":"Cshongdzsin","it":"Chongjin","ja":"清津市","ko":"청진시","nb":"Chongjin","nl":"Ch'ŏngjin","pl":"Ch'ŏngjin","pt":"Chongjin","ro":"Chongjin","ru":"Чхонджин","sv":"Chongjin","tr":"Chongjin","uk":"Чхонджін","zh":"清津市"},
+"country":"KP",
+"timezone":"Asia/Pyongyang",
+"population":327000,
+"names":{"local":"Chongjin"},
+"aliases":[],
+"center":[129.71657,41.74331],
+"operators":[
+{"id":"op-1","name":"청진시 궤도전차"}
+],
+"lines":[
+{"id":"pongcheon-sakpyeong","ref":"청진시 궤도전차","names":{"en":"Pongcheon","local":"청진시 궤도전차"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"op-1","sourceIds":["osm:r14562772"]}
+],
+"stations":[
+{"id":"t-n8807715264","names":{"local":"봉천","en":"Pongchon","zh":"鳳泉"},"altNames":[],"coord":[129.689415,41.747255],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8807715264"]},
+{"id":"t-n8807715262","names":{"local":"Unnamed stop"},"altNames":[],"coord":[129.698863,41.73919],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"group":"t-n8807715262","interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8807715262"]},
+{"id":"t-n8807715260","names":{"local":"남청진","en":"South Chongjin","zh":"南清津"},"altNames":[],"coord":[129.717442,41.731485],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n8807715260","coord":[129.717493,41.731358]},{"id":"t-n8807715261","coord":[129.717391,41.731611]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8807715260","osm:n8807715261"]},
+{"id":"t-n8807715259","names":{"local":"Unnamed stop"},"altNames":[],"coord":[129.728191,41.740065],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"group":"t-n8807715258","interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8807715259"]},
+{"id":"t-n8807715256","names":{"local":"송림","en":"Songrim"},"altNames":[],"coord":[129.733437,41.749432],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n8807715256","coord":[129.733811,41.749724]},{"id":"t-n8807715257","coord":[129.733063,41.749139]}],"interchangeSec":112,"interchangeBasis":"estimated","sourceIds":["osm:n8807715256","osm:n8807715257"]},
+{"id":"t-n8807715255","names":{"local":"사봉","en":"Sabong"},"altNames":[],"coord":[129.738997,41.759145],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8807715255"]},
+{"id":"t-n8807715258","names":{"local":"Unnamed stop"},"altNames":[],"coord":[129.72786,41.74019],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"group":"t-n8807715258","interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8807715258"]},
+{"id":"t-n8807715263","names":{"local":"Unnamed stop"},"altNames":[],"coord":[129.698344,41.739735],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"group":"t-n8807715262","interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8807715263"]}
+],
+"services":[
+{"id":"pongcheon-sakpyeong.1","lineId":"pongcheon-sakpyeong","stations":"0,1,2,3,4,5","status":"open","headsign":"삭평","sourceIds":["osm:r11356338"]},
+{"id":"pongcheon-sakpyeong.2","lineId":"pongcheon-sakpyeong","stations":"5,4,6,2,7,0","status":"open","headsign":"퐁천","sourceIds":["osm:r14562771"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"pongcheon-sakpyeong":"0,1,172,1202,0;1,2,246,1868,0;2,3,202,1477,0;3,4,163,1129,0;4,5,168,1174,0;5,4,168,1174,0;4,6,163,1127,0;6,2,202,1472,0;2,7,249,1902,0;7,0,164,1133,0"
+}},
+"transfers":[
+{"from":"t-n8807715262","to":"t-n8807715263","seconds":128,"meters":74,"basis":"estimated","kind":"in-station","evidence":"inferred","wheelchair":"unknown"},
+{"from":"t-n8807715258","to":"t-n8807715259","seconds":90,"meters":31,"basis":"estimated","kind":"in-station","evidence":"inferred","wheelchair":"unknown"}
+],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"partial","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":false,"text":"4 stop(s) have no name in the source"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","8 of 8 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one.","2 walking transfer(s) are inferred from names and distance, not mapped."],"updated":"2026-12-25"}
+}

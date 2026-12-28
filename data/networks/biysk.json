@@ -1,0 +1,47 @@
+{
+"schemaVersion":2,
+"id":"biysk",
+"city":{"local":"Biysk","nl":"Biejsk","pl":"Bijsk","pt":"Bisk","ro":"Biisk","ru":"Бийск","sk":"Bijsk","sr":"Бијск","sv":"Bijsk","tr":"Biy","uk":"Бійськ","zh":"比斯克","ar":"بييسك","bg":"Бийск","cs":"Bijsk","da":"Bijsk","de":"Bijsk","el":"Μπισκ","en":"Biysk","es":"Bisk","fa":"بییسک","fi":"Bijsk","fr":"Biïsk","he":"בייסק","hu":"Bijszk","it":"Bijsk","ja":"ビイスク","kk":"Бийск","ko":"비스크","nb":"Bijsk"},
+"country":"RU",
+"timezone":"Asia/Barnaul",
+"population":215430,
+"names":{"local":"Biysk"},
+"aliases":[],
+"center":[85.1186,52.49971],
+"operators":[],
+"lines":[
+{"id":"tram-6","ref":"6","names":{"local":"Маяковского - Стадион \"Прогресс\" - Садовая - Западное кольцо"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","sourceIds":["osm:r19973950","osm:r19973951"]}
+],
+"stations":[
+{"id":"t-n11999281128","names":{"local":"Лесоперевалка"},"altNames":[],"coord":[85.064691,52.481497],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11999281128"]},
+{"id":"t-n11999281139","names":{"local":"Бийский олеумный завод"},"altNames":[],"coord":[85.073423,52.482817],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11999281139"]},
+{"id":"t-n11999281142","names":{"local":"ТЭЦ"},"altNames":[],"coord":[85.084443,52.484313],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11999281142"]},
+{"id":"t-n11999281146","names":{"local":"Бийскэнерго"},"altNames":[],"coord":[85.090753,52.485304],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11999281146"]},
+{"id":"t-n11999281150","names":{"local":"Дачная"},"altNames":[],"coord":[85.095343,52.485984],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11999281150"]},
+{"id":"t-n11999281155","names":{"local":"Горная"},"altNames":[],"coord":[85.100322,52.486721],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11999281155"]},
+{"id":"t-n6866737360","names":{"local":"Садовая"},"altNames":[],"coord":[85.133621,52.49162],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6866737360"]},
+{"id":"t-n6866737359","names":{"local":"Улица Кутузова"},"altNames":[],"coord":[85.139336,52.4925],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6866737359"]},
+{"id":"t-n3870572124","names":{"local":"Молодёжная"},"altNames":[],"coord":[85.138204,52.49794],"status":"open","opened":"1970","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3870572124"]},
+{"id":"t-n6866737358","names":{"local":"ДК БОЗ"},"altNames":[],"coord":[85.135377,52.50481],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6866737358"]},
+{"id":"t-n6866737357","names":{"local":"Социалистическая ул."},"altNames":[],"coord":[85.134331,52.507923],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6866737357"]},
+{"id":"t-n12303087400","names":{"local":"ДОК"},"altNames":[],"coord":[85.132559,52.513232],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12303087400"]},
+{"id":"t-n12303087398","names":{"local":"Индустриальная"},"altNames":[],"coord":[85.134689,52.516985],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12303087398"]},
+{"id":"t-n12303087397","names":{"local":"Стадион \"Прогресс\""},"altNames":[],"coord":[85.141341,52.517767],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12303087397"]},
+{"id":"t-n12303087395","names":{"local":"Северный"},"altNames":[],"coord":[85.145742,52.520714],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12303087395"]},
+{"id":"t-n749286305","names":{"local":"Маяковская"},"altNames":[],"coord":[85.153457,52.525284],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n749286305"]}
+],
+"services":[
+{"id":"tram-6.1","lineId":"tram-6","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15","status":"open","sourceIds":["osm:r19973950"]},
+{"id":"tram-6.2","lineId":"tram-6","stations":"@0:0:15","status":"open","sourceIds":["osm:r19973951"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"tram-6":"0,1,106,609,0;1,2,123,764,0;2,3,87,441,0;3,4,74,320,0;4,5,77,347,0;5,6,297,2334,0;6,7,83,401,0;7,8,109,641,0;8,9,126,795,0;9,10,77,353,0;10,11,105,602,0;11,12,103,585,0;12,13,89,458,0;13,14,88,453,0;14,15,122,755,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","Stops of 6 were read off the mapped track, because the route itself lists none.","16 of 16 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one.","16 station(s) have no English or romanised name in the source."],"updated":"2026-12-25"}
+}

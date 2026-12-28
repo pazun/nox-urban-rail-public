@@ -1,0 +1,38 @@
+{
+"schemaVersion":2,
+"id":"mariazell",
+"city":{"local":"Mariazell","en":"Mariazell","sv":"Mariazell","de":"Mariazell"},
+"country":"AT",
+"timezone":"Europe/Vienna",
+"population":1158,
+"names":{"local":"Mariazell"},
+"aliases":[],
+"center":[15.3023,47.78371],
+"operators":[
+{"id":"osterreichisches-strassenbahn-und-lokalbahnbetriebsmuseum-i-","name":"Österreichisches Straßenbahn- und Lokalbahnbetriebsmuseum „I.G. Museumstramway“ (MT)"}
+],
+"lines":[
+{"id":"mt","ref":"MT","names":{"local":"Museumstramway Mariazell - Erlaufsee"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"osterreichisches-strassenbahn-und-lokalbahnbetriebsmuseum-i-","heritage":true,"openingHours":"Jun-Nov Sa-So: 10:00-17:30","headwaySec":3600,"headwayBasis":"published","sourceIds":["osm:r14112553"]}
+],
+"stations":[
+{"id":"t-w343022489","names":{"local":"Promenadenweg, Grazer Bundesstraße"},"altNames":[],"coord":[15.312044,47.777698],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-w343022489","ref":"1","coord":[15.312044,47.777698],"wheelchair":"yes"}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:w343022489"]},
+{"id":"t-w1057890107","names":{"local":"Mariazell Fleschweg (zum See)"},"altNames":[],"coord":[15.308462,47.782268],"status":"open","wheelchair":"limited","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:w1057890107"]},
+{"id":"t-w1057682135","names":{"local":"Mariazell Sportplatz"},"altNames":[],"coord":[15.300588,47.785333],"status":"open","wheelchair":"limited","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-w1057682135","ref":"1","coord":[15.300588,47.785333],"wheelchair":"limited"}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:w1057682135"]},
+{"id":"t-w935115430","names":{"local":"Erlaufsee"},"altNames":[],"coord":[15.28278,47.790419],"status":"open","wheelchair":"limited","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-w935115430","ref":"1","coord":[15.28278,47.790419],"wheelchair":"limited"}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:w935115430"]},
+{"id":"t-w1057890106","names":{"local":"Mariazell Bahnhof"},"altNames":[],"coord":[15.307626,47.782814],"status":"open","wheelchair":"limited","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:w1057890106"]}
+],
+"services":[
+{"id":"mt.1","lineId":"mt","stations":"0,1,2,3,4","status":"open","headsign":"Erlaufsee","platforms":["1","","1","1",""],"sourceIds":["osm:r14112553"]},
+{"id":"mt.2","lineId":"mt","stations":"4,3,2,1,0","status":"open","sourceIds":["osm:r14112553#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"mt":"0,1,110,647,0;1,2,119,731,0;2,3,223,1667,0;3,4,295,2310,0;4,3,295,2310,0;3,2,223,1667,0;2,1,119,731,0;1,0,110,647,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

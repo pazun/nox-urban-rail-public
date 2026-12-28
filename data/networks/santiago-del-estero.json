@@ -1,0 +1,37 @@
+{
+"schemaVersion":2,
+"id":"santiago-del-estero",
+"city":{"local":"Santiago del Estero","nl":"Santiago del Estero","en":"Santiago del Estero","fr":"Santiago del Estero","de":"Santiago del Estero","pl":"Santiago del Estero","ru":"Сантьяго-дель-Эстеро","sk":"Santiago del Estero","sv":"Santiago del Estero","uk":"Сантьяго-дель-Естеро","ar":"سانتياغو ديل استيرو","bg":"Сантяго дел Естеро","cs":"Santiago del Estero","da":"Santiago del Estero","el":"Σαντίαγο δελ Εστέρο","es":"Ciudad de Santiago del Estero","fa":"سانتیاگو دل استرو","fi":"Santiago del Estero","he":"סנטיאגו דל אסטרו","hu":"Santiago del Estero","it":"Santiago del Estero","ja":"サンティアゴ・デル・エステロ","ko":"산티아고델에스테로","nb":"Santiago del Estero","pt":"Santiago del Estero","ro":"Santiago del Estero","sr":"Сантијаго дел Естеро","tr":"Santiago del Estero","zh":"圣地亚哥-德尔埃斯特罗"},
+"country":"AR",
+"timezone":"America/Argentina/Cordoba",
+"population":252192,
+"names":{"local":"Santiago del Estero"},
+"aliases":[],
+"center":[-64.25865,-27.75917],
+"operators":[
+{"id":"gobierno-de-la-provincia-de-santiago-del-estero","name":"Gobierno de la Provincia de Santiago del Estero"}
+],
+"lines":[
+{"id":"tad","ref":"TAD","names":{"local":"Tren al Desarrollo"},"mode":"light_rail","status":"open","color":"#1d5fb4","style":"solid","operatorId":"gobierno-de-la-provincia-de-santiago-del-estero","openingHours":"Mo-Fr 07:30-19:30; Sa-Su,PH 15:00-21:00","headwaySec":1800,"headwayBasis":"published","sourceIds":["osm:r13308590"]}
+],
+"stations":[
+{"id":"t-n4401897115","names":{"local":"Forum"},"altNames":[],"coord":[-64.263172,-27.779491],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4401897115"]},
+{"id":"t-n4401897114","names":{"local":"Botánico"},"altNames":[],"coord":[-64.269695,-27.767609],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4401897114"]},
+{"id":"t-n4401897116","names":{"local":"Nodo Tecnológico"},"altNames":[],"coord":[-64.261346,-27.757172],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n4401897116","coord":[-64.261289,-27.757181]},{"id":"t-n9161762512","coord":[-64.261402,-27.757163]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4401897116","osm:n9161762512"]},
+{"id":"t-n6278731551","names":{"local":"La Banda"},"altNames":[],"coord":[-64.240388,-27.732427],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6278731551"]}
+],
+"services":[
+{"id":"tad.1","lineId":"tad","stations":"0,1,2,3","status":"open","headsign":"La Banda","sourceIds":["osm:r6587619"]},
+{"id":"tad.2","lineId":"tad","stations":"3,2,1,0","status":"open","headsign":"Forum","sourceIds":["osm:r13308585"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"tad":"0,1,173,1825,0;1,2,199,2280,0;2,3,313,4337,0;3,2,313,4337,0;2,1,199,2280,0;1,0,173,1825,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","4 of 4 stations have no step-free access information."],"updated":"2026-12-25"}
+}

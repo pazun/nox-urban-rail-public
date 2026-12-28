@@ -1,0 +1,41 @@
+{
+"schemaVersion":2,
+"id":"sassari",
+"city":{"local":"Sassari","en":"Sassari"},
+"country":"IT",
+"timezone":"Europe/Rome",
+"population":91895,
+"names":{"local":"Sassari"},
+"aliases":[],
+"center":[8.55472,40.72498],
+"operators":[
+{"id":"arst","name":"ARST"}
+],
+"lines":[
+{"id":"1","ref":"1","names":{"local":"Line","fr":"ligne du tram de Sassari"},"mode":"light_rail","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"arst","sourceIds":["osm:r16274456"]}
+],
+"stations":[
+{"id":"t-n1478012012","names":{"local":"Emiciclo Garibaldi"},"altNames":[],"coord":[8.561609,40.722895],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1478012012"]},
+{"id":"t-n1478012835","names":{"local":"Piazza Marconi"},"altNames":[],"coord":[8.558116,40.720628],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1478012835"]},
+{"id":"t-n1478012032","names":{"local":"Viale Italia"},"altNames":[],"coord":[8.555142,40.717764],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1478012032"]},
+{"id":"t-n1478012047","names":{"local":"Cliniche Universitarie"},"altNames":[],"coord":[8.552957,40.719266],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1478012047","coord":[8.552977,40.719268]},{"id":"t-n1478012402","coord":[8.552937,40.719264]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1478012047","osm:n1478012402"]},
+{"id":"t-n1478013704","names":{"local":"Sant'Anna"},"altNames":[],"coord":[8.554012,40.723066],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1478013704"]},
+{"id":"t-n1478012105","names":{"local":"Porta Utzeri"},"altNames":[],"coord":[8.555048,40.72524],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1478012105"]},
+{"id":"t-n12071229574","names":{"local":"Stazione FS"},"altNames":[],"coord":[8.554801,40.72933],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12071229574","coord":[8.554819,40.729331]},{"id":"t-n1478015648","coord":[8.554783,40.729328]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12071229574","osm:n1478015648"]},
+{"id":"t-n7128866126","names":{"local":"Santa Maria di Pisa"},"altNames":[],"coord":[8.546079,40.741689],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n7128866126","coord":[8.546062,40.741675]},{"id":"t-n7128866127","coord":[8.546096,40.741704]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7128866126","osm:n7128866127"]}
+],
+"services":[
+{"id":"1.1","lineId":"1","stations":"7,6,5,4,3,2,1,0","status":"open","headsign":"Emicidio Garibaldi","sourceIds":["osm:r1809012"]},
+{"id":"1.2","lineId":"1","stations":"0,1,2,3,4,5,6,7","status":"open","headsign":"Santa Maria di Pisa","sourceIds":["osm:r2160531"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"1":"7,6,171,1775,0;6,5,102,545,0;5,4,82,263,0;4,3,95,433,0;3,2,89,353,0;2,1,93,405,0;1,0,95,434,0;0,1,95,434,0;1,2,93,405,0;2,3,89,353,0;3,4,95,433,0;4,5,82,263,0;5,6,102,545,0;6,7,171,1775,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","8 of 8 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

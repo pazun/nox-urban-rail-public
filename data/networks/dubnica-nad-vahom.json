@@ -1,0 +1,40 @@
+{
+"schemaVersion":2,
+"id":"dubnica-nad-vahom",
+"city":{"local":"Dubnica nad Váhom","es":"Dubnica nad Váhom","fa":"دوبنیتسا ناد واهم","fi":"Dubnica nad Váhom","he":"דובניקה נאד ואחום","hr":"Dubnica nad Váhom","hu":"Máriatölgyes","it":"Dubnica nad Váhom","ja":"ドゥブニカ・ナド・ヴァフォーム","ko":"두브니차나트바홈","nl":"Dubnica nad Váhom","pl":"Dubnica nad Váhom","pt":"Dubnica nad Váhom","ro":"Dubnica nad Váhom","ru":"Дубница-над-Вагом","sk":"Dubnica nad Váhom","sr":"Дубњица на Ваху","sv":"Dubnica nad Váhom","tr":"Dubnica nad Váhom","uk":"Дубниця-над-Вагом","zh":"瓦赫河畔杜布尼察","cs":"Dubnica nad Váhom","fr":"Dubnica nad Váhom","ar":"دوبنيتسا ناد فاهوم","da":"Dubnica nad Váhom","de":"Dubnica nad Váhom","en":"Dubnica nad Váhom"},
+"country":"SK",
+"timezone":"Europe/Bratislava",
+"population":21914,
+"names":{"local":"Dubnica nad Váhom"},
+"aliases":[],
+"center":[18.14225,48.92304],
+"operators":[
+{"id":"trencianska-elektricka-zeleznica-n-o","name":"Trenčianska elektrická železnica, n.o."}
+],
+"lines":[
+{"id":"trez","ref":"TREŽ","names":{"local":"Tram TREŽ"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"trencianska-elektricka-zeleznica-n-o","heritage":true,"openingHours":"May 01-Sep 01,May 01,May 08,Jul 05,Aug 29,Sep 01 Sa,Su 10:00-18:00","headwaySec":7200,"headwayBasis":"published","sourceIds":["osm:r17781075"]}
+],
+"stations":[
+{"id":"t-n11015380731","names":{"local":"Trenčianska Teplá"},"altNames":["Trenčianska Teplá - stanica","Trenčianska Teplá - ÚRT"],"coord":[18.113193,48.936943],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11015380731"]},
+{"id":"t-n7822429263","names":{"local":"Trenčianska Teplá obec"},"altNames":[],"coord":[18.117317,48.93448],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7822429263"]},
+{"id":"t-n7822429271","names":{"local":"Trenčianska Teplá zastávka"},"altNames":[],"coord":[18.128849,48.929985],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7822429271"]},
+{"id":"t-n10802591706","names":{"local":"Kaňová"},"altNames":[],"coord":[18.144538,48.9216],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10802591706"]},
+{"id":"t-n5077264724","names":{"local":"Trenčianske Teplice sídlisko"},"altNames":[],"coord":[18.157547,48.915144],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5077264724"]},
+{"id":"t-n611601418","names":{"local":"Trenčianske Teplice zastávka"},"altNames":[],"coord":[18.16397,48.912883],"status":"open","code":"TeTz","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n611601418"]},
+{"id":"t-n10767205181","names":{"local":"Trenčianske Teplice","de":"Trentschin-Teplitz"},"altNames":["Trenčianske Teplice - stanica"],"coord":[18.170347,48.910252],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10767205181"]}
+],
+"services":[
+{"id":"trez.1","lineId":"trez","stations":"0,1,2,3,4,5,6","status":"open","headsign":"Trenčianske Teplice","sourceIds":["osm:r17781073"]},
+{"id":"trez.2","lineId":"trez","stations":"6,5,4,3,2,1,0","status":"open","headsign":"Trenčianska Teplá","sourceIds":["osm:r17781074"]}
+],
+"segments":{"codes":[["estimated","osm-duration"]],"lines":{
+"trez":"0,1,122,492,0;1,2,200,1039,0;2,3,266,1487,0;3,4,228,1223,0;4,5,128,537,0;5,6,136,592,0;6,5,136,592,0;5,4,128,537,0;4,3,228,1223,0;3,2,266,1487,0;2,1,200,1039,0;1,0,122,492,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","7 of 7 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

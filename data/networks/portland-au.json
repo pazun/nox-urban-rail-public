@@ -1,0 +1,39 @@
+{
+"schemaVersion":2,
+"id":"portland-au",
+"city":{"local":"Portland","en":"Portland","nl":"Portland","ar":"بورتلاند","es":"Portland","fr":"Portland","it":"Portland","pl":"Portland","de":"Portland","nb":"Portland","pt":"Portland","da":"Portland","sv":"Portland","ru":"Портленд","fa":"پورتلند، ویکتوریا","ja":"ポートランド (ビクトリア州)","tr":"Portland, Victoria","uk":"Портланд","zh":"波特蘭"},
+"country":"AU",
+"timezone":"Australia/Melbourne",
+"population":9375,
+"names":{"local":"Portland"},
+"aliases":[],
+"center":[141.60696,-38.34679],
+"operators":[
+{"id":"portland-cable-trams","name":"Portland Cable Trams"}
+],
+"lines":[
+{"id":"portland-cable-tram","ref":"Portland Cable Tram","names":{"local":"Portland Cable Tram"},"mode":"tram","status":"open","color":"#763540","style":"solid","operatorId":"portland-cable-trams","heritage":true,"sourceIds":["osm:r7423499"]}
+],
+"stations":[
+{"id":"t-n4997772404","names":{"local":"World War II Memorial Lookout"},"altNames":[],"coord":[141.607823,-38.333812],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4997772404"]},
+{"id":"t-n1662269577","names":{"local":"Portland Bay Holiday Park"},"altNames":[],"coord":[141.606833,-38.338491],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1662269577"]},
+{"id":"t-n4997772403","names":{"local":"Maritime Discovery Centre"},"altNames":[],"coord":[141.606751,-38.346949],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4997772403"]},
+{"id":"t-n1662269685","names":{"local":"Botanical Gardens"},"altNames":[],"coord":[141.610775,-38.352904],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1662269685"]},
+{"id":"t-n4997772393","names":{"local":"Cable Tram Museum and Depot"},"altNames":[],"coord":[141.606665,-38.354792],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4997772393"]},
+{"id":"t-n1662269702","names":{"local":"Powerhouse Museum"},"altNames":[],"coord":[141.602939,-38.353769],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1662269702"]}
+],
+"services":[
+{"id":"portland-cable-tram.1","lineId":"portland-cable-tram","stations":"0,1,2,3,4,5","status":"open","sourceIds":["osm:r7423499"]},
+{"id":"portland-cable-tram.2","lineId":"portland-cable-tram","stations":"5,4,3,2,1,0","status":"open","sourceIds":["osm:r7423499#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"portland-cable-tram":"0,1,102,575,0;1,2,143,943,0;2,3,137,890,0;3,4,93,496,0;4,5,81,390,0;5,4,81,390,0;4,3,93,496,0;3,2,137,890,0;2,1,143,943,0;1,0,102,575,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","6 of 6 stations have no step-free access information."],"updated":"2026-12-25"}
+}

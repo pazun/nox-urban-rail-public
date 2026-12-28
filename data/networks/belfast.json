@@ -1,0 +1,65 @@
+{
+"schemaVersion":2,
+"id":"belfast",
+"city":{"local":"Belfast","ro":"Belfast","sk":"Belfast","cs":"Belfast","da":"Belfast","de":"Belfast","el":"Μπέλφαστ","es":"Belfast","fa":"بلفاست","fi":"Belfast","fr":"Belfast","hu":"Belfast","it":"Belfast","ja":"ベルファスト","ko":"벨파스트","nl":"Belfast","pl":"Belfast","pt":"Belfast","ru":"Белфаст","sr":"Белфаст","sv":"Belfast","tr":"Belfast","uk":"Белфаст","zh":"贝尔法斯特","hr":"Belfast","kk":"Белфаст","nb":"Belfast","en":"Belfast","he":"בלפסט","ar":"بلفاست","bg":"Белфаст"},
+"country":"GB",
+"timezone":"Europe/London",
+"population":348005,
+"names":{"local":"Belfast"},
+"aliases":[],
+"center":[-5.8228,54.68699],
+"operators":[
+{"id":"translink","name":"Translink"}
+],
+"lines":[
+{"id":"belfast-bangor","ref":"Belfast-Bangor","names":{"local":"Belfast-Bangor"},"mode":"commuter","status":"open","color":"#f2c300","style":"solid","operatorId":"translink","sourceIds":["osm:r275877"]},
+{"id":"belfast-larne","ref":"Belfast-Larne","names":{"local":"Belfast-Larne"},"mode":"commuter","status":"open","color":"#d8232a","style":"solid","operatorId":"translink","sourceIds":["osm:r275882"]}
+],
+"stations":[
+{"id":"r-n4038479296","names":{"local":"Bangor"},"altNames":[],"coord":[-5.671841,54.658651],"status":"open","code":"BR","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q2225233","sourceIds":["osm:n4038479296"]},
+{"id":"r-n4038479297","names":{"local":"Carnalea"},"altNames":[],"coord":[-5.705626,54.666069],"status":"open","code":"CA","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q3969230","sourceIds":["osm:n4038479297"]},
+{"id":"r-n4038479312","names":{"local":"Seahill"},"altNames":[],"coord":[-5.768229,54.660812],"status":"open","code":"SL","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q373039","sourceIds":["osm:n4038479312"]},
+{"id":"r-n4038479305","names":{"local":"Helen's Bay"},"altNames":[],"coord":[-5.740311,54.666193],"status":"open","code":"HB","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q3969782","sourceIds":["osm:n4038479305"]},
+{"id":"r-n4038479318","names":{"local":"Titanic Quarter"},"altNames":["Bridge End"],"coord":[-5.906497,54.601893],"status":"open","code":"BE","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q936393","sourceIds":["osm:n4038479318"]},
+{"id":"r-n4038479317","names":{"local":"Sydenham"},"altNames":[],"coord":[-5.877311,54.609315],"status":"open","code":"SY","wheelchair":"limited","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q3971066","sourceIds":["osm:n4038479317"]},
+{"id":"r-n4038479315","names":{"local":"Marino"},"altNames":[],"coord":[-5.817346,54.646966],"status":"open","code":"MO","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q3970053","sourceIds":["osm:n4038479315"]},
+{"id":"r-n4038479316","names":{"local":"Holywood"},"altNames":[],"coord":[-5.839814,54.640988],"status":"open","code":"HW","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q389962","sourceIds":["osm:n4038479316"]},
+{"id":"r-n4033059328","names":{"local":"Belfast Lanyon Place"},"altNames":[],"coord":[-5.91729,54.595151],"status":"open","code":"CL","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q2704810","sourceIds":["osm:n4033059328"]},
+{"id":"r-n4038617198","names":{"local":"City Hospital"},"altNames":[],"coord":[-5.939836,54.58864],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q3969429","sourceIds":["osm:n4038617198"]},
+{"id":"r-n4038479310","names":{"local":"Bangor West"},"altNames":[],"coord":[-5.692931,54.659554],"status":"open","code":"BW","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q3968969","sourceIds":["osm:n4038479310"]},
+{"id":"r-n10799582354","names":{"local":"Botanic"},"altNames":[],"coord":[-5.932647,54.588382],"status":"open","code":"BT","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q2911648","sourceIds":["osm:n10799582354"]},
+{"id":"r-n12248421687","names":{"local":"Belfast Grand Central"},"altNames":[],"coord":[-5.939731,54.595151],"status":"open","code":"GC","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q48817446","sourceIds":["osm:n12248421687"]},
+{"id":"r-n4038479314","names":{"local":"Cultra"},"altNames":[],"coord":[-5.804981,54.652313],"status":"open","code":"CT","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q776320","sourceIds":["osm:n4038479314"]},
+{"id":"r-n4033022869","names":{"local":"York Street"},"altNames":[],"coord":[-5.922217,54.610227],"status":"open","code":"YG","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q125704020","sourceIds":["osm:n4033022869"]},
+{"id":"r-n4060626756","names":{"local":"Whiteabbey"},"altNames":[],"coord":[-5.904521,54.672155],"status":"open","code":"WY","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q3971359","sourceIds":["osm:n4060626756"]},
+{"id":"r-n4060626758","names":{"local":"Jordanstown"},"altNames":[],"coord":[-5.895295,54.686973],"status":"open","code":"JN","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q3969841","sourceIds":["osm:n4060626758"]},
+{"id":"r-n4060626760","names":{"local":"Greenisland"},"altNames":[],"coord":[-5.87291,54.700277],"status":"open","code":"GD","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q3969756","sourceIds":["osm:n4060626760"]},
+{"id":"r-n4060626765","names":{"local":"Trooperslane"},"altNames":[],"coord":[-5.849073,54.710275],"status":"open","code":"TE","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q367361","sourceIds":["osm:n4060626765"]},
+{"id":"r-n4060626766","names":{"local":"Clipperstown"},"altNames":[],"coord":[-5.818391,54.717537],"status":"open","code":"CP","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q3969437","sourceIds":["osm:n4060626766"]},
+{"id":"r-n4060626767","names":{"local":"Carrickfergus"},"altNames":[],"coord":[-5.809591,54.717537],"status":"open","code":"CS","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q3969244","sourceIds":["osm:n4060626767"]},
+{"id":"r-n4060626914","names":{"local":"Downshire"},"altNames":[],"coord":[-5.790392,54.720997],"status":"open","code":"DP","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q924814","sourceIds":["osm:n4060626914"]},
+{"id":"r-n4060626915","names":{"local":"Whitehead"},"altNames":[],"coord":[-5.709467,54.752181],"status":"open","code":"WD","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q3971360","sourceIds":["osm:n4060626915"]},
+{"id":"r-n4060626916","names":{"local":"Magheramorne"},"altNames":[],"coord":[-5.766788,54.815367],"status":"open","code":"MM","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q3970016","sourceIds":["osm:n4060626916"]},
+{"id":"r-n4060626917","names":{"local":"Glynn"},"altNames":[],"coord":[-5.807088,54.827144],"status":"open","code":"GN","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q3969738","sourceIds":["osm:n4060626917"]},
+{"id":"r-n4060626918","names":{"local":"Larne Town"},"altNames":[],"coord":[-5.813805,54.849989],"status":"open","code":"LN","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q3969922","sourceIds":["osm:n4060626918"]},
+{"id":"r-n4060626936","names":{"local":"Larne Harbour"},"altNames":[],"coord":[-5.798655,54.847842],"status":"open","code":"LR","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q3969921","sourceIds":["osm:n4060626936"]},
+{"id":"r-n455114511","names":{"local":"Ballycarry"},"altNames":[],"coord":[-5.725707,54.777245],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n455114511","ref":"1","coord":[-5.725707,54.777245]}],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q3968956","sourceIds":["osm:n455114511"]}
+],
+"services":[
+{"id":"belfast-bangor.1","lineId":"belfast-bangor","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12,13","status":"open","sourceIds":["osm:r275877"]},
+{"id":"belfast-bangor.2","lineId":"belfast-bangor","stations":"13,12,11,10,9,8,7,6,5,4,3,2,1,0","status":"open","sourceIds":["osm:r275877#reverse"]},
+{"id":"belfast-larne.1","lineId":"belfast-larne","stations":"9,11,8,14,15,16,17,18,19,20,21,22,23,24,25,26,12,27","status":"open","headsign":"Larne","platforms":["","","","","","","","","","","","","","","","","","1"],"sourceIds":["osm:r275882"]},
+{"id":"belfast-larne.2","lineId":"belfast-larne","stations":"27,12,26,25,24,23,22,21,20,19,18,17,16,15,14,8,11,9","status":"open","sourceIds":["osm:r275882#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"belfast-bangor":"0,1,204,2750,0;1,2,288,4590,0;2,3,178,2170,0;3,4,705,13754,0;4,5,175,2103,0;5,6,348,5919,0;6,7,153,1627,0;7,8,424,7578,0;8,9,167,1924,0;9,10,1008,20427,0;10,11,986,19948,0;11,12,147,1496,0;12,13,676,13126,0;13,12,676,13126,0;12,11,147,1496,0;11,10,986,19948,0;10,9,1008,20427,0;9,8,167,1924,0;8,7,424,7578,0;7,6,153,1627,0;6,5,348,5919,0;5,4,175,2103,0;4,3,705,13754,0;3,2,178,2170,0;2,1,288,4590,0;1,0,204,2750,0",
+"belfast-larne":"9,11,100,482,0;11,8,145,1452,0;8,14,169,1960,0;14,15,401,7073,0;15,16,161,1792,0;16,17,174,2075,0;17,18,166,1900,0;18,19,182,2248,0;19,20,105,567,0;20,21,138,1299,0;21,22,391,6845,0;22,23,452,8205,0;23,24,217,3035,0;24,25,205,2756,0;25,26,128,1068,0;26,12,2068,43747,0;12,27,1521,31714,0;27,12,1521,31714,0;12,26,2068,43747,0;26,25,128,1068,0;25,24,205,2756,0;24,23,217,3035,0;23,22,452,8205,0;22,21,391,6845,0;21,20,138,1299,0;20,19,105,567,0;19,18,182,2248,0;18,17,166,1900,0;17,16,174,2075,0;16,15,161,1792,0;15,14,401,7073,0;14,8,169,1960,0;8,11,145,1452,0;11,9,100,482,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","13 of 28 stations have no step-free access information."],"updated":"2026-12-25"}
+}

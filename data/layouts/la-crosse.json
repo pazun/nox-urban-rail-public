@@ -1,0 +1,13 @@
+{
+"schemaVersion":2,
+"networkId":"la-crosse",
+"origin":"generated",
+"nodes":[
+{"id":"t-n10052403051","stations":["t-n10052403051"],"x":0,"y":56},
+{"id":"t-n10052403052","stations":["t-n10052403052"],"x":0,"y":0}
+],
+"edges":[
+{"a":"t-n10052403051","b":"t-n10052403052","lines":["shrine-shuttle"],"points":[]}
+],
+"labels":{}
+}

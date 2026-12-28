@@ -1,0 +1,48 @@
+{
+"schemaVersion":2,
+"id":"annaba",
+"city":{"local":"Annaba","he":"ענאבה","ar":"عنابة","bg":"Анаба","cs":"Annaba","da":"Annaba","de":"Annaba","fa":"عنابه","fr":"Annaba","it":"Annaba","nb":"Annaba","nl":"Annaba","pt":"Annaba","ru":"Аннаба","sr":"Анаба","sv":"Annaba","uk":"Аннаба","en":"Annaba","es":"Annaba","fi":"Annaba","pl":"Annaba","ro":"Annaba","tr":"Bune","el":"Ανάμπα","hu":"Annaba","ja":"アンナバ","kk":"Аннаба қаласы","ko":"안나바","zh":"安纳巴"},
+"country":"DZ",
+"timezone":"Africa/Algiers",
+"population":342703,
+"names":{"local":"Annaba"},
+"aliases":[],
+"center":[7.7383,36.80136],
+"operators":[
+{"id":"op-1","name":"الشركة الوطنية للنقل بالسكك الحديدية"},
+{"id":"op-2","name":"الشركة الوطنية للنقل بالسكك الحديدية"}
+],
+"lines":[
+{"id":"line-1","ref":"عنابة ↔ سيدي عمار","names":{"local":"عنابة ↔ سيدي عمار"},"mode":"commuter","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"op-1","sourceIds":["osm:r16003009"]},
+{"id":"line-2","ref":"عنابة ↔ شيحاني","names":{"local":"عنابة ↔ شيحاني"},"mode":"commuter","status":"open","color":"#d62f3a","colorAssigned":true,"style":"solid","operatorId":"op-2","sourceIds":["osm:r16006857"]}
+],
+"stations":[
+{"id":"r-n10994361739","names":{"local":"Annaba","ar":"عنابة","fr":"Annaba - Tébessa"},"altNames":[],"coord":[7.75873,36.895546],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n10994361739"]},
+{"id":"r-n10994361738","names":{"local":"Boukhadra","ar":"بوخضرة"},"altNames":[],"coord":[7.73111,36.874746],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n10994361738"]},
+{"id":"r-n10994361744","names":{"local":"Sidi Achour"},"altNames":[],"coord":[7.72482,36.870355],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n10994361744"]},
+{"id":"r-n522172964","names":{"local":"El Bouni Zi"},"altNames":[],"coord":[7.724664,36.845935],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n522172964"]},
+{"id":"r-n10994361749","names":{"local":"Université Chaiba UV 13"},"altNames":[],"coord":[7.725646,36.816964],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n10994361749"]},
+{"id":"r-n10994233208","names":{"local":"Sidi Amar","ar":"سيدي عمار"},"altNames":[],"coord":[7.713194,36.810072],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n10994233208"]},
+{"id":"r-n10996780276","names":{"local":"Chihani","ar":"شيحاني"},"altNames":[],"coord":[7.775421,36.650542],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n10996780276"]},
+{"id":"r-n10996780275","names":{"local":"Dréan","ar":"الذرعان"},"altNames":[],"coord":[7.747191,36.687841],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n10996780275"]},
+{"id":"r-n10996780272","names":{"local":"Chebaita Mokhtar","ar":"شبايطة مختار"},"altNames":[],"coord":[7.741804,36.759155],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n10996780272"]},
+{"id":"r-n1315695924","names":{"local":"El Hadjar","ar":"الحجار"},"altNames":[],"coord":[7.740439,36.802442],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n1315695924"]}
+],
+"services":[
+{"id":"line-1.1","lineId":"line-1","stations":"0,1,2,3,4,5","status":"open","headsign":"سيدي عمار","sourceIds":["osm:r8688078"]},
+{"id":"line-1.2","lineId":"line-1","stations":"5,4,3,2,1,0","status":"open","headsign":"عنابة","sourceIds":["osm:r16003005"]},
+{"id":"line-2.1","lineId":"line-2","stations":"6,7,8,9,0","status":"open","headsign":"عنابة","sourceIds":["osm:r16006851"]},
+{"id":"line-2.2","lineId":"line-2","stations":"0,9,8,7,6","status":"open","headsign":"شيحاني","sourceIds":["osm:r16006855"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"line-1":"0,1,253,3819,0;1,2,114,761,0;2,3,217,3026,0;3,4,279,4400,0;4,5,152,1606,0;5,4,152,1606,0;4,3,279,4400,0;3,2,217,3026,0;2,1,114,761,0;1,0,253,3819,0",
+"line-2":"6,7,350,5944,0;7,8,445,8049,0;8,9,300,4844,0;9,0,567,10737,0;0,9,567,10737,0;9,8,300,4844,0;8,7,445,8049,0;7,6,350,5944,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","10 of 10 stations have no step-free access information.","2 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

@@ -1,0 +1,33 @@
+{
+"schemaVersion":2,
+"id":"pittsburg",
+"city":{"local":"Pittsburg","he":"פיטסבורג","en":"Pittsburg","es":"Pittsburg","fr":"Pittsburg","nl":"Pittsburg","pt":"Pittsburg","ru":"Питсберг","bg":"Питсбърг","el":"Πίτσμπουργκ","ja":"ピッツバーグ","ko":"피츠버그","sr":"Питсбург","uk":"Піттсбург","zh":"匹兹堡","da":"Pittsburg","de":"Pittsburg","it":"Pittsburg","nb":"Pittsburg","pl":"Pittsburg","sv":"Pittsburg","tr":"Pittsburg","hu":"Pittsburg","ro":"Pittsburg","sk":"Pittsburg","cs":"Pittsburg","ar":"بيتسبورغ","fa":"پیتز برگ","hr":"Pittsburg"},
+"country":"US",
+"timezone":"America/Los_Angeles",
+"population":69424,
+"names":{"local":"Pittsburg"},
+"aliases":[],
+"center":[-121.8815,38.17741],
+"operators":[],
+"lines":[
+{"id":"rio-vista-bird-s-landing","ref":"Rio Vista - Bird's Landi","names":{"local":"Rio Vista - Bird's Landing"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","heritage":true,"sourceIds":["osm:r6805160"]}
+],
+"stations":[
+{"id":"t-w460689983","names":{"local":"Western Railway Museum - Arrival"},"altNames":[],"coord":[-121.875136,38.204232],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:w460689983"]},
+{"id":"t-n4563082874","names":{"local":"Gum Grove"},"altNames":[],"coord":[-121.887862,38.150588],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4563082874"]}
+],
+"services":[
+{"id":"rio-vista-bird-s-landing.1","lineId":"rio-vista-bird-s-landing","stations":"0,1","status":"open","sourceIds":["osm:r6805160"]},
+{"id":"rio-vista-bird-s-landing.2","lineId":"rio-vista-bird-s-landing","stations":"1,0","status":"open","sourceIds":["osm:r6805160#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"rio-vista-bird-s-landing":"0,1,720,6134,0;1,0,720,6134,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","2 of 2 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

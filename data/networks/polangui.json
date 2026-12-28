@@ -1,0 +1,38 @@
+{
+"schemaVersion":2,
+"id":"polangui",
+"city":{"local":"Polangui","en":"Polangui","ja":"ポラングイ","ko":"폴랑기"},
+"country":"PH",
+"timezone":"Asia/Manila",
+"population":89176,
+"names":{"local":"Polangui"},
+"aliases":[],
+"center":[123.38015,13.42532],
+"operators":[
+{"id":"philippine-national-railways","name":"Philippine National Railways"}
+],
+"lines":[
+{"id":"bicol-commuter","ref":"Bicol Commuter","names":{"local":"Bicol Commuter"},"mode":"commuter","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"philippine-national-railways","sourceIds":["osm:r16148783","osm:r16148784"]}
+],
+"stations":[
+{"id":"r-w291856721","names":{"local":"Ligao"},"altNames":[],"coord":[123.541119,13.24251],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:w291856721"]},
+{"id":"r-w789710124","names":{"local":"Polangui"},"altNames":[],"coord":[123.491956,13.290029],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:w789710124"]},
+{"id":"r-w789743725","names":{"local":"Iriga"},"altNames":[],"coord":[123.409563,13.419505],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:w789743725"]},
+{"id":"r-w789706167","names":{"local":"Pili"},"altNames":[],"coord":[123.272196,13.555013],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:w789706167"]},
+{"id":"r-w789743729","names":{"local":"Naga"},"altNames":[],"coord":[123.185918,13.619544],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:w789743729"]}
+],
+"services":[
+{"id":"bicol-commuter.1","lineId":"bicol-commuter","stations":"0,1,2,3,4","status":"open","headsign":"Naga","sourceIds":["osm:r16148783"]},
+{"id":"bicol-commuter.2","lineId":"bicol-commuter","stations":"4,3,2,1,0","status":"open","headsign":"Ligao","sourceIds":["osm:r16148784"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"bicol-commuter":"0,1,458,8338,0;1,2,1219,25070,0;2,3,1083,22074,0;3,4,645,12439,0;4,3,645,12439,0;3,2,1083,22074,0;2,1,1219,25070,0;1,0,458,8338,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","4 of 5 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

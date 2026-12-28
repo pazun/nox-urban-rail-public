@@ -1,0 +1,41 @@
+{
+"schemaVersion":2,
+"id":"sintra",
+"city":{"local":"Algueirão","en":"Sintra"},
+"country":"PT",
+"timezone":"Europe/Lisbon",
+"population":66250,
+"names":{"local":"Sintra"},
+"aliases":[],
+"center":[-9.4264,38.8074],
+"operators":[
+{"id":"camara-municipal-de-sintra","name":"Câmara Municipal de Sintra"}
+],
+"lines":[
+{"id":"eletrico-de-sintra","ref":"Elétrico de Sintra","names":{"local":"Elétrico de Sintra"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"camara-municipal-de-sintra","heritage":true,"sourceIds":["osm:r7749340"]}
+],
+"stations":[
+{"id":"t-n910327772","names":{"local":"Sintra"},"altNames":[],"coord":[-9.381824,38.80393],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n910327772"]},
+{"id":"t-n7688432225","names":{"local":"Monte Santos"},"altNames":[],"coord":[-9.388887,38.805331],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7688432225"]},
+{"id":"t-n1418398052","names":{"local":"Ribeira de Sintra"},"altNames":[],"coord":[-9.395116,38.802283],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1418398052"]},
+{"id":"t-n1803361974","names":{"local":"Galamares"},"altNames":[],"coord":[-9.421477,38.799958],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1803361974"]},
+{"id":"t-n1803361973","names":{"local":"Colares"},"altNames":[],"coord":[-9.442561,38.80142],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1803361973"]},
+{"id":"t-n1508684154","names":{"local":"Banzão"},"altNames":[],"coord":[-9.450039,38.805627],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1508684154"]},
+{"id":"t-n1803361976","names":{"local":"Pinhal"},"altNames":[],"coord":[-9.462698,38.814849],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1803361976"]},
+{"id":"t-n1421086173","names":{"local":"Praia das Maçãs"},"altNames":[],"coord":[-9.4686,38.825832],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1421086173"]}
+],
+"services":[
+{"id":"eletrico-de-sintra.1","lineId":"eletrico-de-sintra","stations":"0,1,2,3,4,5,6,7","status":"open","headsign":"Praia das Maçãs","sourceIds":["osm:r3058709"]},
+{"id":"eletrico-de-sintra.2","lineId":"eletrico-de-sintra","stations":"7,6,5,4,3,2,1,0","status":"open","headsign":"Sintra","sourceIds":["osm:r7749339"]}
+],
+"segments":{"codes":[["estimated","osm-duration"]],"lines":{
+"eletrico-de-sintra":"0,1,249,894,0;1,2,331,1296,0;2,3,603,2646,0;3,4,529,2276,0;4,5,242,857,0;5,6,378,1530,0;6,7,369,1487,0;7,6,369,1487,0;6,5,378,1530,0;5,4,242,857,0;4,3,529,2276,0;3,2,603,2646,0;2,1,331,1296,0;1,0,249,894,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","8 of 8 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

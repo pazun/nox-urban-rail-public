@@ -1,0 +1,35 @@
+{
+"schemaVersion":2,
+"id":"rosario",
+"city":{"local":"Rosario","en":"Rosario","es":"Rosario","pt":"Rosário","tr":"Rosario","ar":"روساريو","da":"Rosario","de":"Rosario","fi":"Rosario","fr":"Rosario","he":"רוסאריו","it":"Rosario","ko":"로사리오","nb":"Rosario","nl":"Rosario","pl":"Rosario","ro":"Rosario","ru":"Росарио","sv":"Rosario","uk":"Росаріо","cs":"Rosario","el":"Ροζάριο","hr":"Rosario","hu":"Rosario","ja":"ロサリオ","sk":"Rosario","sr":"Росарио","zh":"罗萨里奥","bg":"Росарио","fa":"روزاریو، سانتا فه","kk":"Росарио"},
+"country":"AR",
+"timezone":"America/Argentina/Cordoba",
+"population":948312,
+"names":{"local":"Rosario"},
+"aliases":[],
+"center":[-60.64589,-32.93404],
+"operators":[
+{"id":"asociacion-rosarina-amigos-del-riel","name":"Asociación Rosarina Amigos del Riel"}
+],
+"lines":[
+{"id":"th","ref":"TH","names":{"local":"Tranvía Histórico de Rosario"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"asociacion-rosarina-amigos-del-riel","heritage":true,"openingHours":"Su,PH 09:00-19:00 \"Días y horario estimado, consultar redes sociales\"","sourceIds":["osm:r17884238"]}
+],
+"stations":[
+{"id":"t-n12079276292","names":{"local":"Roca"},"altNames":[],"coord":[-60.642931,-32.935753],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12079276292"]},
+{"id":"t-n12079276297","names":{"local":"Balcarce"},"altNames":[],"coord":[-60.648856,-32.932331],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12079276297"]}
+],
+"services":[
+{"id":"th.1","lineId":"th","stations":"0,1","status":"open","sourceIds":["osm:r17884238"]},
+{"id":"th.2","lineId":"th","stations":"1,0","status":"open","sourceIds":["osm:r17884238#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"th":"0,1,113,673,0;1,0,113,673,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","2 of 2 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

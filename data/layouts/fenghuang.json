@@ -1,0 +1,17 @@
+{
+"schemaVersion":2,
+"networkId":"fenghuang",
+"origin":"generated",
+"nodes":[
+{"id":"r-n13020167937","stations":["r-n13020167937"],"x":0,"y":0},
+{"id":"r-n13020167939","stations":["r-n13020167939"],"x":37.3,"y":37.3},
+{"id":"r-n13020167941","stations":["r-n13020167941"],"x":74.7,"y":74.7},
+{"id":"r-n13020167943","stations":["r-n13020167943"],"x":112,"y":112}
+],
+"edges":[
+{"a":"r-n13020167937","b":"r-n13020167939","lines":["fenghuang-maglev-sightseeing-express"],"points":[]},
+{"a":"r-n13020167939","b":"r-n13020167941","lines":["fenghuang-maglev-sightseeing-express"],"points":[]},
+{"a":"r-n13020167941","b":"r-n13020167943","lines":["fenghuang-maglev-sightseeing-express"],"points":[]}
+],
+"labels":{}
+}

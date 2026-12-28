@@ -1,0 +1,17 @@
+{
+"schemaVersion":2,
+"networkId":"cosenza",
+"origin":"generated",
+"nodes":[
+{"id":"t-n1746641676","stations":["t-n1746641676"],"x":0,"y":168},
+{"id":"t-n1279759981","stations":["t-n1279759981"],"x":0,"y":112},
+{"id":"t-n1279764779","stations":["t-n1279764779"],"x":0,"y":56},
+{"id":"t-n1279764780","stations":["t-n1279764780"],"x":0,"y":0}
+],
+"edges":[
+{"a":"t-n1279759981","b":"t-n1746641676","lines":["fc","servizio-ferroviario-suburbano"],"points":[]},
+{"a":"t-n1279759981","b":"t-n1279764779","lines":["fc","servizio-ferroviario-suburbano"],"points":[]},
+{"a":"t-n1279764779","b":"t-n1279764780","lines":["fc","servizio-ferroviario-suburbano"],"points":[]}
+],
+"labels":{}
+}

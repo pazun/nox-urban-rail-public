@@ -1,0 +1,34 @@
+{
+"schemaVersion":2,
+"id":"akhali-atoni",
+"city":{"local":"Stantsiya Novyy Afon","ru":"Новый Афон","cs":"Nový Athos","de":"Achali Atoni","el":"Νέος Άθως","en":"Akhali Atoni","es":"Novi Afon","fa":"نیو آتوس","fi":"Novyi Afon","fr":"Nouvel Athos","he":"אתוס החדשה","hr":"Novi Atos","it":"Nuovo Athos","ja":"ノヴィ・アフォン","ko":"노비 아폰","nl":"Nieuw Athos","pl":"Nowy Aton","pt":"Nova Athos","ro":"Athosul Nou","sk":"Achali Atoni","sr":"Нови Атос","sv":"Afon Tjyts","tr":"New Athos","uk":"Ахалі-Атоні","zh":"新阿豐"},
+"country":"GE",
+"timezone":"Asia/Tbilisi",
+"population":26636,
+"names":{"local":"Akhali Atoni"},
+"aliases":[],
+"center":[40.8125,43.09692],
+"operators":[],
+"lines":[
+{"id":"new-athos-cave-railway","ref":"Афон Ҿыц аҳаԥытә метро","names":{"en":"New Athos Cave Railway","local":"Афон Ҿыц аҳаԥытә метро","ru":"Новоафонская пещерная железная дорога","de":"Metro Nowy Afon"},"mode":"metro","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","sourceIds":["osm:r16248679"]}
+],
+"stations":[
+{"id":"r-n11148782076","names":{"local":"Входные ворота","en":"Entrance gate"},"altNames":[],"coord":[40.810019,43.090878],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n11148782076"]},
+{"id":"r-n11148782077","names":{"local":"Аԥсны","en":"Hall Abkhazia","ru":"Зал Абхазия"},"altNames":[],"coord":[40.814301,43.101506],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n11148782077"]},
+{"id":"r-n11148782078","names":{"local":"Анаҟәапиа","en":"Anacopia Hall","ru":"Зал Анакопия"},"altNames":[],"coord":[40.813168,43.098374],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n11148782078"]}
+],
+"services":[
+{"id":"new-athos-cave-railway.1","lineId":"new-athos-cave-railway","stations":"0,1,2","status":"open","sourceIds":["osm:r16248679"]},
+{"id":"new-athos-cave-railway.2","lineId":"new-athos-cave-railway","stations":"2,1,0","status":"open","sourceIds":["osm:r16248679#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"new-athos-cave-railway":"0,1,123,1245,0;1,2,73,361,0;2,1,73,361,0;1,0,123,1245,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","3 of 3 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

@@ -1,0 +1,52 @@
+{
+"schemaVersion":2,
+"id":"split",
+"city":{"local":"Split","en":"Split"},
+"country":"HR",
+"timezone":"Europe/Zagreb",
+"population":149830,
+"names":{"local":"Split"},
+"aliases":[],
+"center":[16.31116,43.58187],
+"operators":[
+{"id":"hzpp","name":"HŽPP"}
+],
+"lines":[
+{"id":"55","ref":"55","names":{"local":"Vlak 55"},"mode":"commuter","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"hzpp","sourceIds":["osm:r17234032"]}
+],
+"stations":[
+{"id":"r-n278682139","names":{"local":"Split"},"altNames":[],"coord":[16.443024,43.504808],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n278682139","coord":[16.443096,43.50483]},{"id":"r-n6175287172","coord":[16.442952,43.504786]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n278682139","osm:n6175287172"]},
+{"id":"r-n1407584334","names":{"local":"Split Predgrađe"},"altNames":[],"coord":[16.4556,43.522082],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n1407584334","coord":[16.455754,43.52205]},{"id":"r-n5132947550","coord":[16.455447,43.522115]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n1407584334","osm:n5132947550"]},
+{"id":"r-n11162962272","names":{"local":"Dujmovača"},"altNames":[],"coord":[16.484059,43.527938],"status":"open","opened":"2024-02-05","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q125858843","sourceIds":["osm:n11162962272"]},
+{"id":"r-n1115889192","names":{"local":"Solin"},"altNames":[],"coord":[16.471023,43.537149],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n1115889192"]},
+{"id":"r-n1115889270","names":{"local":"Kaštel Sućurac"},"altNames":[],"coord":[16.430305,43.548935],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n1115889270"]},
+{"id":"r-n278677595","names":{"local":"Kaštel Gomilica"},"altNames":[],"coord":[16.40013,43.553505],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q116008860","sourceIds":["osm:n278677595"]},
+{"id":"r-n3671459717","names":{"local":"Kaštel Kambelovac"},"altNames":[],"coord":[16.385586,43.555503],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q116008861","sourceIds":["osm:n3671459717"]},
+{"id":"r-n278679155","names":{"local":"Kaštel Stari"},"altNames":[],"coord":[16.345146,43.567342],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n278679155"]},
+{"id":"r-n278679231","names":{"local":"Sadine"},"altNames":[],"coord":[16.298691,43.563462],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q116009008","sourceIds":["osm:n278679231"]},
+{"id":"r-n578116114","names":{"local":"Labin Dalmatinski"},"altNames":[],"coord":[16.233124,43.583799],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n578116114"]},
+{"id":"r-n4841749358","names":{"local":"Prgomet"},"altNames":[],"coord":[16.226161,43.61028],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q116008988","sourceIds":["osm:n4841749358"]},
+{"id":"r-n319824993","names":{"local":"Preslo"},"altNames":[],"coord":[16.214067,43.629503],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q116008987","sourceIds":["osm:n319824993"]},
+{"id":"r-n319825048","names":{"local":"Bakovići"},"altNames":[],"coord":[16.188628,43.641576],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q116008712","sourceIds":["osm:n319825048"]},
+{"id":"r-n2523192383","names":{"local":"Primorski Dolac"},"altNames":[],"coord":[16.158863,43.636679],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n2523192383"]},
+{"id":"r-n1871134671","names":{"local":"Donji Dolac"},"altNames":[],"coord":[16.126405,43.651815],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q116008773","sourceIds":["osm:n1871134671"]},
+{"id":"r-n309283462","names":{"local":"Perković"},"altNames":[],"coord":[16.117795,43.675599],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n309283462"]}
+],
+"services":[
+{"id":"55.1","lineId":"55","stations":"0,1,2,3,4,5,6,7","status":"open","headsign":"Kaštel Stari","sourceIds":["osm:r9171889"]},
+{"id":"55.2","lineId":"55","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15","status":"open","headsign":"Perković","sourceIds":["osm:r11483755"]},
+{"id":"55.3","lineId":"55","stations":"15,14,13,12,11,10,9,8,7,6,5,4,2,1,0","status":"open","headsign":"Split","sourceIds":["osm:r11483756"]},
+{"id":"55.4","lineId":"55","stations":"@1:1:16","status":"open","headsign":"Perković","sourceIds":["osm:r11483757"]},
+{"id":"55.5","lineId":"55","stations":"7,6,5,4,3,2,1,0","status":"open","headsign":"Split","sourceIds":["osm:r17238451"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"55":"0,1,211,2897,0;1,2,192,2477,0;2,3,163,1837,0;3,4,247,3693,0;4,5,194,2516,0;5,6,134,1202,0;6,7,244,3619,0;7,8,272,4231,0;8,9,414,7355,0;9,10,222,3146,0;10,11,199,2627,0;11,12,222,3146,0;12,13,212,2908,0;13,14,230,3307,0;14,15,259,3953,0;15,14,259,3953,0;14,13,230,3307,0;13,12,212,2908,0;12,11,222,3146,0;11,10,199,2627,0;10,9,222,3146,0;9,8,414,7355,0;8,7,272,4231,0;7,6,244,3619,0;6,5,134,1202,0;5,4,194,2516,0;4,2,331,5530,0;2,1,192,2477,0;1,0,211,2897,0;4,3,247,3693,0;3,2,163,1837,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","1 route variant(s) were put in order from their track because the source lists stops out of order.","16 of 16 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

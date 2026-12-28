@@ -1,0 +1,34 @@
+{
+"schemaVersion":2,
+"id":"alfreton",
+"city":{"local":"Alfreton","en":"Alfreton","fr":"Alfreton","de":"Alfreton","es":"Alfreton","fa":"آلفرتون","it":"Alfreton","ja":"アルフレトン","ko":"앨프턴","nb":"Alfreton","nl":"Alfreton","pl":"Alfreton","pt":"Alfreton","ro":"Alfreton","ru":"Алфетон","sv":"Alfreton","tr":"Alfreton","zh":"埃爾弗萊頓"},
+"country":"GB",
+"timezone":"Europe/London",
+"population":22550,
+"names":{"local":"Alfreton"},
+"aliases":[],
+"center":[-1.48915,53.09443],
+"operators":[],
+"lines":[
+{"id":"crich-tramway","ref":"Crich Tramway","names":{"local":"Crich Tramway"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","loop":true,"sourceIds":["osm:r13986644"]}
+],
+"stations":[
+{"id":"t-n1257414226","names":{"local":"Crich Town End"},"altNames":[],"coord":[-1.485783,53.089539],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1257414226"]},
+{"id":"t-n1257414289","names":{"local":"Victoria Park"},"altNames":[],"coord":[-1.487343,53.092447],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1257414289","coord":[-1.487318,53.092453]},{"id":"t-n248126660","coord":[-1.487368,53.092442]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1257414289","osm:n248126660"]},
+{"id":"t-n1257414203","names":{"local":"Wakebridge"},"altNames":[],"coord":[-1.492294,53.09573],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1257414203","coord":[-1.492259,53.095725]},{"id":"t-n248126662","coord":[-1.492328,53.095735]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1257414203","osm:n248126662"]},
+{"id":"t-n248126749","names":{"local":"Glory Mine"},"altNames":[],"coord":[-1.491175,53.100003],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n248126749","coord":[-1.491177,53.100009]},{"id":"t-n3159282560","coord":[-1.491173,53.099996]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n248126749","osm:n3159282560"]}
+],
+"services":[
+{"id":"crich-tramway.1","lineId":"crich-tramway","stations":"0,1,2,3,2,1,0","status":"open","sourceIds":["osm:r13986644"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"crich-tramway":"0,1,76,340,0;1,2,93,499,0;2,3,94,500,0;3,2,94,500,0;2,1,93,499,0;1,0,76,340,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","4 of 4 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

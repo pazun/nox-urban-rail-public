@@ -1,0 +1,42 @@
+{
+"schemaVersion":2,
+"id":"lund",
+"city":{"local":"Lund","da":"Lund","sv":"Lund","en":"Lund","nb":"Lund","nl":"Lund","de":"Lund","fi":"Lund","fr":"Lund","zh":"隆德","ro":"Lund","ru":"Лунд","ar":"لوند","bg":"Лунд","cs":"Lund","el":"Λουντ","es":"Lund","fa":"لوند","he":"לונד","hr":"Lund","hu":"Lund","it":"Lund","ja":"ルンド","kk":"Лунд","ko":"룬드","pl":"Lund","pt":"Lund","sk":"Lund","sr":"Лунд","tr":"Lund","uk":"Лунд"},
+"country":"SE",
+"timezone":"Europe/Stockholm",
+"population":87244,
+"names":{"local":"Lund"},
+"aliases":[],
+"center":[13.21994,55.71766],
+"operators":[
+{"id":"vy-buss-ab-lund","name":"Vy Buss AB Lund"}
+],
+"lines":[
+{"id":"tram-1","ref":"1","names":{"local":"Spårväg 1"},"mode":"tram","status":"open","color":"#509e2f","style":"solid","operatorId":"vy-buss-ab-lund","sourceIds":["osm:r14264835"]}
+],
+"stations":[
+{"id":"t-n6791417578","names":{"local":"Lund C"},"altNames":[],"coord":[13.188526,55.70729],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n6791417578","ref":"B","coord":[13.18874,55.707367]},{"id":"t-n6791417579","ref":"A","coord":[13.188311,55.707212]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6791417578","osm:n6791417579"]},
+{"id":"t-n3503809605","names":{"local":"Lund Universitetssjukhuset"},"altNames":[],"coord":[13.197146,55.713194],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3503809605","ref":"A","coord":[13.197299,55.713263]},{"id":"t-n3503809606","ref":"B","coord":[13.196994,55.713125]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3503809605","osm:n3503809606"]},
+{"id":"t-n3503809599","names":{"local":"Lund LTH"},"altNames":[],"coord":[13.207478,55.712612],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3503809599","ref":"A","coord":[13.207555,55.712575]},{"id":"t-n3503809600","ref":"B","coord":[13.207401,55.712649]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3503809599","osm:n3503809600"]},
+{"id":"t-n3503809597","names":{"local":"Lund Ideontorget"},"altNames":[],"coord":[13.214333,55.715565],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3503809597","coord":[13.214585,55.715561]},{"id":"t-n3503809598","coord":[13.214081,55.71557]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3503809597","osm:n3503809598"]},
+{"id":"t-n3503809151","names":{"local":"Lund Telefonplan"},"altNames":[],"coord":[13.225299,55.71568],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3503809151","ref":"A","coord":[13.225544,55.715673]},{"id":"t-n3503809596","ref":"B","coord":[13.225053,55.715687]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3503809151","osm:n3503809596"]},
+{"id":"t-n3503809191","names":{"local":"Lund Solbjer"},"altNames":[],"coord":[13.233551,55.718],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3503809191","ref":"C","coord":[13.233687,55.718084]},{"id":"t-n3503809604","ref":"D","coord":[13.233415,55.717916]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3503809191","osm:n3503809604"]},
+{"id":"t-n3432119336","names":{"local":"Lund Brunnshögstorget"},"altNames":[],"coord":[13.233383,55.720863],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3432119336","coord":[13.233382,55.720791]},{"id":"t-n3432119339","coord":[13.233383,55.720935]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3432119336","osm:n3432119339"]},
+{"id":"t-n3503809601","names":{"local":"Lund MAX IV"},"altNames":[],"coord":[13.236227,55.724926],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3503809601","coord":[13.236308,55.724962]},{"id":"t-n3503809602","coord":[13.236145,55.72489]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3503809601","osm:n3503809602"]},
+{"id":"t-n3432120359","names":{"local":"Lund ESS / Science Village"},"altNames":[],"coord":[13.243517,55.730789],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3432120359","coord":[13.243647,55.73082]},{"id":"t-n3432120360","coord":[13.243388,55.730758]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3432120359","osm:n3432120360"]}
+],
+"services":[
+{"id":"tram-1.1","lineId":"tram-1","stations":"0,1,2,3,4,5,6,7,8","status":"open","headsign":"ESS","platforms":["B","A","A","","A","C","","",""],"sourceIds":["osm:r12021098"]},
+{"id":"tram-1.2","lineId":"tram-1","stations":"8,7,6,5,4,3,2,1,0","status":"open","headsign":"Lund C","platforms":["","","","D","B","","B","B","A"],"sourceIds":["osm:r12021099"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"tram-1":"0,1,137,890,0;1,2,116,698,0;2,3,106,614,0;3,4,114,688,0;4,5,106,608,0;5,6,75,332,0;6,7,95,515,0;7,8,131,835,0;8,7,131,835,0;7,6,95,515,0;6,5,75,332,0;5,4,106,608,0;4,3,114,688,0;3,2,106,614,0;2,1,116,698,0;1,0,137,890,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","9 of 9 stations have no step-free access information."],"updated":"2026-12-25"}
+}

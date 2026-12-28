@@ -1,0 +1,48 @@
+{
+"schemaVersion":2,
+"id":"ouargla",
+"city":{"local":"Ouargla","de":"Ouargla","fr":"Ouargla","it":"Ouargla","nb":"Ouargla","nl":"Ouargla","pt":"Ouargla","ru":"Уаргла","sv":"Ouargla","uk":"Уаргла","cs":"Ouargla","da":"Ouargla","en":"Ouargla","fi":"Ouargla","ro":"Ouargla","tr":"Ouargla","ar":"ورقلة","el":"Ουάργκλα","es":"Uargla","fa":"ورقله، الجزایر","ja":"ワルグラ","kk":"Уаргла қаласы","ko":"와르글라","pl":"Warkala","zh":"瓦尔格拉"},
+"country":"DZ",
+"timezone":"Africa/Algiers",
+"population":169928,
+"names":{"local":"Ouargla"},
+"aliases":[],
+"center":[5.29863,31.94711],
+"operators":[],
+"lines":[
+{"id":"ouargla-tram","ref":"Ouargla tram","names":{"local":"Tramway d'Ouargla","en":"Ouargla Tramway","fr":"tramway d'Ouargla"},"mode":"tram","status":"open","color":"#1d5fb4","style":"solid","openingHours":"Mo-Su 05:30-22:00","sourceIds":["osm:r13159622"]}
+],
+"stations":[
+{"id":"t-n5190429100","names":{"local":"سيد روحو","fr":"Sid Rouhou"},"altNames":[],"coord":[5.331198,31.954965],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5190429100","coord":[5.331204,31.954934]},{"id":"t-n8907462424","coord":[5.331193,31.954995]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5190429100","osm:n8907462424"]},
+{"id":"t-n5189495426","names":{"local":"الكولونيل صديقي العربي","fr":"Colonel Seddiki Larbi"},"altNames":[],"coord":[5.332839,31.952194],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5189495426","coord":[5.332814,31.952198]},{"id":"t-n8907462427","coord":[5.332864,31.952191]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5189495426","osm:n8907462427"]},
+{"id":"t-n5189495434","names":{"local":"بن عباس حمادي","fr":"Ben Abbas Hammadi"},"altNames":[],"coord":[5.329066,31.949565],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5189495434","coord":[5.329104,31.949619]},{"id":"t-n8907462428","coord":[5.329028,31.94951]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5189495434","osm:n8907462428"]},
+{"id":"t-n5501907134","names":{"local":"زوبيدي عبد القادر","fr":"Zoubidi Abdelkader"},"altNames":[],"coord":[5.3255,31.947078],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5501907134","coord":[5.325487,31.947092]},{"id":"t-n8907462429","coord":[5.325513,31.947064]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5501907134","osm:n8907462429"]},
+{"id":"t-n5189495446","names":{"local":"حساني الطيب","fr":"Hassani Taib"},"altNames":[],"coord":[5.322684,31.945089],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5189495446","coord":[5.322667,31.945098]},{"id":"t-n8907462430","coord":[5.322701,31.94508]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5189495446","osm:n8907462430"]},
+{"id":"t-n5189495455","names":{"local":"المخادمة","fr":"Mekhadma"},"altNames":[],"coord":[5.317648,31.943213],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5189495455","coord":[5.317642,31.943231]},{"id":"t-n8907462431","coord":[5.317654,31.943195]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5189495455","osm:n8907462431"]},
+{"id":"t-n5501907132","names":{"local":"الشطي الوكال","fr":"el Chatti el Wakal"},"altNames":[],"coord":[5.312772,31.941917],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5501907132","coord":[5.312748,31.94193]},{"id":"t-n8907462433","coord":[5.312795,31.941904]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5501907132","osm:n8907462433"]},
+{"id":"t-n5501907131","names":{"local":"الشيخ بن عطية جلول","fr":"Cheikh ben Attia Djelloul"},"altNames":[],"coord":[5.307675,31.941876],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5501907131","coord":[5.307676,31.941896]},{"id":"t-n8906957143","coord":[5.307673,31.941857]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5501907131","osm:n8906957143"]},
+{"id":"t-n5501907130","names":{"local":"العلامة محمد بن حاج عيسى","fr":"Mohamed ben Hadj Aissa"},"altNames":[],"coord":[5.299727,31.942539],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5501907130","coord":[5.299732,31.942559]},{"id":"t-n8906957132","coord":[5.299722,31.942519]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5501907130","osm:n8906957132"]},
+{"id":"t-n5189495493","names":{"local":"تمام أحمد","fr":"Tamam Ahmed"},"altNames":[],"coord":[5.291053,31.944125],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5189495493","coord":[5.291055,31.944144]},{"id":"t-n8906957121","coord":[5.29105,31.944105]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5189495493","osm:n8906957121"]},
+{"id":"t-n5501907128","names":{"local":"القطب الجامعي الجديد","fr":"Le nouveau pôle universitaire"},"altNames":[],"coord":[5.284785,31.940717],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5501907128","coord":[5.284767,31.94072]},{"id":"t-n8906957088","coord":[5.284804,31.940713]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5501907128","osm:n8906957088"]},
+{"id":"t-n5501907127","names":{"local":"المحطة متعددة الخدمات","fr":"Station multimodale"},"altNames":[],"coord":[5.281837,31.93781],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5501907127","coord":[5.281844,31.937824]},{"id":"t-n8906956976","coord":[5.28183,31.937796]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5501907127","osm:n8906956976"]},
+{"id":"t-n5501907014","names":{"local":"27 فيفري 1962","fr":"27 février 1962"},"altNames":[],"coord":[5.274884,31.940086],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5501907014","coord":[5.274862,31.940115]},{"id":"t-n8906956982","coord":[5.274907,31.940058]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5501907014","osm:n8906956982"]},
+{"id":"t-n5201114708","names":{"local":"صفراني عبد القادر","fr":"Safrani Abdelkader"},"altNames":[],"coord":[5.264971,31.948424],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5201114708","coord":[5.264984,31.948468]},{"id":"t-n8906957019","coord":[5.264958,31.94838]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5201114708","osm:n8906957019"]},
+{"id":"t-n5201117522","names":{"local":"خليل عبد القادر","fr":"Khalil Abdelkader"},"altNames":[],"coord":[5.266013,31.952743],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5201117522","coord":[5.266033,31.952737]},{"id":"t-n8906957027","coord":[5.265992,31.952749]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5201117522","osm:n8906957027"]},
+{"id":"t-n5501907013","names":{"local":"شنين قدور","fr":"Chenine Kadour"},"altNames":[],"coord":[5.267024,31.959303],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5501907013"]},
+{"id":"t-n8906957053","names":{"local":"محطة شنين قدور","en":"Chenine Kaddour","ar":"شنين قدور","fr":"Chenine Kadour Station"},"altNames":[],"coord":[5.266988,31.959282],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8906957053"]}
+],
+"services":[
+{"id":"ouargla-tram.1","lineId":"ouargla-tram","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15","status":"open","sourceIds":["osm:r8146281"]},
+{"id":"ouargla-tram.2","lineId":"ouargla-tram","stations":"16,14,13,12,11,10,9,8,7,6,5,4,3,2,1,0","status":"open","sourceIds":["osm:r13159621"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"ouargla-tram":"0,1,82,399,0;1,2,89,461,0;2,3,86,436,0;3,4,76,346,0;4,5,96,523,0;5,6,92,483,0;6,7,92,482,0;7,8,122,756,0;8,9,131,839,0;9,10,133,856,0;10,11,95,515,0;11,12,116,704,0;12,13,198,1438,0;13,14,93,495,0;14,15,124,771,0;16,14,124,771,0;14,13,93,495,0;13,12,198,1438,0;12,11,116,704,0;11,10,95,515,0;10,9,133,856,0;9,8,131,839,0;8,7,122,756,0;7,6,92,482,0;6,5,92,483,0;5,4,96,523,0;4,3,76,346,0;3,2,86,436,0;2,1,89,461,0;1,0,82,399,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","17 of 17 stations have no step-free access information.","16 station(s) have no English or romanised name in the source."],"updated":"2026-12-25"}
+}

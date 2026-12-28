@@ -1,0 +1,45 @@
+{
+"schemaVersion":2,
+"id":"astoria",
+"city":{"local":"Astoria","en":"Astoria","it":"Astoria","sv":"Astoria","nl":"Astoria","ar":"أستوريا","ja":"アストリア","ru":"Астория","de":"Astoria","nb":"Astoria","bg":"Астория","cs":"Astoria","da":"Astoria","el":"Αστόρια","es":"Astoria","fa":"آستوریا","fr":"Astoria","he":"אסטוריה","hu":"Astoria","pl":"Astoria","pt":"Astoria","sk":"Astoria","tr":"Astoria","uk":"Асторія","fi":"Astoria","kk":"Асториа","ko":"아스토리아","sr":"Astoria","zh":"阿斯托利亞","ro":"Astoria"},
+"country":"US",
+"timezone":"America/Los_Angeles",
+"population":9626,
+"names":{"local":"Astoria"},
+"aliases":[],
+"center":[-123.82741,46.19112],
+"operators":[
+{"id":"astoria-riverfront-trolley-association","name":"Astoria Riverfront Trolley Association"}
+],
+"lines":[
+{"id":"astoria-riverfront-trolley","ref":"Astoria Riverfront Troll","names":{"local":"Astoria Riverfront Trolley"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"astoria-riverfront-trolley-association","sourceIds":["osm:r6183627"]}
+],
+"stations":[
+{"id":"t-n6133494758","names":{"local":"Astoria Basin Street"},"altNames":[],"coord":[-123.853418,46.188333],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6133494758"]},
+{"id":"t-n37739709","names":{"local":"Bay Street"},"altNames":[],"coord":[-123.849452,46.190134],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n37739709"]},
+{"id":"t-n2570851980","names":{"local":"3rd Street"},"altNames":[],"coord":[-123.839762,46.191231],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n2570851980"]},
+{"id":"t-n4112545357","names":{"local":"6th Street"},"altNames":[],"coord":[-123.836127,46.191171],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4112545357"]},
+{"id":"t-n4106243224","names":{"local":"14th Street"},"altNames":[],"coord":[-123.828455,46.189747],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4106243224"]},
+{"id":"t-n37739799","names":{"local":"17th Street"},"altNames":[],"coord":[-123.824279,46.189579],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n37739799"]},
+{"id":"t-n37840806","names":{"local":"20th Street"},"altNames":[],"coord":[-123.819834,46.190165],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n37840806"]},
+{"id":"t-n3265513309","names":{"local":"33rd Street"},"altNames":[],"coord":[-123.80841,46.192909],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3265513309"]},
+{"id":"t-n37739866","names":{"local":"35th Street"},"altNames":[],"coord":[-123.80506,46.193742],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n37739866"]},
+{"id":"t-n37739877","names":{"local":"39th Street"},"altNames":[],"coord":[-123.798833,46.195112],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n37739877"]},
+{"id":"t-n11111089384","names":{"local":"11th Street"},"altNames":[],"coord":[-123.831711,46.190434],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11111089384"]},
+{"id":"t-n8166005599","names":{"local":"9th Street"},"altNames":[],"coord":[-123.833574,46.190873],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8166005599"]}
+],
+"services":[
+{"id":"astoria-riverfront-trolley.1","lineId":"astoria-riverfront-trolley","stations":"0,1,2,3,4,5,6,7,8,9,10,11","status":"open","sourceIds":["osm:r6183627"]},
+{"id":"astoria-riverfront-trolley.2","lineId":"astoria-riverfront-trolley","stations":"11,10,9,8,7,6,5,4,3,2,1,0","status":"open","sourceIds":["osm:r6183627#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"astoria-riverfront-trolley":"0,1,79,365,0;1,2,125,781,0;2,3,69,280,0;3,4,106,614,0;4,5,74,325,0;5,6,77,350,0;6,7,141,931,0;7,8,68,274,0;8,9,94,503,0;9,10,332,2645,0;10,11,55,151,0;11,10,55,151,0;10,9,332,2645,0;9,8,94,503,0;8,7,68,274,0;7,6,141,931,0;6,5,77,350,0;5,4,74,325,0;4,3,106,614,0;3,2,69,280,0;2,1,125,781,0;1,0,79,365,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","12 of 12 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

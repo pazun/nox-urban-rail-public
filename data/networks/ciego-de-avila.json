@@ -1,0 +1,59 @@
+{
+"schemaVersion":2,
+"id":"ciego-de-avila",
+"city":{"local":"Ciego de Ávila","en":"Ciego de Ávila"},
+"country":"CU",
+"timezone":"America/Havana",
+"population":142027,
+"names":{"local":"Ciego de Ávila"},
+"aliases":[],
+"center":[-78.74524,21.89775],
+"operators":[
+{"id":"ferrocarriles-de-cuba-fc","name":"Ferrocarriles de Cuba (FC)"}
+],
+"lines":[
+{"id":"jm","ref":"JM","names":{"local":"Tren Jucaro - Moron"},"mode":"commuter","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"ferrocarriles-de-cuba-fc","sourceIds":["osm:r6520975"]}
+],
+"stations":[
+{"id":"r-n7099194149","names":{"local":"Morón"},"altNames":[],"coord":[-78.626858,22.10409],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n7099194149"]},
+{"id":"r-n4259747393","names":{"local":"Acopio"},"altNames":[],"coord":[-78.636412,22.098999],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4259747393"]},
+{"id":"r-n7099212249","names":{"local":"Tuero"},"altNames":[],"coord":[-78.645273,22.089004],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n7099212249"]},
+{"id":"r-n4259748289","names":{"local":"El Mijial"},"altNames":[],"coord":[-78.679204,22.049603],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4259748289"]},
+{"id":"r-n4297091689","names":{"local":"La Juanita"},"altNames":[],"coord":[-78.694972,22.029034],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4297091689"]},
+{"id":"r-n4259737692","names":{"local":"PINA"},"altNames":[],"coord":[-78.705397,22.014197],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4259737692"]},
+{"id":"r-n4259737691","names":{"local":"El Manguito"},"altNames":[],"coord":[-78.717841,21.992483],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4259737691"]},
+{"id":"r-n4259746789","names":{"local":"Fontanal"},"altNames":[],"coord":[-78.731456,21.974869],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4259746789"]},
+{"id":"r-n4259737690","names":{"local":"Limpiones"},"altNames":[],"coord":[-78.737141,21.967435],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4259737690"]},
+{"id":"r-n4259747395","names":{"local":"Ceballos"},"altNames":[],"coord":[-78.74226,21.952056],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4259747395"]},
+{"id":"r-n4259746689","names":{"local":"Guillet"},"altNames":[],"coord":[-78.745443,21.929701],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4259746689"]},
+{"id":"r-n4259739694","names":{"local":"Ruspoli"},"altNames":[],"coord":[-78.751067,21.920807],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4259739694"]},
+{"id":"r-n7099212250","names":{"local":"Santo Tomás"},"altNames":[],"coord":[-78.756978,21.9091],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n7099212250"]},
+{"id":"r-n4232405623","names":{"local":"Grego"},"altNames":[],"coord":[-78.762941,21.88306],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4232405623"]},
+{"id":"r-n4232412810","names":{"local":"Ortiz"},"altNames":[],"coord":[-78.757969,21.857805],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4232412810"]},
+{"id":"r-n4232415994","names":{"local":"La Guajira"},"altNames":[],"coord":[-78.757313,21.850656],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4232415994"]},
+{"id":"r-n4232438296","names":{"local":"Pista Negra"},"altNames":[],"coord":[-78.764837,21.844475],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4232438296"]},
+{"id":"r-n7099215793","names":{"local":"Ciego de Ávila"},"altNames":[],"coord":[-78.766949,21.839349],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n7099215793"]},
+{"id":"r-n4259747391","names":{"local":"Maidique"},"altNames":[],"coord":[-78.769937,21.832061],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4259747391"]},
+{"id":"r-n4259745690","names":{"local":"La Piñera"},"altNames":[],"coord":[-78.778229,21.810376],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4259745690"]},
+{"id":"r-n4259736791","names":{"local":"Plan Piña"},"altNames":[],"coord":[-78.782053,21.800019],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4259736791"]},
+{"id":"r-n4259747390","names":{"local":"Carolina"},"altNames":[],"coord":[-78.792375,21.772041],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4259747390"]},
+{"id":"r-n4259736391","names":{"local":"Silveira"},"altNames":[],"coord":[-78.800729,21.748829],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4259736391"]},
+{"id":"r-n4297021398","names":{"local":"Barbero"},"altNames":[],"coord":[-78.807587,21.730099],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4297021398"]},
+{"id":"r-n4297018199","names":{"local":"Pitajones"},"altNames":[],"coord":[-78.812638,21.718335],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4297018199"]},
+{"id":"r-n4259739691","names":{"local":"Júcaro"},"altNames":[],"coord":[-78.852272,21.623044],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n4259739691"]}
+],
+"services":[
+{"id":"jm.1","lineId":"jm","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25","status":"open","headsign":"Júcaro","sourceIds":["osm:r6520975"]},
+{"id":"jm.2","lineId":"jm","stations":"25,24,23,22,21,20,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2,1,0","status":"open","sourceIds":["osm:r6520975#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"jm":"0,1,140,1340,0;1,2,145,1439,0;2,3,335,5612,0;3,4,207,2807,0;4,5,169,1970,0;5,6,204,2736,0;6,7,189,2411,0;7,8,126,1014,0;8,9,163,1829,0;9,10,195,2553,0;10,11,132,1147,0;11,12,145,1449,0;12,13,214,2962,0;13,14,209,2855,0;14,15,116,810,0;15,16,127,1046,0;16,17,107,610,0;17,18,119,867,0;18,19,196,2559,0;19,20,135,1217,0;20,21,229,3288,0;21,22,203,2721,0;22,23,179,2200,0;23,24,143,1409,0;24,25,598,11411,0;25,24,598,11411,0;24,23,143,1409,0;23,22,179,2200,0;22,21,203,2721,0;21,20,229,3288,0;20,19,135,1217,0;19,18,196,2559,0;18,17,119,867,0;17,16,107,610,0;16,15,127,1046,0;15,14,116,810,0;14,13,209,2855,0;13,12,214,2962,0;12,11,145,1449,0;11,10,132,1147,0;10,9,195,2553,0;9,8,163,1829,0;8,7,126,1014,0;7,6,189,2411,0;6,5,204,2736,0;5,4,169,1970,0;4,3,207,2807,0;3,2,335,5612,0;2,1,145,1439,0;1,0,140,1340,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","26 of 26 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

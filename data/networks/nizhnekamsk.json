@@ -1,0 +1,64 @@
+{
+"schemaVersion":2,
+"id":"nizhnekamsk",
+"city":{"local":"Nizhnekamsk","pl":"Niżniekamsk","pt":"Nizhnekamsk","ro":"Nijnekamsk","sk":"Nižnekamsk","sr":"Нижњекамск","sv":"Nizjnekamsk","tr":"Tübenkama","uk":"Нижньокамськ","zh":"下卡姆斯克","ru":"Нижнекамск","ar":"نيجنكامسك","bg":"Нижнекамск","cs":"Nižněkamsk","da":"Nizjnekamsk","de":"Nischnekamsk","el":"Νιζνεκάμσκ","en":"Nizhnekamsk","es":"Nizhnekamsk","fa":"نیژنکامسک","fi":"Nižnekamsk","fr":"Nijnekamsk","he":"ניז'נקמסק","hu":"Nyizsnyekamszk","it":"Nižnekamsk","ja":"ニジネカムスク","ko":"니즈네캄스크","nb":"Nizjnekamsk","nl":"Nizjnekamsk"},
+"country":"RU",
+"timezone":"Europe/Moscow",
+"population":234297,
+"names":{"local":"Nizhnekamsk"},
+"aliases":[],
+"center":[51.82195,55.64749],
+"operators":[],
+"lines":[
+{"id":"tram-2","ref":"2","names":{"local":"Трамвай 2: Красный ключ - МУП ГЭТ"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","sourceIds":["osm:r19227496"]},
+{"id":"tram-6","ref":"6","names":{"local":"Трамвай 6: Лесная улица - МУП ГЭТ"},"mode":"tram","status":"open","color":"#1f9148","colorAssigned":true,"style":"solid","sourceIds":["osm:r19227545"]},
+{"id":"tram-7","ref":"7","names":{"local":"Трамвай 7: БСИ - Лесная улица"},"mode":"tram","status":"open","color":"#d4a514","colorAssigned":true,"style":"solid","sourceIds":["osm:r19227491"]},
+{"id":"tram-8","ref":"8","names":{"local":"Трамвай 8: Красный Ключ - БСИ"},"mode":"tram","status":"open","color":"#d62f3a","colorAssigned":true,"style":"solid","sourceIds":["osm:r19227501"]}
+],
+"stations":[
+{"id":"t-n6041791414","names":{"local":"Красный Ключ"},"altNames":[],"coord":[51.819768,55.680337],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n6041791414","coord":[51.8200783,55.6801119]},{"id":"t-n6041791415","coord":[51.8194576,55.6805622]}],"interchangeSec":88,"interchangeBasis":"estimated","sourceIds":["osm:n6041791414","osm:n6041791415"]},
+{"id":"t-n1113801190","names":{"local":"Конно-спортивная школа"},"altNames":[],"coord":[51.821348,55.678204],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1113801190","coord":[51.8213189,55.6782006]},{"id":"t-n1418949798","coord":[51.8213776,55.6782075]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1113801190","osm:n1418949798"]},
+{"id":"t-n13368602370","names":{"local":"20-й микрорайон"},"altNames":[],"coord":[51.819301,55.663193],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n13368602370","coord":[51.8192927,55.6633361]},{"id":"t-n3954715287","coord":[51.8193092,55.6630489]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n13368602370","osm:n3954715287"]},
+{"id":"t-n13321594918","names":{"local":"Санаторий-профилакторий Шифалы"},"altNames":[],"coord":[51.81861,55.658368],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n13321594918","coord":[51.8186186,55.6582418]},{"id":"t-n3715202055","coord":[51.8186008,55.6584945]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n13321594918","osm:n3715202055"]},
+{"id":"t-n3299899146","names":{"local":"Улица Мурадьяна"},"altNames":[],"coord":[51.819302,55.657299],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3299899146"]},
+{"id":"t-n13321594952","names":{"local":"Бызовский рынок"},"altNames":[],"coord":[51.823778,55.656577],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n13321594952"]},
+{"id":"t-n6041791416","names":{"local":"19 микрорайон"},"altNames":[],"coord":[51.824267,55.656403],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n6041791416","coord":[51.8242853,55.6564163]},{"id":"t-n6041791417","coord":[51.8242494,55.65639]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6041791416","osm:n6041791417"]},
+{"id":"t-n6041791418","names":{"local":"Проспект Шинникова"},"altNames":[],"coord":[51.827057,55.654093],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n6041791418","coord":[51.8270828,55.6540822]},{"id":"t-n6041791419","coord":[51.8270309,55.6541036]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6041791418","osm:n6041791419"]},
+{"id":"t-n13321594967","names":{"local":"Дом быта"},"altNames":[],"coord":[51.823744,55.650897],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n13321594967","coord":[51.823723,55.6508858]},{"id":"t-n13321594968","coord":[51.8237647,55.6509092]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n13321594967","osm:n13321594968"]},
+{"id":"t-n11205745623","names":{"local":"Центральная ёлка"},"altNames":[],"coord":[51.829719,55.645475],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11205745623"]},
+{"id":"t-n2962224490","names":{"local":"Городской парк"},"altNames":[],"coord":[51.822062,55.641389],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n2962224490"]},
+{"id":"t-n13300712138","names":{"local":"Площадь Лемаева"},"altNames":[],"coord":[51.816412,55.638277],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n13300712138","coord":[51.8162455,55.6381645]},{"id":"t-n3292338473","coord":[51.8165783,55.6383885]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n13300712138","osm:n3292338473"]},
+{"id":"t-n12400842502","names":{"local":"Тихая аллея"},"altNames":[],"coord":[51.811681,55.63531],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12400842502","coord":[51.8116581,55.6353192]},{"id":"t-n620902681","coord":[51.8117031,55.6352999]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12400842502","osm:n620902681"]},
+{"id":"t-n3191146422","names":{"local":"Гостиница Кама"},"altNames":[],"coord":[51.815027,55.631236],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3191146422","coord":[51.8150055,55.6312253]},{"id":"t-n3191146425","coord":[51.8150483,55.631246]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3191146422","osm:n3191146425"]},
+{"id":"t-n2461330567","names":{"local":"Проспект Строителей"},"altNames":[],"coord":[51.818105,55.628255],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n2461330567","coord":[51.8180778,55.6282536]},{"id":"t-n2461330568","coord":[51.8181326,55.628257]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n2461330567","osm:n2461330568"]},
+{"id":"t-n13375378743","names":{"local":"Рынок"},"altNames":[],"coord":[51.818505,55.624041],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n13375378743","coord":[51.8185338,55.6240413]},{"id":"t-n2433961984","coord":[51.8184759,55.6240415]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n13375378743","osm:n2433961984"]},
+{"id":"t-n13310562217","names":{"local":"Улица Лесная"},"altNames":[],"coord":[51.841546,55.657572],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n13310562217","coord":[51.8415226,55.6575791]},{"id":"t-n1418949576","coord":[51.8415702,55.6575646]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n13310562217","osm:n1418949576"]},
+{"id":"t-n13310558687","names":{"local":"Улица Менделеева"},"altNames":[],"coord":[51.838358,55.653776],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n13310558687","coord":[51.8383846,55.6537692]},{"id":"t-n13310558688","coord":[51.8383322,55.6537833]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n13310558687","osm:n13310558688"]},
+{"id":"t-n13300612795","names":{"local":"11 микрорайон"},"altNames":[],"coord":[51.834396,55.649059],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n13300612795","coord":[51.8343689,55.6490657]},{"id":"t-n3298382858","coord":[51.8344223,55.6490533]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n13300612795","osm:n3298382858"]},
+{"id":"t-n10730922843","names":{"local":"Автовокзал"},"altNames":[],"coord":[51.810826,55.619022],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n10730922843","coord":[51.8108181,55.6190366]},{"id":"t-n10730922844","coord":[51.8108337,55.6190068]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10730922843","osm:n10730922844"]},
+{"id":"t-n13388440299","names":{"local":"Депо"},"altNames":[],"coord":[51.807214,55.61855],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n13388440299"]}
+],
+"services":[
+{"id":"tram-6.1","lineId":"tram-6","stations":"16,17,18,9,10,11,12,13,14,15,19,20","status":"open","headsign":"МУП ГЭТ","sourceIds":["osm:r11725524"]},
+{"id":"tram-6.2","lineId":"tram-6","stations":"19,15,14,13,12,11,10,9,18,17,16","status":"open","headsign":"Лесная улица","sourceIds":["osm:r11725525"]},
+{"id":"tram-2.1","lineId":"tram-2","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,19,20","status":"open","headsign":"МУП ГЭТ","sourceIds":["osm:r11725700"]},
+{"id":"tram-2.2","lineId":"tram-2","stations":"19,15,14,13,12,11,10,9,8,7,6,5,4,3,2,1,0","status":"open","headsign":"Красный ключ","sourceIds":["osm:r11725701"]},
+{"id":"tram-7.1","lineId":"tram-7","stations":"@1:1:11","status":"open","headsign":"Лесная улица","sourceIds":["osm:r11725739"]},
+{"id":"tram-7.2","lineId":"tram-7","stations":"@0:0:10","status":"open","headsign":"БСИ","sourceIds":["osm:r11725740"]},
+{"id":"tram-8.1","lineId":"tram-8","stations":"@2:0:16","status":"open","headsign":"БСИ","sourceIds":["osm:r11725741"]},
+{"id":"tram-8.2","lineId":"tram-8","stations":"@3:1:17","status":"open","headsign":"Красный Ключ","sourceIds":["osm:r11725742"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"tram-6":"16,17,90,467,0;17,18,102,580,0;18,9,94,504,0;9,10,111,661,0;10,11,93,495,0;11,12,87,444,0;12,13,109,637,0;13,14,84,410,0;14,15,90,469,0;15,19,149,1002,0;19,20,64,233,0;19,15,149,1002,0;15,14,90,469,0;14,13,84,410,0;13,12,109,637,0;12,11,87,444,0;11,10,93,495,0;10,9,111,661,0;9,18,94,504,0;18,17,102,580,0;17,16,90,467,0",
+"tram-2":"0,1,67,263,0;1,2,224,1674,0;2,3,98,538,0;3,4,53,132,0;4,5,72,304,0;5,6,41,36,0;6,7,79,366,0;7,8,89,458,0;8,9,132,845,0;9,10,111,661,0;10,11,93,495,0;11,12,87,444,0;12,13,108,630,0;13,14,84,410,0;14,15,90,469,0;15,19,149,1002,0;19,20,64,233,0;19,15,149,1002,0;15,14,90,469,0;14,13,84,410,0;13,12,108,630,0;12,11,87,444,0;11,10,93,495,0;10,9,111,661,0;9,8,132,845,0;8,7,89,458,0;7,6,79,366,0;6,5,41,36,0;5,4,72,304,0;4,3,53,132,0;3,2,98,538,0;2,1,224,1674,0;1,0,67,263,0",
+"tram-7":"15,14,90,469,0;14,13,84,410,0;13,12,108,631,0;12,11,87,444,0;11,10,93,495,0;10,9,111,661,0;9,18,94,504,0;18,17,102,580,0;17,16,90,467,0;16,17,90,467,0;17,18,102,580,0;18,9,94,504,0;9,10,111,661,0;10,11,93,495,0;11,12,87,444,0;12,13,108,631,0;13,14,84,410,0;14,15,90,469,0",
+"tram-8":"0,1,67,263,0;1,2,224,1674,0;2,3,98,538,0;3,4,53,132,0;4,5,72,304,0;5,6,41,36,0;6,7,79,366,0;7,8,89,458,0;8,9,132,845,0;9,10,111,661,0;10,11,93,495,0;11,12,87,444,0;12,13,108,630,0;13,14,84,410,0;14,15,90,469,0;15,14,90,469,0;14,13,84,410,0;13,12,108,630,0;12,11,87,444,0;11,10,93,495,0;10,9,111,661,0;9,8,132,845,0;8,7,89,458,0;7,6,79,366,0;6,5,41,36,0;5,4,72,304,0;4,3,53,132,0;3,2,98,538,0;2,1,224,1674,0;1,0,67,263,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","Stops of 8, 6, 7, 2 were read off the mapped track, because the route itself lists none.","21 of 21 stations have no step-free access information.","4 line(s) have no operator colour in the source; Nox Urban Rail assigned one.","21 station(s) have no English or romanised name in the source."],"updated":"2026-12-25"}
+}

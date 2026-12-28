@@ -1,0 +1,71 @@
+{
+"schemaVersion":2,
+"id":"samarkand",
+"city":{"local":"Samarkand","uk":"Самарканд","ar":"سمرقند","da":"Samarkand","hr":"Samarkand","nb":"Samarkand","nl":"Samarkand","ro":"Samarkand","sk":"Samarkand","es":"Samarcanda","fa":"سمرقند","tr":"Semerkant","zh":"撒馬爾罕","pt":"Samarcanda","bg":"Самарканд","de":"Samarqand","el":"Σαμαρκάνδη","he":"סמרקנד","hu":"Szamarkand","ja":"サマルカンド","kk":"Самарқан","ko":"사마르칸트","pl":"Samarkanda","en":"Samarkand","fi":"Samarkand","sv":"Samarkand","ru":"Самарканд","cs":"Samarkand","it":"Samarcanda","fr":"Samarcande","sr":"Самарканд"},
+"country":"UZ",
+"timezone":"Asia/Samarkand",
+"population":595200,
+"names":{"local":"Samarkand"},
+"aliases":[],
+"center":[66.936,39.66482],
+"operators":[
+{"id":"samarqand-tramvaylari","name":"Samarqand tramvaylari"}
+],
+"lines":[
+{"id":"tram-1","ref":"1","names":{"local":"Yoʻnalish soni 1","en":"Tram line 1"},"mode":"tram","status":"open","color":"#f9c400","style":"solid","operatorId":"samarqand-tramvaylari","sourceIds":["osm:r19274239"]},
+{"id":"tram-2","ref":"2","names":{"local":"Yoʻnalish soni 2","en":"Tram line 2"},"mode":"tram","status":"open","color":"#7e7c7f","style":"solid","operatorId":"samarqand-tramvaylari","sourceIds":["osm:r19274238"]}
+],
+"stations":[
+{"id":"t-n5414777727","names":{"local":"Siyob bozori"},"altNames":[],"coord":[66.979536,39.66601],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q134307236","sourceIds":["osm:n5414777727"]},
+{"id":"t-n12942486433","names":{"local":"Maroqand"},"altNames":["Xavasi"],"coord":[66.974256,39.667161],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"group":"t-n12942486433","interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12942486433"]},
+{"id":"t-n12942528107","names":{"local":"Dahbed"},"altNames":[],"coord":[66.968515,39.6689],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12942528107"]},
+{"id":"t-n12942528104","names":{"local":"Baxtli hayot"},"altNames":[],"coord":[66.949457,39.675556],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12942528104"]},
+{"id":"t-n12942528102","names":{"local":"Buyuk turon"},"altNames":[],"coord":[66.953569,39.674269],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12942528102"]},
+{"id":"t-n12945107913","names":{"local":"Shirin"},"altNames":[],"coord":[66.934435,39.680985],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12945107913"]},
+{"id":"t-n4744048413","names":{"local":"Rudakiy"},"altNames":[],"coord":[66.929765,39.681945],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4744048413"]},
+{"id":"t-n4744029872","names":{"local":"Temir yo'l vokzali","ru":"вокзал \"Самарканд\""},"altNames":["Samarkand t/s"],"coord":[66.929824,39.683886],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n4744029872","coord":[66.929649,39.684066]},{"id":"t-n4744029891","coord":[66.93,39.683706]}],"interchangeSec":75,"interchangeBasis":"estimated","wikidata":"Q134999949","sourceIds":["osm:n4744029872","osm:n4744029891"]},
+{"id":"t-n4744048526","names":{"local":"Saodat"},"altNames":[],"coord":[66.930513,39.681753],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4744048526"]},
+{"id":"t-n4744048576","names":{"local":"Farxod"},"altNames":[],"coord":[66.936421,39.680383],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4744048576"]},
+{"id":"t-n12942528103","names":{"local":"Chuqub yoʻl"},"altNames":[],"coord":[66.958153,39.671932],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12942528103"]},
+{"id":"t-n12942528108","names":{"local":"Bank kolleji"},"altNames":[],"coord":[66.971599,39.66806],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12942528108"]},
+{"id":"t-n12942486435","names":{"local":"Afrosiyob"},"altNames":["Xavasi"],"coord":[66.975197,39.666798],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"group":"t-n12942486433","interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12942486435"]},
+{"id":"t-n12942486437","names":{"local":"Beruniy","ru":"Беруни"},"altNames":[],"coord":[66.92854,39.681592],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12942486437"]},
+{"id":"t-n12942486438","names":{"local":"Yoshlik bogʻi"},"altNames":[],"coord":[66.927767,39.679373],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12942486438","coord":[66.927633,39.679068]},{"id":"t-n4744043898","coord":[66.927901,39.679678]}],"interchangeSec":95,"interchangeBasis":"estimated","sourceIds":["osm:n12942486438","osm:n4744043898"]},
+{"id":"t-n4744029852","names":{"local":"Qozizoda Rumiy"},"altNames":[],"coord":[66.92656,39.674046],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4744029852"]},
+{"id":"t-n12943536537","names":{"local":"Choy Fabrika","ru":"Чайная фабрика"},"altNames":[],"coord":[66.926633,39.67146],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12943536537","coord":[66.926645,39.671741]},{"id":"t-n12943536539","coord":[66.926621,39.67118]}],"interchangeSec":87,"interchangeBasis":"estimated","sourceIds":["osm:n12943536537","osm:n12943536539"]},
+{"id":"t-n12943536536","names":{"local":"Bog'isaroy","ru":"Багисарай"},"altNames":["Bagisaray"],"coord":[66.92604,39.666698],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12943536536"]},
+{"id":"t-n12945087627","names":{"local":"Damariq","ru":"Дамарык"},"altNames":["Damaryk"],"coord":[66.92174,39.661448],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12945087627","coord":[66.921822,39.661124]},{"id":"t-n9738333654","coord":[66.921659,39.661773]}],"interchangeSec":97,"interchangeBasis":"estimated","sourceIds":["osm:n12945087627","osm:n9738333654"]},
+{"id":"t-n4498636195","names":{"local":"Sug'diyona Maskani"},"altNames":[],"coord":[66.922775,39.6553],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4498636195"]},
+{"id":"t-n12945087629","names":{"local":"Merhabo"},"altNames":[],"coord":[66.923229,39.652902],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12945087629","coord":[66.923266,39.652507]},{"id":"t-n12945087630","coord":[66.923192,39.653298]}],"interchangeSec":110,"interchangeBasis":"estimated","sourceIds":["osm:n12945087629","osm:n12945087630"]},
+{"id":"t-n12944241481","names":{"local":"Amir Temur","ru":"Амир Тимур"},"altNames":["Amir Timur"],"coord":[66.9233,39.647131],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12944241481"]},
+{"id":"t-n12944241486","names":{"local":"Musiqa"},"altNames":[],"coord":[66.920441,39.646839],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12944241486","coord":[66.91968,39.64649]},{"id":"t-n4743985942","coord":[66.921202,39.647187]}],"interchangeSec":168,"interchangeBasis":"estimated","sourceIds":["osm:n12944241486","osm:n4743985942"]},
+{"id":"t-n12944241484","names":{"local":"Sulim Yo'Li"},"altNames":[],"coord":[66.919517,39.643484],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12944241484","coord":[66.919587,39.644202]},{"id":"t-n12944241485","coord":[66.919446,39.642766]}],"interchangeSec":176,"interchangeBasis":"estimated","sourceIds":["osm:n12944241484","osm:n12944241485"]},
+{"id":"t-n12944241482","names":{"local":"Huquqshunoslik kolleji"},"altNames":[],"coord":[66.919436,39.637553],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12944241482","coord":[66.91946,39.637554]},{"id":"t-n12944241483","coord":[66.919412,39.637553]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12944241482","osm:n12944241483"]},
+{"id":"t-n9738333715","names":{"local":"Sartepa massivi"},"altNames":[],"coord":[66.919286,39.634776],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q134738711","sourceIds":["osm:n9738333715"]},
+{"id":"t-n4743992900","names":{"local":"Turizm kolleji"},"altNames":[],"coord":[66.919409,39.640453],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4743992900"]},
+{"id":"t-n4743985923","names":{"local":"Buyuk Ipak Yo'li","ru":"Буду Так Йули"},"altNames":["Buyuk Ipak Yuli"],"coord":[66.923992,39.648653],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4743985923"]},
+{"id":"t-n12945087628","names":{"local":"Barkamol Avlod Markasi"},"altNames":[],"coord":[66.922585,39.656803],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12945087628"]},
+{"id":"t-n4744029846","names":{"local":"Tarix Muzeyi","ru":"Музей истории"},"altNames":["History Museum"],"coord":[66.92674,39.667849],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4744029846"]},
+{"id":"t-n12943536543","names":{"local":"Katta Ariq","ru":"Катта Арык"},"altNames":["Katta Aryk"],"coord":[66.926791,39.675475],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12943536543"]}
+],
+"services":[
+{"id":"tram-2.1","lineId":"tram-2","stations":"0,1,2,3,4,5,6,7","status":"open","headsign":"Temir yo'l vokzali","sourceIds":["osm:r19274234"]},
+{"id":"tram-2.2","lineId":"tram-2","stations":"7,8,9,10,11,12,0","status":"open","headsign":"Siyob bozori","sourceIds":["osm:r19274235"]},
+{"id":"tram-1.1","lineId":"tram-1","stations":"7,13,14,15,16,17,18,19,20,21,22,23,24,25","status":"open","headsign":"Sartepa massivi","sourceIds":["osm:r19274236"]},
+{"id":"tram-1.2","lineId":"tram-1","stations":"25,24,26,23,22,27,20,28,18,29,16,30,14,7","status":"open","headsign":"Temir yo'l vokzali","sourceIds":["osm:r19274237"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"tram-2":"0,1,94,507,0;1,2,97,530,0;2,3,241,1831,0;3,4,81,387,0;4,5,241,1823,0;5,6,84,414,0;6,7,69,283,0;7,8,77,351,0;8,9,97,530,0;9,10,272,2110,0;10,11,178,1256,0;11,12,76,339,0;12,0,84,417,0",
+"tram-1":"7,13,69,282,0;13,14,66,255,0;14,15,105,603,0;15,16,70,288,0;16,17,99,549,0;17,18,119,732,0;18,19,115,689,0;19,20,68,269,0;20,21,117,708,0;21,22,65,243,0;22,23,90,465,0;23,24,111,660,0;24,25,73,311,0;25,24,73,311,0;24,26,74,323,0;26,23,75,337,0;23,22,90,465,0;22,27,91,480,0;27,20,91,477,0;20,28,87,437,0;28,18,96,522,0;18,29,136,879,0;29,16,83,402,0;16,30,88,447,0;30,14,87,442,0;14,7,97,532,0"
+}},
+"transfers":[
+{"from":"t-n12942486433","to":"t-n12942486435","seconds":142,"meters":90,"basis":"estimated","kind":"in-station","evidence":"mapped","wheelchair":"unknown"},
+{"from":"t-n12942486437","to":"t-n4744048413","seconds":222,"meters":112,"basis":"estimated","kind":"street","evidence":"inferred","wheelchair":"unknown"}
+],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","31 of 31 stations have no step-free access information.","1 walking transfer(s) are inferred from names and distance, not mapped.","2 station(s) have no English or romanised name in the source."],"updated":"2026-12-25"}
+}

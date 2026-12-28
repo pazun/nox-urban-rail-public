@@ -1,0 +1,41 @@
+{
+"schemaVersion":2,
+"id":"cosenza",
+"city":{"local":"Cosenza","en":"Cosenza"},
+"country":"IT",
+"timezone":"Europe/Rome",
+"population":63852,
+"names":{"local":"Cosenza"},
+"aliases":[],
+"center":[16.2602,39.30691],
+"operators":[
+{"id":"ferrovie-della-calabria","name":"Ferrovie della Calabria"}
+],
+"lines":[
+{"id":"fc","ref":"FC","names":{"local":"Servizio ferroviario suburbano"},"mode":"light_rail","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"ferrovie-della-calabria","sourceIds":["osm:r2176333"]},
+{"id":"servizio-ferroviario-suburbano","ref":"Servizio ferroviario suburbano","names":{"local":"Servizio ferroviario suburbano"},"mode":"light_rail","status":"open","color":"#d62f3a","colorAssigned":true,"style":"solid","operatorId":"ferrovie-della-calabria","sourceIds":["osm:r2176332"]}
+],
+"stations":[
+{"id":"t-n1746641676","names":{"local":"Cosenza Centro"},"altNames":[],"coord":[16.258093,39.294803],"status":"open","wheelchair":"no","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q3969491","sourceIds":["osm:n1746641676"]},
+{"id":"t-n1279759981","names":{"local":"Cosenza Campanella"},"altNames":[],"coord":[16.261547,39.303077],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q28941031","sourceIds":["osm:n1279759981"]},
+{"id":"t-n1279764779","names":{"local":"Cosenza Monaco"},"altNames":[],"coord":[16.260718,39.311791],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q28941030","sourceIds":["osm:n1279764779"]},
+{"id":"t-n1279764780","names":{"local":"Cosenza Vaglio Lise"},"altNames":[],"coord":[16.260452,39.317988],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1279764780"]}
+],
+"services":[
+{"id":"servizio-ferroviario-suburbano.1","lineId":"servizio-ferroviario-suburbano","stations":"0,1,2,3","status":"open","headsign":"Cosenza Vaglio Lise","sourceIds":["osm:r2176332"]},
+{"id":"servizio-ferroviario-suburbano.2","lineId":"servizio-ferroviario-suburbano","stations":"3,2,1,0","status":"open","sourceIds":["osm:r2176332#reverse"]},
+{"id":"fc.1","lineId":"fc","stations":"@1:0:4","status":"open","headsign":"Cosenza Centro","sourceIds":["osm:r2176333"]},
+{"id":"fc.2","lineId":"fc","stations":"@0:0:4","status":"open","sourceIds":["osm:r2176333#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"servizio-ferroviario-suburbano":"0,1,126,973,0;1,2,126,972,0;2,3,111,698,0;3,2,111,698,0;2,1,126,972,0;1,0,126,973,0",
+"fc":"3,2,111,698,0;2,1,126,973,0;1,0,126,974,0;0,1,126,974,0;1,2,126,973,0;2,3,111,698,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","3 of 4 stations have no step-free access information.","2 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

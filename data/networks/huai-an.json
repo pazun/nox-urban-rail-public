@@ -1,0 +1,56 @@
+{
+"schemaVersion":2,
+"id":"huai-an",
+"city":{"local":"Huai'an","en":"Huai'an","cs":"Chuaj-an","fr":"Huai'an","nb":"Huai'an","nl":"Huai'an","ru":"Хуайань","sv":"Huai'an","ar":"هوايان","da":"Huai'an","de":"Huai’an","el":"Χουαϊάν","es":"Huai'an","fa":"هوایان","fi":"Huai’an","hu":"Huajan","it":"Huai'an","ja":"淮安市","ko":"화이안시","pl":"Huai'an","pt":"Huai’an","tr":"Huai'an","uk":"Хуай'ань","zh":"淮安市","he":"חוואי'אן"},
+"country":"CN",
+"timezone":"Asia/Shanghai",
+"population":4556230,
+"names":{"local":"Huai'an"},
+"aliases":[],
+"center":[119.09153,33.55577],
+"operators":[
+{"id":"op-1","name":"淮安轨道交通"}
+],
+"lines":[
+{"id":"t1","ref":"T1","names":{"local":"淮安有轨电车1号线"},"mode":"light_rail","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"op-1","openingHours":"06:00-22:20","headwaySec":420,"headwayBasis":"published","sourceIds":["osm:r12603876"]}
+],
+"stations":[
+{"id":"t-n8645678867","names":{"local":"南门","en":"South Gate"},"altNames":[],"coord":[119.144416,33.490766],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8645678867"]},
+{"id":"t-n4067062568","names":{"local":"龙光阁","en":"Longguang Pavilion"},"altNames":[],"coord":[119.146169,33.49703],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n4067062568","coord":[119.145822,33.496429]},{"id":"t-n8645678858","coord":[119.146516,33.497631]}],"interchangeSec":165,"interchangeBasis":"estimated","sourceIds":["osm:n4067062568","osm:n8645678858"]},
+{"id":"t-n12312307784","names":{"local":"东岳庙","en":"Dongyue Temple"},"altNames":[],"coord":[119.150569,33.506209],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12312307784","coord":[119.150529,33.506851]},{"id":"t-n4067063711","coord":[119.150609,33.505567]}],"interchangeSec":160,"interchangeBasis":"estimated","sourceIds":["osm:n12312307784","osm:n4067063711"]},
+{"id":"t-n11486538907","names":{"local":"纪念馆","en":"Zhou Enlai Memorial"},"altNames":[],"coord":[119.149451,33.513459],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n11486538907","coord":[119.149525,33.513014]},{"id":"t-n12312307785","coord":[119.149376,33.513905]}],"interchangeSec":121,"interchangeBasis":"estimated","sourceIds":["osm:n11486538907","osm:n12312307785"]},
+{"id":"t-n11486538905","names":{"local":"华西路","en":"Huaxi road"},"altNames":[],"coord":[119.148516,33.520185],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n11486538905","coord":[119.148599,33.520736]},{"id":"t-n11486538906","coord":[119.148433,33.519634]}],"interchangeSec":142,"interchangeBasis":"estimated","sourceIds":["osm:n11486538905","osm:n11486538906"]},
+{"id":"t-n4067063819","names":{"local":"古末口","en":"Gumokou"},"altNames":[],"coord":[119.148015,33.529655],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4067063819"]},
+{"id":"t-n11486538903","names":{"local":"礼字坝","en":"Lizi Dam"},"altNames":[],"coord":[119.137535,33.531671],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n11486538903","coord":[119.136855,33.531806]},{"id":"t-n11486538904","coord":[119.138214,33.531536]}],"interchangeSec":148,"interchangeBasis":"estimated","sourceIds":["osm:n11486538903","osm:n11486538904"]},
+{"id":"t-n11486538901","names":{"local":"河下","en":"Hexia"},"altNames":[],"coord":[119.127185,33.533891],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n11486538901","coord":[119.126532,33.534119]},{"id":"t-n11486538902","coord":[119.127839,33.533664]}],"interchangeSec":149,"interchangeBasis":"estimated","sourceIds":["osm:n11486538901","osm:n11486538902"]},
+{"id":"t-n4067095445","names":{"local":"乌沙河","en":"Wusha River"},"altNames":[],"coord":[119.11674,33.539271],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4067095445"]},
+{"id":"t-n4067815925","names":{"local":"森林公园","en":"Forest Park"},"altNames":[],"coord":[119.107338,33.545232],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4067815925"]},
+{"id":"t-n4068208341","names":{"local":"大剧院","en":"Grand Theater"},"altNames":[],"coord":[119.100465,33.550832],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4068208341"]},
+{"id":"t-n4068208342","names":{"local":"板闸","en":"Banzha"},"altNames":[],"coord":[119.094819,33.55582],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4068208342"]},
+{"id":"t-n4071833126","names":{"local":"三亚路","en":"Sanya Road"},"altNames":[],"coord":[119.08476,33.563843],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4071833126"]},
+{"id":"t-n4068230265","names":{"local":"汕头路","en":"Shantou Road"},"altNames":[],"coord":[119.076105,33.57044],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4068230265"]},
+{"id":"t-n4068230261","names":{"local":"八亭桥","en":"Bating Bridge"},"altNames":[],"coord":[119.067668,33.576777],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4068230261"]},
+{"id":"t-n4068230262","names":{"local":"厦门路","en":"Xiamen Road"},"altNames":[],"coord":[119.060493,33.582537],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4068230262"]},
+{"id":"t-n4068230267","names":{"local":"深圳路","en":"Shenzhen Road"},"altNames":[],"coord":[119.054515,33.587494],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4068230267"]},
+{"id":"t-n4068230263","names":{"local":"政务中心","en":"Administration Center"},"altNames":[],"coord":[119.046794,33.593897],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4068230263"]},
+{"id":"t-n4068230264","names":{"local":"水渡口","en":"Shuidukou"},"altNames":[],"coord":[119.041325,33.598589],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4068230264"]},
+{"id":"t-n4068234675","names":{"local":"老坝口","en":"Laobakou"},"altNames":[],"coord":[119.033375,33.597577],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n4068234675","coord":[119.033688,33.597649]},{"id":"t-n8645647497","coord":[119.033062,33.597505]}],"interchangeSec":85,"interchangeBasis":"estimated","sourceIds":["osm:n4068234675","osm:n8645647497"]},
+{"id":"t-n4068234673","names":{"local":"运河广场","en":"Grand Canal Square"},"altNames":[],"coord":[119.026505,33.596316],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n4068234673","coord":[119.026529,33.596281]},{"id":"t-n8645647513","coord":[119.02648,33.596351]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4068234673","osm:n8645647513"]},
+{"id":"t-n4068230266","names":{"local":"淮海东路","en":"East Huaihai Road"},"altNames":[],"coord":[119.023743,33.599085],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n4068230266","coord":[119.023712,33.59908]},{"id":"t-n8645647501","coord":[119.023774,33.599089]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4068230266","osm:n8645647501"]},
+{"id":"t-n8645647498","names":{"local":"体育馆","en":"Huai'an Gymnasium"},"altNames":[],"coord":[119.018717,33.602043],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8645647498"]}
+],
+"services":[
+{"id":"t1.1","lineId":"t1","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22","status":"open","headsign":"体育馆","sourceIds":["osm:r12603872"]},
+{"id":"t1.2","lineId":"t1","stations":"22,21,20,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2,1,0","status":"open","headsign":"南门","sourceIds":["osm:r12603873"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"t1":"0,1,114,752,0;1,2,134,1110,0;2,3,117,813,0;3,4,114,753,0;4,5,134,1111,0;5,6,127,996,0;6,7,127,990,0;7,8,135,1138,0;8,9,133,1098,0;9,10,122,891,0;10,11,114,762,0;11,12,144,1290,0;12,13,132,1087,0;13,14,130,1052,0;14,15,123,923,0;15,16,115,781,0;16,17,128,1009,0;17,18,112,727,0;18,19,118,825,0;19,20,109,672,0;20,21,101,527,0;21,22,106,617,0;22,21,106,617,0;21,20,101,527,0;20,19,109,672,0;19,18,118,825,0;18,17,112,727,0;17,16,128,1009,0;16,15,115,781,0;15,14,123,923,0;14,13,130,1052,0;13,12,132,1087,0;12,11,144,1290,0;11,10,114,762,0;10,9,122,891,0;9,8,133,1098,0;8,7,135,1138,0;7,6,127,990,0;6,5,127,996,0;5,4,134,1111,0;4,3,114,753,0;3,2,117,813,0;2,1,134,1110,0;1,0,114,752,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","23 of 23 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

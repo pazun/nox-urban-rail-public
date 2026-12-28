@@ -1,0 +1,33 @@
+{
+"schemaVersion":2,
+"id":"la-crosse",
+"city":{"local":"La Crosse","de":"La Crosse","en":"La Crosse","es":"La Crosse","fr":"La Crosse","hu":"La Crosse","it":"La Crosse","nb":"La Crosse","nl":"La Crosse","pl":"La Crosse","pt":"La Crosse","ru":"Ла-Кросс","sr":"Ла Крос","uk":"Ла-Кросс","zh":"拉克罗斯","fi":"La Crosse","fa":"لا کراس","bg":"Ла Крос","tr":"La Crosse","he":"לה קרוס","ja":"ラクロス","ko":"라크로스","ar":"لاكروس","da":"La Crosse","el":"Λα Κρος","sv":"La Crosse","cs":"La Crosse","hr":"La Crosse","ro":"La Crosse","sk":"La Crosse"},
+"country":"US",
+"timezone":"America/Chicago",
+"population":52306,
+"names":{"local":"La Crosse"},
+"aliases":[],
+"center":[-91.18025,43.75277],
+"operators":[],
+"lines":[
+{"id":"shrine-shuttle","ref":"Shrine Shuttle","names":{"local":"Shrine Shuttle"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","sourceIds":["osm:r14623682"]}
+],
+"stations":[
+{"id":"t-n10052403051","names":{"local":"Church"},"altNames":[],"coord":[-91.180738,43.751322],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10052403051"]},
+{"id":"t-n10052403052","names":{"local":"Pilgrim Center"},"altNames":[],"coord":[-91.179758,43.754218],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10052403052"]}
+],
+"services":[
+{"id":"shrine-shuttle.1","lineId":"shrine-shuttle","stations":"0,1","status":"open","headsign":"Shrine Church","sourceIds":["osm:r14623682"]},
+{"id":"shrine-shuttle.2","lineId":"shrine-shuttle","stations":"1,0","status":"open","sourceIds":["osm:r14623682#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"shrine-shuttle":"0,1,125,782,0;1,0,125,782,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","2 of 2 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

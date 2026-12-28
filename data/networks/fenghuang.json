@@ -1,0 +1,37 @@
+{
+"schemaVersion":2,
+"id":"fenghuang",
+"city":{"local":"Fenghuang","sv":"Fenghuang","ru":"Фенгуан","en":"Fenghuang"},
+"country":"CN",
+"timezone":"Asia/Shanghai",
+"population":370000,
+"names":{"local":"Fenghuang"},
+"aliases":[],
+"center":[109.59797,27.9775],
+"operators":[
+{"id":"op-1","name":"凤凰磁浮文化旅游有限责任公司"}
+],
+"lines":[
+{"id":"fenghuang-maglev-sightseeing-express","ref":"凤凰磁浮观光快线","names":{"en":"Fenghuang Maglev Sightseeing Express","local":"凤凰磁浮观光快线"},"mode":"monorail","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"op-1","sourceIds":["osm:r19383296"]}
+],
+"stations":[
+{"id":"r-n13020167937","names":{"local":"凤凰古城","en":"Fenghuanggucheng"},"altNames":[],"coord":[109.599387,28.01918],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n13020167937","coord":[109.599355,28.019176]},{"id":"r-n13020167938","coord":[109.599419,28.019184]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n13020167937","osm:n13020167938"]},
+{"id":"r-n13020167939","names":{"local":"凤凰迎宾","en":"Fenghuang Yingbin"},"altNames":[],"coord":[109.58833,27.970678],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n13020167939","coord":[109.588305,27.970676]},{"id":"r-n13020167940","coord":[109.588354,27.97068]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n13020167939","osm:n13020167940"]},
+{"id":"r-n13020167941","names":{"local":"凤凰之眼","en":"Eye of the Fenghuang","zh-Hant":"鳳凰之眼"},"altNames":["凤凰揽胜"],"coord":[109.593478,27.962159],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n13020167941","coord":[109.593475,27.962134]},{"id":"r-n13020167942","coord":[109.593481,27.962183]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n13020167941","osm:n13020167942"]},
+{"id":"r-n13020167943","names":{"local":"凤凰等待","en":"Fenghuang Dengdai","ko":"봉황대기"},"altNames":[],"coord":[109.610686,27.957985],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n13020167943","coord":[109.610684,27.957958]},{"id":"r-n13020167944","coord":[109.610688,27.958013]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n13020167943","osm:n13020167944"]}
+],
+"services":[
+{"id":"fenghuang-maglev-sightseeing-express.1","lineId":"fenghuang-maglev-sightseeing-express","stations":"0,1,2,3","status":"open","headsign":"凤凰等待","sourceIds":["osm:r15036863"]},
+{"id":"fenghuang-maglev-sightseeing-express.2","lineId":"fenghuang-maglev-sightseeing-express","stations":"3,2,1,0","status":"open","headsign":"凤凰古城","sourceIds":["osm:r19383295"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"fenghuang-maglev-sightseeing-express":"0,1,433,5765,0;1,2,131,1235,0;2,3,175,1900,0;3,2,175,1900,0;2,1,131,1235,0;1,0,433,5765,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","4 of 4 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

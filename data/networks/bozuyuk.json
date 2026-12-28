@@ -1,0 +1,52 @@
+{
+"schemaVersion":2,
+"id":"bozuyuk",
+"city":{"local":"Bozüyük","fr":"Bozüyük","en":"Bozüyük","nl":"Bozüyük","tr":"Bozüyük","de":"Bozüyük","fa":"بوزویوک","it":"Bozüyük","nb":"Bozüyük","pl":"Bozüyük","ro":"Bozüyük","zh":"博聚于克"},
+"country":"TR",
+"timezone":"Europe/Istanbul",
+"population":55365,
+"names":{"local":"Bozüyük"},
+"aliases":[],
+"center":[30.05322,39.90424],
+"operators":[
+{"id":"bozuyuk-belediyesi","name":"Bozüyük Belediyesi"}
+],
+"lines":[
+{"id":"tram-1","ref":"1","names":{"local":"Boztram"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"bozuyuk-belediyesi","openingHours":"Mo-Su 07:50-19:00","headwaySec":1200,"headwayBasis":"published","sourceIds":["osm:r19044156"]}
+],
+"stations":[
+{"id":"t-n12790622117","names":{"local":"Adliye"},"altNames":[],"coord":[30.023135,39.914389],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12790622117"]},
+{"id":"t-n12790622107","names":{"local":"Göçmen Camii"},"altNames":[],"coord":[30.027981,39.90907],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12790622107","coord":[30.02803,39.909002]},{"id":"t-n12790622108","coord":[30.027932,39.909139]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12790622107","osm:n12790622108"]},
+{"id":"t-n12790622099","names":{"local":"Gazozcu Camii"},"altNames":[],"coord":[30.030372,39.90755],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12790622099","coord":[30.030445,39.907497]},{"id":"t-n12790622101","coord":[30.030298,39.907603]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12790622099","osm:n12790622101"]},
+{"id":"t-n12790622202","names":{"local":"Belediye"},"altNames":[],"coord":[30.033403,39.906822],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12790622202","coord":[30.033497,39.906823]},{"id":"t-n12790622203","coord":[30.03331,39.906821]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12790622202","osm:n12790622203"]},
+{"id":"t-n12790622121","names":{"local":"Cumhuriyet Meydanı"},"altNames":[],"coord":[30.03572,39.906634],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12790622121","coord":[30.035623,39.906662]},{"id":"t-n12790622122","coord":[30.035817,39.906607]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12790622121","osm:n12790622122"]},
+{"id":"t-n12790622095","names":{"local":"Çarşı Merkez"},"altNames":[],"coord":[30.038704,39.906246],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12790622095","coord":[30.03862,39.906283]},{"id":"t-n12790622096","coord":[30.038787,39.906209]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12790622095","osm:n12790622096"]},
+{"id":"t-n12790622089","names":{"local":"PTT"},"altNames":[],"coord":[30.041045,39.905763],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12790622089","coord":[30.04094,39.905819]},{"id":"t-n12790622150","coord":[30.041151,39.905708]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12790622089","osm:n12790622150"]},
+{"id":"t-n12790622082","names":{"local":"Seramik Yolu"},"altNames":[],"coord":[30.043211,39.905311],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12790622082","coord":[30.043068,39.905382]},{"id":"t-n12790622083","coord":[30.043355,39.90524]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12790622082","osm:n12790622083"]},
+{"id":"t-n12790622073","names":{"local":"Orman Dairesi"},"altNames":[],"coord":[30.046622,39.904604],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12790622073","coord":[30.046711,39.904545]},{"id":"t-n12790622074","coord":[30.046534,39.904663]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12790622073","osm:n12790622074"]},
+{"id":"t-n12790622067","names":{"local":"Tarım İlçe Müdürlüğü"},"altNames":[],"coord":[30.049869,39.903953],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12790622067","coord":[30.049717,39.904014]},{"id":"t-n12790622143","coord":[30.050021,39.903892]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12790622067","osm:n12790622143"]},
+{"id":"t-n12790622057","names":{"local":"Meslek Lisesi"},"altNames":[],"coord":[30.053172,39.903526],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12790622057","coord":[30.053302,39.903463]},{"id":"t-n12790622058","coord":[30.053043,39.90359]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12790622057","osm:n12790622058"]},
+{"id":"t-n12790622052","names":{"local":"Arıklar"},"altNames":[],"coord":[30.055885,39.903185],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12790622052","coord":[30.056024,39.90312]},{"id":"t-n12790622053","coord":[30.055746,39.903251]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12790622052","osm:n12790622053"]},
+{"id":"t-n12790622047","names":{"local":"4 Eylül"},"altNames":[],"coord":[30.057748,39.902957],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12790622047","coord":[30.057909,39.902882]},{"id":"t-n12790622048","coord":[30.057587,39.903032]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12790622047","osm:n12790622048"]},
+{"id":"t-n12790622040","names":{"local":"Yeni Sanayi"},"altNames":[],"coord":[30.062997,39.902324],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12790622040","coord":[30.063213,39.902214]},{"id":"t-n12790622041","coord":[30.062781,39.902433]}],"interchangeSec":70,"interchangeBasis":"estimated","sourceIds":["osm:n12790622040","osm:n12790622041"]},
+{"id":"t-n12790622033","names":{"local":"Diş Hastanesi"},"altNames":[],"coord":[30.0662,39.90192],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12790622033","coord":[30.066028,39.902025]},{"id":"t-n12790622034","coord":[30.066372,39.901815]}],"interchangeSec":64,"interchangeBasis":"estimated","sourceIds":["osm:n12790622033","osm:n12790622034"]},
+{"id":"t-n12790621995","names":{"local":"Fabrikalar-1"},"altNames":[],"coord":[30.072257,39.901183],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12790621995","coord":[30.072418,39.901097]},{"id":"t-n12790621996","coord":[30.072096,39.901269]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12790621995","osm:n12790621996"]},
+{"id":"t-n12790621989","names":{"local":"Fabrikalar-2"},"altNames":[],"coord":[30.076048,39.900696],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12790621989","coord":[30.076217,39.900593]},{"id":"t-n12790621999","coord":[30.075879,39.900799]}],"interchangeSec":63,"interchangeBasis":"estimated","sourceIds":["osm:n12790621989","osm:n12790621999"]},
+{"id":"t-n12790621982","names":{"local":"Fabrikalar-3"},"altNames":[],"coord":[30.08012,39.900177],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12790621982","coord":[30.080292,39.90006]},{"id":"t-n12790621983","coord":[30.079948,39.900293]}],"interchangeSec":66,"interchangeBasis":"estimated","sourceIds":["osm:n12790621982","osm:n12790621983"]},
+{"id":"t-n12790621976","names":{"local":"Fabrikalar-4"},"altNames":[],"coord":[30.082823,39.899833],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n12790621976","coord":[30.083015,39.899717]},{"id":"t-n12790622001","coord":[30.082631,39.89995]}],"interchangeSec":68,"interchangeBasis":"estimated","sourceIds":["osm:n12790621976","osm:n12790622001"]},
+{"id":"t-n12790621968","names":{"local":"Taşıyıcılar"},"altNames":[],"coord":[30.087021,39.898589],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n12790621968"]}
+],
+"services":[
+{"id":"tram-1.1","lineId":"tram-1","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19","status":"open","headsign":"Adliye","sourceIds":["osm:r19044154","osm:r19044155"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"tram-1":"0,1,118,722,0;1,2,68,266,0;2,3,69,275,0;3,4,60,199,0;4,5,67,259,0;5,6,61,207,0;6,7,59,191,0;7,8,71,301,0;8,9,70,286,0;9,10,70,285,0;10,11,64,234,0;11,12,56,161,0;12,13,88,453,0;13,14,69,277,0;14,15,96,523,0;15,16,74,328,0;16,17,77,352,0;17,18,64,234,0;18,19,81,388,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","1 line(s) are mapped in one direction only.","20 of 20 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

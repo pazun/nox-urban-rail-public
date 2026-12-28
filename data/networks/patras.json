@@ -1,0 +1,53 @@
+{
+"schemaVersion":2,
+"id":"patras",
+"city":{"local":"Pátra","hr":"Patras","hu":"Pátra","ja":"パトラ","kk":"Патры","ko":"파트라","nb":"Patras","nl":"Patras","pt":"Pátras","ro":"Patras","sr":"Патра","sv":"Patras","tr":"Patras","uk":"Патри","en":"Patras","it":"Patrasso","he":"פטרס","fr":"Patras","cs":"Patra","sk":"Patra","pl":"Patras","ru":"Патры","zh":"帕特雷","ar":"بتراس","bg":"Патра","da":"Patras","de":"Patras","el":"Πάτρα","es":"Patras","fa":"پاتراس","fi":"Patras"},
+"country":"GR",
+"timezone":"Europe/Athens",
+"population":168034,
+"names":{"local":"Patras"},
+"aliases":[],
+"center":[21.6997,38.21751],
+"operators":[
+{"id":"hellenic-train","name":"Hellenic Train"}
+],
+"lines":[
+{"id":"1","ref":"Π1","names":{"en":"Train Π1","local":"Προαστιακός Π1","fr":"Train Π1"},"mode":"commuter","status":"open","color":"#f7ad41","style":"solid","operatorId":"hellenic-train","sourceIds":["osm:r11748541"]},
+{"id":"2","ref":"Π2","names":{"en":"Train Π2","local":"Προαστιακός Π2","fr":"Train Π2"},"mode":"commuter","status":"open","color":"#81609f","style":"solid","operatorId":"hellenic-train","sourceIds":["osm:r11748540"]}
+],
+"stations":[
+{"id":"r-n9721698907","names":{"local":"Άγιος Ανδρέας","en":"Agios Andreas","fr":"Saint-André"},"altNames":[],"coord":[21.727155,38.239404],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n9721698907","coord":[21.727191,38.239401]},{"id":"r-n9721698908","coord":[21.727119,38.239408]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n9721698907","osm:n9721698908"]},
+{"id":"r-n457129115","names":{"local":"Πάτρα","en":"Patras","ar":"باتراس","fr":"Patras","de":"Patras","it":"Patrasso"},"altNames":[],"coord":[21.735025,38.249911],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n457129115"]},
+{"id":"r-n9721698905","names":{"local":"Παναχαϊκή","en":"Panachaiki"},"altNames":[],"coord":[21.742317,38.262395],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n9721698905"]},
+{"id":"r-n2754857275","names":{"local":"Αγυιά","en":"Agyia"},"altNames":[],"coord":[21.747209,38.271058],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n2754857275"]},
+{"id":"r-n63116766","names":{"local":"Μποζαϊτικα","en":"Bozaitika"},"altNames":[],"coord":[21.764505,38.281371],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n63116766"]},
+{"id":"r-n63116799","names":{"local":"Καστελόκαμπος","en":"Kastelokampos","de":"Kastelokampos"},"altNames":[],"coord":[21.771462,38.291455],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n63116799"]},
+{"id":"r-n63116844","names":{"local":"Ρίο","en":"Rio","fr":"Rio","de":"Rio"},"altNames":[],"coord":[21.777549,38.29818],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n63116844"]},
+{"id":"r-n296339021","names":{"local":"Κάτω Αχαΐα","en":"Kato Achaia","ru":"Като-Ахая","fr":"Kato Achaïe","de":"Kato Achea"},"altNames":[],"coord":[21.56145,38.145917],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n296339021"]},
+{"id":"r-n7270702928","names":{"local":"Αλυσσός","en":"Alyssos"},"altNames":[],"coord":[21.590142,38.143036],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n7270702928"]},
+{"id":"r-n7270702927","names":{"local":"Καμίνια","en":"Kaminia"},"altNames":[],"coord":[21.621164,38.147815],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n7270702927"]},
+{"id":"r-n7270702926","names":{"local":"Τσουκαλέικα","en":"Tsoukaleika"},"altNames":[],"coord":[21.646787,38.156342],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n7270702926"]},
+{"id":"r-n7270702925","names":{"local":"Βραχνέικα","en":"Vrachneika"},"altNames":[],"coord":[21.672123,38.165783],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q87482164","sourceIds":["osm:n7270702925"]},
+{"id":"r-n7270702924","names":{"local":"Μιντιλόγλι","en":"Mintilogli"},"altNames":[],"coord":[21.690399,38.188722],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n7270702924"]},
+{"id":"r-n7270702923","names":{"local":"Παραλία Πατρών","en":"Paralia Patron"},"altNames":[],"coord":[21.705482,38.202393],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n7270702923"]},
+{"id":"r-n7271325948","names":{"local":"Ιτιές","en":"Ities"},"altNames":[],"coord":[21.718421,38.211771],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n7271325948"]},
+{"id":"r-n7271325947","names":{"local":"Ανθείας","en":"Antheias"},"altNames":[],"coord":[21.723965,38.224568],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n7271325947"]}
+],
+"services":[
+{"id":"2.1","lineId":"2","stations":"0,1,2,3,4,5,6","status":"open","headsign":"Ρίο","sourceIds":["osm:r1769849"]},
+{"id":"2.2","lineId":"2","stations":"6,5,4,3,2,1,0","status":"open","headsign":"Άγιος Ανδρέας","sourceIds":["osm:r11748539"]},
+{"id":"1.1","lineId":"1","stations":"7,8,9,10,11,12,13,14,15,0","status":"open","headsign":"Άγιος Ανδρέας","sourceIds":["osm:r11748537"]},
+{"id":"1.2","lineId":"1","stations":"0,15,14,13,12,11,10,9,8,7","status":"open","headsign":"Κάτω Αχαΐα","sourceIds":["osm:r11748538"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"1":"7,8,194,2530,0;8,9,210,2874,0;9,10,194,2531,0;10,11,195,2532,0;11,12,218,3041,0;12,13,172,2037,0;13,14,151,1571,0;14,15,148,1510,0;15,0,156,1690,0;0,15,156,1690,0;15,14,148,1510,0;14,13,151,1571,0;13,12,172,2037,0;12,11,218,3041,0;11,10,195,2532,0;10,9,194,2531,0;9,8,210,2874,0;8,7,194,2530,0",
+"2":"0,1,149,1528,0;1,2,150,1555,0;2,3,128,1077,0;3,4,167,1919,0;4,5,138,1279,0;5,6,121,922,0;6,5,121,922,0;5,4,138,1279,0;4,3,167,1919,0;3,2,128,1077,0;2,1,150,1555,0;1,0,149,1528,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","16 of 16 stations have no step-free access information."],"updated":"2026-12-25"}
+}

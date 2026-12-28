@@ -1,0 +1,49 @@
+{
+"schemaVersion":2,
+"id":"bergamo",
+"city":{"local":"Bergamo","en":"Bergamo"},
+"country":"IT",
+"timezone":"Europe/Rome",
+"population":121200,
+"names":{"local":"Bergamo"},
+"aliases":[],
+"center":[9.72446,45.72236],
+"operators":[
+{"id":"teb","name":"TEB"}
+],
+"lines":[
+{"id":"t1","ref":"T1","names":{"local":"Linea T1"},"mode":"tram","status":"open","color":"#fdec4a","style":"solid","operatorId":"teb","sourceIds":["osm:r15022247"]}
+],
+"stations":[
+{"id":"t-n1921981398","names":{"local":"Bergamo FS"},"altNames":[],"coord":[9.676493,45.69139],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1921981398"]},
+{"id":"t-n1921764611","names":{"local":"BG Borgo Palazzo"},"altNames":[],"coord":[9.684852,45.695036],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1921764611","coord":[9.684997,45.695181]},{"id":"t-n1921978390","coord":[9.684707,45.69489]}],"interchangeSec":66,"interchangeBasis":"estimated","sourceIds":["osm:n1921764611","osm:n1921978390"]},
+{"id":"t-n1921977307","names":{"local":"BG San Fermo"},"altNames":[],"coord":[9.687439,45.700698],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1921977307","coord":[9.687327,45.700493]},{"id":"t-n1921977310","coord":[9.687551,45.700902]}],"interchangeSec":74,"interchangeBasis":"estimated","sourceIds":["osm:n1921977307","osm:n1921977310"]},
+{"id":"t-n1921972095","names":{"local":"BG Bianzana"},"altNames":[],"coord":[9.690085,45.705372],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1921972095","coord":[9.68995,45.705178]},{"id":"t-n1921972096","coord":[9.690219,45.705566]}],"interchangeSec":74,"interchangeBasis":"estimated","sourceIds":["osm:n1921972095","osm:n1921972096"]},
+{"id":"t-n1921970948","names":{"local":"BG Redona"},"altNames":[],"coord":[9.693021,45.707705],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1921970948","coord":[9.693228,45.707798]},{"id":"t-n1921970949","coord":[9.692814,45.707612]}],"interchangeSec":65,"interchangeBasis":"estimated","sourceIds":["osm:n1921970948","osm:n1921970949"]},
+{"id":"t-n1921970071","names":{"local":"BG Negrisoli"},"altNames":[],"coord":[9.697468,45.710123],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1921970071","coord":[9.697733,45.710242]},{"id":"t-n1921970072","coord":[9.697203,45.710004]}],"interchangeSec":74,"interchangeBasis":"estimated","sourceIds":["osm:n1921970071","osm:n1921970072"]},
+{"id":"t-n1921969455","names":{"local":"BG Martinella"},"altNames":[],"coord":[9.701885,45.712305],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1921969455","coord":[9.701591,45.712226]},{"id":"t-n1921969458","coord":[9.702179,45.712383]}],"interchangeSec":74,"interchangeBasis":"estimated","sourceIds":["osm:n1921969455","osm:n1921969458"]},
+{"id":"t-n1921968185","names":{"local":"Torre Boldone"},"altNames":[],"coord":[9.708215,45.713684],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1921968185","coord":[9.707856,45.713627]},{"id":"t-n1921968191","coord":[9.708573,45.713741]}],"interchangeSec":82,"interchangeBasis":"estimated","sourceIds":["osm:n1921968185","osm:n1921968191"]},
+{"id":"t-n1921946715","names":{"local":"Ranica"},"altNames":[],"coord":[9.720941,45.722606],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1921946715","coord":[9.720713,45.722452]},{"id":"t-n1921946720","coord":[9.721168,45.72276]}],"interchangeSec":75,"interchangeBasis":"estimated","sourceIds":["osm:n1921946715","osm:n1921946720"]},
+{"id":"t-n1921941077","names":{"local":"Alzano Centro"},"altNames":[],"coord":[9.72896,45.730625],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1921941077","coord":[9.729134,45.730806]},{"id":"t-n1921941078","coord":[9.728786,45.730444]}],"interchangeSec":74,"interchangeBasis":"estimated","sourceIds":["osm:n1921941077","osm:n1921941078"]},
+{"id":"t-n1921938994","names":{"local":"Alzano Sopra"},"altNames":[],"coord":[9.739807,45.734904],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1921938994","coord":[9.740123,45.734987]},{"id":"t-n1921938997","coord":[9.73949,45.734821]}],"interchangeSec":78,"interchangeBasis":"estimated","sourceIds":["osm:n1921938994","osm:n1921938997"]},
+{"id":"t-n1921936525","names":{"local":"Nembro Camozzi"},"altNames":[],"coord":[9.753103,45.739035],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1921936525","coord":[9.752801,45.738957]},{"id":"t-n1921936526","coord":[9.753405,45.739113]}],"interchangeSec":75,"interchangeBasis":"estimated","sourceIds":["osm:n1921936525","osm:n1921936526"]},
+{"id":"t-n1921874315","names":{"local":"Nembro Centro"},"altNames":[],"coord":[9.761529,45.741642],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1921874315","coord":[9.761765,45.741699]},{"id":"t-n7154397682","coord":[9.761292,45.741586]}],"interchangeSec":65,"interchangeBasis":"estimated","sourceIds":["osm:n1921874315","osm:n7154397682"]},
+{"id":"t-n1921933006","names":{"local":"Nembro Saletti"},"altNames":[],"coord":[9.768598,45.744503],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1921933006","coord":[9.768423,45.744421]},{"id":"t-n1921933009","coord":[9.768773,45.744585]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1921933006","osm:n1921933009"]},
+{"id":"t-n1921897104","names":{"local":"Pradalunga"},"altNames":[],"coord":[9.780941,45.750457],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1921897104","coord":[9.780624,45.750326]},{"id":"t-n1921931898","coord":[9.781258,45.750588]}],"interchangeSec":82,"interchangeBasis":"estimated","sourceIds":["osm:n1921897104","osm:n1921931898"]},
+{"id":"t-n1921926113","names":{"local":"Albino"},"altNames":[],"coord":[9.79809,45.757691],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1921926113","coord":[9.798104,45.75768]},{"id":"t-n1921926116","coord":[9.798076,45.757703]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1921926113","osm:n1921926116"]}
+],
+"services":[
+{"id":"t1.1","lineId":"t1","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15","status":"open","headsign":"Albino","sourceIds":["osm:r399912"]},
+{"id":"t1.2","lineId":"t1","stations":"15,14,13,12,11,10,9,8,7,6,5,4,3,2,1,0","status":"open","headsign":"Bergamo","sourceIds":["osm:r2423981"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"t1":"0,1,125,785,0;1,2,112,662,0;2,3,100,560,0;3,4,77,352,0;4,5,87,438,0;5,6,85,422,0;6,7,95,516,0;7,8,195,1415,0;8,9,159,1092,0;9,10,147,985,0;10,11,164,1130,0;11,12,118,716,0;12,13,109,639,0;13,14,168,1168,0;14,15,212,1568,0;15,14,212,1568,0;14,13,168,1168,0;13,12,109,639,0;12,11,118,716,0;11,10,164,1130,0;10,9,147,985,0;9,8,159,1092,0;8,7,195,1415,0;7,6,95,516,0;6,5,85,422,0;5,4,87,438,0;4,3,77,352,0;3,2,100,560,0;2,1,112,662,0;1,0,125,785,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","16 of 16 stations have no step-free access information."],"updated":"2026-12-25"}
+}

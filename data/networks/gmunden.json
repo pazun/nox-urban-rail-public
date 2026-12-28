@@ -1,0 +1,46 @@
+{
+"schemaVersion":2,
+"id":"gmunden",
+"city":{"local":"Gmunden","en":"Gmunden","de":"Gmunden","sv":"Gmunden)"},
+"country":"AT",
+"timezone":"Europe/Vienna",
+"population":13142,
+"names":{"local":"Gmunden"},
+"aliases":[],
+"center":[13.79903,47.91897],
+"operators":[
+{"id":"stern-and-hafferl","name":"Stern & Hafferl"}
+],
+"lines":[
+{"id":"tram-161","ref":"161","names":{"local":"Lokalbahn 161: Gmunden-Vorchdorf"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"stern-and-hafferl","sourceIds":["osm:r2396714"]}
+],
+"stations":[
+{"id":"t-n5877901429","names":{"local":"Gmunden Engelhof"},"altNames":[],"coord":[13.819125,47.923328],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n5877901429","ref":"1","coord":[13.819125,47.923328],"wheelchair":"yes"}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5877901429"]},
+{"id":"t-n264120473","names":{"local":"Lembergweg"},"altNames":["Gmunden Lembergweg"],"coord":[13.818421,47.917427],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n264120473"]},
+{"id":"t-n5143729622","names":{"local":"Schloss Weyer"},"altNames":["Gmunden Schloss Weyer"],"coord":[13.81109,47.915407],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5143729622"]},
+{"id":"t-n2944019307","names":{"local":"Gmunden Seebahnhof"},"altNames":[],"coord":[13.805554,47.916439],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n2944019307","coord":[13.805381,47.916396],"wheelchair":"yes"},{"id":"t-n5877901430","coord":[13.805726,47.916482],"wheelchair":"yes"}],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q124324883","sourceIds":["osm:n2944019307","osm:n5877901430"]},
+{"id":"t-n2272629880","names":{"local":"Klosterplatz"},"altNames":[],"coord":[13.803847,47.917711],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n2272629880","coord":[13.803817,47.91769],"wheelchair":"yes"},{"id":"t-n3892262564","coord":[13.803878,47.917732],"wheelchair":"yes"}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n2272629880","osm:n3892262564"]},
+{"id":"t-n4361622839","names":{"local":"Rathausplatz"},"altNames":[],"coord":[13.799933,47.918368],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n4361622839","coord":[13.799931,47.918349],"wheelchair":"yes"},{"id":"t-n4361622850","coord":[13.799934,47.918387],"wheelchair":"yes"}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4361622839","osm:n4361622850"]},
+{"id":"t-n2659926222","names":{"local":"Franz-Josef-Platz"},"altNames":[],"coord":[13.797166,47.917412],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n2659926222","coord":[13.797223,47.917593],"wheelchair":"yes"},{"id":"t-n3896395656","coord":[13.797109,47.91723],"wheelchair":"yes"}],"interchangeSec":67,"interchangeBasis":"estimated","sourceIds":["osm:n2659926222","osm:n3896395656"]},
+{"id":"t-n597134979","names":{"local":"Bezirkshauptmannschaft"},"altNames":[],"coord":[13.794824,47.916218],"status":"open","wheelchair":"limited","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n597134979"]},
+{"id":"t-n4058068485","names":{"local":"Kuferzeile"},"altNames":[],"coord":[13.7907,47.915694],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4058068485"]},
+{"id":"t-n597134959","names":{"local":"Tennisplatz"},"altNames":[],"coord":[13.787557,47.917791],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n597134959","ref":"2","coord":[13.787583,47.917807]},{"id":"t-n597134961","ref":"2","coord":[13.787531,47.917774]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n597134959","osm:n597134961"]},
+{"id":"t-n597134967","names":{"local":"Rosenkranz"},"altNames":[],"coord":[13.787334,47.920687],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n597134967"]},
+{"id":"t-n597135032","names":{"local":"Gmundner Keramik"},"altNames":[],"coord":[13.787587,47.924077],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n597135032"]},
+{"id":"t-n3515751439","names":{"local":"Hauptbahnhof"},"altNames":[],"coord":[13.784284,47.926067],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3515751439"]}
+],
+"services":[
+{"id":"tram-161.1","lineId":"tram-161","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12","status":"open","headsign":"Gmunden Bahnhof","platforms":["1","","","","","","","","","2","","",""],"sourceIds":["osm:r367053"]},
+{"id":"tram-161.2","lineId":"tram-161","stations":"12,11,10,9,8,7,6,5,4,3,2,1,0","status":"open","headsign":"Gmunden Engelhof","platforms":["","","","2","","","","","","","","","1"],"sourceIds":["osm:r8636191"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"tram-161":"0,1,113,671,0;1,2,124,775,0;2,3,92,488,0;3,4,65,241,0;4,5,74,321,0;5,6,64,238,0;6,7,63,227,0;7,8,73,317,0;8,9,81,385,0;9,10,74,324,0;10,11,80,381,0;11,12,84,411,0;12,11,84,411,0;11,10,80,381,0;10,9,74,324,0;9,8,81,385,0;8,7,73,317,0;7,6,63,227,0;6,5,64,238,0;5,4,74,321,0;4,3,65,241,0;3,2,92,488,0;2,1,124,775,0;1,0,113,671,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","3 of 13 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

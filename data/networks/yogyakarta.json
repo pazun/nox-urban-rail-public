@@ -1,0 +1,52 @@
+{
+"schemaVersion":2,
+"id":"yogyakarta",
+"city":{"local":"Yogyakarta","en":"Yogyakarta","cs":"Yogyakarta","el":"Γιογκιακάρτα","fr":"Yogyakarta","nl":"Yogyakarta","ru":"Джокьякарта","sv":"Yogyakarta","es":"Yogyakarta","bg":"Джокякарта","de":"Yogyakarta","fa":"یوگیاکارتا","fi":"Yogyakarta","hr":"Yogyakarta","hu":"Yogyakarta","it":"Yogyakarta","ko":"욕야카르타","nb":"Yogyakarta","pl":"Yogyakarta","ro":"Yogyakarta","sk":"Yogyakarta","sr":"Џогџакарта","uk":"Джок'якарта","ar":"يوغياكارتا","da":"Yogyakarta","he":"יוגיאקרטה","ja":"ジョグジャカルタ市","pt":"Joguejacarta","tr":"Yogyakarta","zh":"日惹"},
+"country":"ID",
+"timezone":"Asia/Jakarta",
+"population":375699,
+"names":{"local":"Yogyakarta"},
+"aliases":[],
+"center":[110.56699,-7.69744],
+"operators":[
+{"id":"kai-commuter","name":"KAI Commuter"}
+],
+"lines":[
+{"id":"y","ref":"Y","names":{"local":"Yogyakarta Line"},"mode":"commuter","status":"open","color":"#43a2c5","style":"solid","operatorId":"kai-commuter","sourceIds":["osm:r13576926"]},
+{"id":"ya","ref":"YA","names":{"local":"Kereta Api Bandara YIA","en":"YIA Airport Train"},"mode":"commuter","status":"open","color":"#6fbe44","style":"solid","operatorId":"kai-commuter","sourceIds":["osm:r17992377"]}
+],
+"stations":[
+{"id":"r-n10765076694","names":{"local":"Yogyakarta"},"altNames":[],"coord":[110.363278,-7.789478],"status":"open","code":"YK","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n10765076694","coord":[110.364256,-7.789527]},{"id":"r-n4986682551","coord":[110.364247,-7.789585]},{"id":"r-n4986682550","coord":[110.362303,-7.789428]},{"id":"r-n11885672577","coord":[110.362306,-7.789374]}],"interchangeSec":271,"interchangeBasis":"estimated","sourceIds":["osm:n10765076694","osm:n4986682551","osm:n4986682550","osm:n11885672577"]},
+{"id":"r-n12148139268","names":{"local":"Wates"},"altNames":[],"coord":[110.156975,-7.859673],"status":"open","code":"WT","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"r-n12148139268","coord":[110.15594,-7.859964]},{"id":"r-n1262693003","coord":[110.158009,-7.859382],"wheelchair":"yes"}],"interchangeSec":290,"interchangeBasis":"estimated","sourceIds":["osm:n12148139268","osm:n1262693003"]},
+{"id":"r-n9155303918","names":{"local":"Yogyakarta International Airport","zh":"日惹国际机场"},"altNames":[],"coord":[110.061311,-7.897419],"status":"open","code":"YIA","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n9155303918","coord":[110.060622,-7.897135]},{"id":"r-n9155303919","coord":[110.062001,-7.897704]}],"interchangeSec":225,"interchangeBasis":"estimated","sourceIds":["osm:n9155303918","osm:n9155303919"]},
+{"id":"r-n12158255730","names":{"local":"Palur"},"altNames":[],"coord":[110.875202,-7.568217],"status":"open","code":"PL","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n12158255730","coord":[110.874311,-7.568533]},{"id":"r-n12158255731","coord":[110.876092,-7.5679]}],"interchangeSec":265,"interchangeBasis":"estimated","sourceIds":["osm:n12158255730","osm:n12158255731"]},
+{"id":"r-n12153192833","names":{"local":"Solo Jebres"},"altNames":[],"coord":[110.839437,-7.562],"status":"open","code":"SK","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n12153192833","coord":[110.838476,-7.561636]},{"id":"r-n12153192837","coord":[110.840397,-7.562364]}],"interchangeSec":281,"interchangeBasis":"estimated","sourceIds":["osm:n12153192833","osm:n12153192837"]},
+{"id":"r-n12101937747","names":{"local":"Solo Balapan"},"altNames":[],"coord":[110.821523,-7.556713],"status":"open","code":"SLO","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n12101937747","coord":[110.822273,-7.556556]},{"id":"r-n12101937752","coord":[110.820774,-7.55687]}],"interchangeSec":229,"interchangeBasis":"estimated","sourceIds":["osm:n12101937747","osm:n12101937752"]},
+{"id":"r-n12151269552","names":{"local":"Purwosari"},"altNames":[],"coord":[110.79659,-7.561423],"status":"open","code":"PWS","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n12151269552","coord":[110.795776,-7.561502]},{"id":"r-n3361718437","coord":[110.797403,-7.561344]}],"interchangeSec":239,"interchangeBasis":"estimated","sourceIds":["osm:n12151269552","osm:n3361718437"]},
+{"id":"r-n12151219303","names":{"local":"Gawok"},"altNames":[],"coord":[110.744671,-7.589389],"status":"open","code":"GW","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n12151219303","coord":[110.745376,-7.588945]},{"id":"r-n12151219304","coord":[110.743966,-7.589834]}],"interchangeSec":242,"interchangeBasis":"estimated","sourceIds":["osm:n12151219303","osm:n12151219304"]},
+{"id":"r-n11210618071","names":{"local":"Delanggu"},"altNames":[],"coord":[110.706417,-7.622561],"status":"open","code":"DL","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n11210618071","coord":[110.706826,-7.622077]},{"id":"r-n12151219292","coord":[110.706007,-7.623045]}],"interchangeSec":203,"interchangeBasis":"estimated","sourceIds":["osm:n11210618071","osm:n12151219292"]},
+{"id":"r-n12151219137","names":{"local":"Ceper"},"altNames":[],"coord":[110.674564,-7.669199],"status":"open","code":"CE","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n12151219137","coord":[110.673898,-7.669583]},{"id":"r-n12151219138","coord":[110.67523,-7.668814]}],"interchangeSec":229,"interchangeBasis":"estimated","sourceIds":["osm:n12151219137","osm:n12151219138"]},
+{"id":"r-n12150558900","names":{"local":"Klaten"},"altNames":[],"coord":[110.603023,-7.71241],"status":"open","code":"KT","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n12150558900","coord":[110.603721,-7.712069]},{"id":"r-n12150558901","coord":[110.602325,-7.712752]}],"interchangeSec":231,"interchangeBasis":"estimated","sourceIds":["osm:n12150558900","osm:n12150558901"]},
+{"id":"r-n12150558855","names":{"local":"Srowot"},"altNames":[],"coord":[110.549595,-7.741231],"status":"open","code":"SWT","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n12150558855","coord":[110.548876,-7.741593]},{"id":"r-n12150558856","coord":[110.550314,-7.740869]}],"interchangeSec":237,"interchangeBasis":"estimated","sourceIds":["osm:n12150558855","osm:n12150558856"]},
+{"id":"r-n12150558830","names":{"local":"Brambanan"},"altNames":[],"coord":[110.500405,-7.756629],"status":"open","code":"BBN","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n12150558830","coord":[110.499602,-7.756529]},{"id":"r-n12150558831","coord":[110.501209,-7.756729]}],"interchangeSec":237,"interchangeBasis":"estimated","sourceIds":["osm:n12150558830","osm:n12150558831"]},
+{"id":"r-n12150452036","names":{"local":"Maguwo"},"altNames":[],"coord":[110.436553,-7.785121],"status":"open","code":"MGW","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n12150452036","coord":[110.437066,-7.785142]},{"id":"r-n12150452037","coord":[110.43604,-7.785101]}],"interchangeSec":178,"interchangeBasis":"estimated","sourceIds":["osm:n12150452036","osm:n12150452037"]},
+{"id":"r-n12150446243","names":{"local":"Lempuyangan"},"altNames":[],"coord":[110.37529,-7.790146],"status":"open","code":"LPN","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n12150446243","coord":[110.374117,-7.790238]},{"id":"r-n12150446300","coord":[110.376463,-7.790054]}],"interchangeSec":311,"interchangeBasis":"estimated","sourceIds":["osm:n12150446243","osm:n12150446300"]}
+],
+"services":[
+{"id":"ya.1","lineId":"ya","stations":"0,1,2","status":"open","headsign":"Yogyakarta International Airport","sourceIds":["osm:r17992375"]},
+{"id":"ya.2","lineId":"ya","stations":"2,1,0","status":"open","headsign":"Yogyakarta","sourceIds":["osm:r17992376"]},
+{"id":"y.1","lineId":"y","stations":"3,4,5,6,7,8,9,10,11,12,13,14,0","status":"open","headsign":"Yogyakarta","sourceIds":["osm:r17996053"]},
+{"id":"y.2","lineId":"y","stations":"0,14,13,12,11,10,9,8,7,6,5,4,3","status":"open","headsign":"Palur","sourceIds":["osm:r17996054"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"ya":"0,1,1358,28119,0;1,2,627,12040,0;2,1,627,12040,0;1,0,1358,28119,0",
+"y":"3,4,267,4128,0;4,5,178,2169,0;5,6,207,2798,0;6,7,380,6619,0;7,8,337,5663,0;8,9,365,6292,0;9,10,500,9261,0;10,11,384,6702,0;11,12,348,5900,0;12,13,442,7968,0;13,14,387,6772,0;14,0,140,1330,0;0,14,140,1330,0;14,13,387,6772,0;13,12,442,7968,0;12,11,348,5900,0;11,10,384,6702,0;10,9,500,9261,0;9,8,365,6292,0;8,7,337,5663,0;7,6,380,6619,0;6,5,207,2798,0;5,4,178,2169,0;4,3,267,4128,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","14 of 15 stations have no step-free access information."],"updated":"2026-12-25"}
+}

@@ -1,0 +1,37 @@
+{
+"schemaVersion":2,
+"id":"llandudno",
+"city":{"local":"Llandudno","zh":"蘭迪德諾","ru":"Лландидно","ar":"خلنددنو","bg":"Ландидно","el":"Λαντούντνο","fa":"ساندیدنو","he":"ל'אנדידנו","ja":"スランディドノ","ko":"란디드노","uk":"Лландадно","en":"Llandudno"},
+"country":"GB",
+"timezone":"Europe/London",
+"population":15371,
+"names":{"local":"Llandudno"},
+"aliases":[],
+"center":[-3.84449,53.33018],
+"operators":[
+{"id":"conwy-county-borough-council","name":"Conwy County Borough Council"}
+],
+"lines":[
+{"id":"great-orme-tramway","ref":"Great Orme Tramway","names":{"local":"Great Orme Tramway"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"conwy-county-borough-council","heritage":true,"sourceIds":["osm:r16234418"]}
+],
+"stations":[
+{"id":"t-n474764582","names":{"local":"Halfway Station (Lower Section)"},"altNames":[],"coord":[-3.843494,53.330571],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n474764582"]},
+{"id":"t-n298820079","names":{"local":"Victoria Station"},"altNames":[],"coord":[-3.835602,53.32727],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n298820079"]},
+{"id":"t-n474764534","names":{"local":"Halfway Station (Upper Section)"},"altNames":[],"coord":[-3.844352,53.330719],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n474764534"]},
+{"id":"t-n474764512","names":{"local":"Summit Station"},"altNames":[],"coord":[-3.854511,53.332158],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q27957418","sourceIds":["osm:n474764512"]}
+],
+"services":[
+{"id":"great-orme-tramway.1","lineId":"great-orme-tramway","stations":"0,1","status":"open","headsign":"Halfway Station","sourceIds":["osm:r575019"]},
+{"id":"great-orme-tramway.2","lineId":"great-orme-tramway","stations":"2,3","status":"open","sourceIds":["osm:r575020"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"great-orme-tramway":"0,1,119,728,0;2,3,118,722,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","4 of 4 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

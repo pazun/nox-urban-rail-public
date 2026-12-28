@@ -1,0 +1,15 @@
+{
+"schemaVersion":2,
+"networkId":"liaoyuan",
+"origin":"generated",
+"nodes":[
+{"id":"t-n14166854213","stations":["t-n14166854213"],"x":112,"y":0},
+{"id":"t-n14166854214","stations":["t-n14166854214"],"x":56,"y":0},
+{"id":"t-n14166854215","stations":["t-n14166854215"],"x":0,"y":0}
+],
+"edges":[
+{"a":"t-n14166854213","b":"t-n14166854214","lines":["2"],"points":[]},
+{"a":"t-n14166854214","b":"t-n14166854215","lines":["2"],"points":[]}
+],
+"labels":{}
+}

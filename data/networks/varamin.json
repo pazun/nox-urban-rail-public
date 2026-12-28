@@ -1,0 +1,49 @@
+{
+"schemaVersion":2,
+"id":"varamin",
+"city":{"local":"Varāmīn","en":"Varamin","ru":"Варамин","ar":"ورامين","de":"Varāmīn","fa":"ورامین","fi":"Varamin","fr":"Varamin","he":"וראמין","hr":"Varamin","hu":"Varámin","it":"Varamin","ja":"ヴァラーミーン","kk":"Варамин","ko":"바라민","nb":"Varamin","nl":"Varamin","pl":"Waramin","ro":"Varamin","sv":"Varamin","tr":"Veramin","zh":"瓦拉明"},
+"country":"IR",
+"timezone":"Asia/Tehran",
+"population":225628,
+"names":{"local":"Varamin"},
+"aliases":[],
+"center":[51.67235,35.40337],
+"operators":[
+{"id":"rai","name":"RAI"}
+],
+"lines":[
+{"id":"918","ref":"918","names":{"en":"Tehran","local":"918"},"mode":"commuter","status":"open","color":"#c99700","style":"solid","operatorId":"rai","openingHours":"Mo-Su","sourceIds":["osm:r19986819"]},
+{"id":"919","ref":"919","names":{"en":"Tehran","local":"919"},"mode":"commuter","status":"open","color":"#c99700","style":"solid","operatorId":"rai","openingHours":"Mo-Su","sourceIds":["osm:r19986819"]},
+{"id":"tehran-garmsar-commuter-rail","ref":"تهران-پرند","names":{"en":"Tehran-Garmsar Commuter Rail","local":"تهران-پرند"},"mode":"commuter","status":"open","color":"#c99700","style":"solid","operatorId":"rai","sourceIds":["osm:r12319115"]}
+],
+"stations":[
+{"id":"r-n13393175093","names":{"local":"ری","en":"Rey"},"altNames":[],"coord":[51.424922,35.58074],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n13393175093","coord":[51.424943,35.580743]},{"id":"r-n8425526448","coord":[51.424901,35.580737]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n13393175093","osm:n8425526448"]},
+{"id":"r-n5830261904","names":{"local":"قرچک","en":"Qarchak"},"altNames":[],"coord":[51.565513,35.428529],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n5830261904","coord":[51.565531,35.428539]},{"id":"r-n5830261905","coord":[51.565495,35.428519]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n5830261904","osm:n5830261905"]},
+{"id":"r-n8425526548","names":{"local":"باقرآباد","en":"Bagher Abad"},"altNames":[],"coord":[51.583686,35.40326],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n8425526548"]},
+{"id":"r-n1380788514","names":{"local":"ورامین","en":"Varamin"},"altNames":[],"coord":[51.644531,35.335216],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n1380788514","coord":[51.644469,35.335172]},{"id":"r-n8425526552","coord":[51.644593,35.33526]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n1380788514","osm:n8425526552"]},
+{"id":"r-n6042697654","names":{"local":"پیشوا","en":"Pishva"},"altNames":[],"coord":[51.721114,35.289708],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n6042697654","ref":"1","coord":[51.721201,35.289763]},{"id":"r-n6867094994","coord":[51.721026,35.289653]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n6042697654","osm:n6867094994"]},
+{"id":"r-n9996891881","names":{"local":"گرمسار","en":"Garmsar"},"altNames":[],"coord":[52.309748,35.235932],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n9996891881"]},
+{"id":"r-n9876492671","names":{"local":"تهران","en":"Tehran"},"altNames":[],"coord":[51.397752,35.657724],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n9876492671","coord":[51.397762,35.657781]},{"id":"r-n9876492672","coord":[51.397743,35.657666]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n9876492671","osm:n9876492672"]},
+{"id":"r-n13393175094","names":{"local":"امامزاده","en":"Emamzadeh"},"altNames":[],"coord":[51.7315,35.295836],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n13393175094","coord":[51.731522,35.295831]},{"id":"r-n8422982922","coord":[51.731478,35.295841]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n13393175094","osm:n8422982922"]}
+],
+"services":[
+{"id":"tehran-garmsar-commuter-rail.1","lineId":"tehran-garmsar-commuter-rail","stations":"0,1,2,3,4,5","status":"open","headsign":"گرمسار","sourceIds":["osm:r12319115"]},
+{"id":"tehran-garmsar-commuter-rail.2","lineId":"tehran-garmsar-commuter-rail","stations":"5,4,3,2,1,0","status":"open","sourceIds":["osm:r12319115#reverse"]},
+{"id":"918.1","lineId":"918","stations":"6,0,1,3,4,7","status":"open","headsign":"امامزاده","platforms":["","","","","1",""],"sourceIds":["osm:r19986816"]},
+{"id":"918.2","lineId":"918","stations":"7,4,3,1,0,6","status":"open","sourceIds":["osm:r19986816#reverse"]},
+{"id":"919.1","lineId":"919","stations":"@3:0:6","status":"open","headsign":"تهران","platforms":["","1","","","",""],"sourceIds":["osm:r19986818"]},
+{"id":"919.2","lineId":"919","stations":"@2:0:6","status":"open","sourceIds":["osm:r19986818#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"918":"6,0,532,9961,0;0,1,1050,21352,0;1,3,655,12668,0;3,4,480,8809,0;4,7,163,1844,0;7,4,163,1844,0;4,3,480,8809,0;3,1,655,12668,0;1,0,1050,21352,0;0,6,532,9961,0",
+"919":"7,4,163,1845,0;4,3,480,8810,0;3,1,655,12667,0;1,0,1050,21351,0;0,6,532,9967,0;6,0,532,9967,0;0,1,1050,21351,0;1,3,655,12667,0;3,4,480,8810,0;4,7,163,1845,0",
+"tehran-garmsar-commuter-rail":"0,1,1050,21352,0;1,2,223,3168,0;2,3,507,9410,0;3,4,480,8809,0;4,5,2867,61331,0;5,4,2867,61331,0;4,3,480,8809,0;3,2,507,9410,0;2,1,223,3168,0;1,0,1050,21352,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","8 of 8 stations have no step-free access information."],"updated":"2026-12-25"}
+}

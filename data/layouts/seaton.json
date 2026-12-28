@@ -1,0 +1,15 @@
+{
+"schemaVersion":2,
+"networkId":"seaton",
+"origin":"generated",
+"nodes":[
+{"id":"t-n10983813312","stations":["t-n10983813312"],"x":0,"y":0},
+{"id":"t-n313304402","stations":["t-n313304402"],"x":0,"y":56},
+{"id":"t-n313304412","stations":["t-n313304412"],"x":0,"y":112}
+],
+"edges":[
+{"a":"t-n10983813312","b":"t-n313304402","lines":["seaton-tramway"],"points":[]},
+{"a":"t-n313304402","b":"t-n313304412","lines":["seaton-tramway"],"points":[]}
+],
+"labels":{}
+}

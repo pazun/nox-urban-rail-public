@@ -1,0 +1,43 @@
+{
+"schemaVersion":2,
+"id":"avignon",
+"city":{"local":"Avignon","it":"Avignone","en":"Avignon","ru":"Авиньон","fr":"Avignon","cs":"Avignon","nl":"Avignon","de":"Avignon","da":"Avignon","fi":"Avignon","hr":"Avignon","hu":"Avignon","nb":"Avignon","ro":"Avignon","sk":"Avignon","sv":"Avignon","tr":"Avignon","ar":"أفنيون","bg":"Авиньон","el":"Αβινιόν","es":"Aviñón","fa":"اوینیون","he":"אביניון","ja":"アヴィニョン","kk":"Авиньон","ko":"아비뇽","pl":"Awinion","pt":"Avinhão","sr":"Авињон","uk":"Авіньйон","zh":"亞維農"},
+"country":"FR",
+"timezone":"Europe/Paris",
+"population":89769,
+"names":{"local":"Avignon"},
+"aliases":[],
+"center":[4.81697,43.93449],
+"operators":[
+{"id":"tecelys","name":"Técélys"}
+],
+"lines":[
+{"id":"t1","ref":"T1","names":{"local":"Tram 1"},"mode":"tram","status":"open","color":"#363d42","style":"solid","operatorId":"tecelys","sourceIds":["osm:r10181950"]}
+],
+"stations":[
+{"id":"t-n6781346986","names":{"local":"St-Chamand"},"altNames":["St-Chamand - Plaine des Sports"],"coord":[4.841108,43.930724],"status":"open","opened":"2019-10-19","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n6781346986","coord":[4.841107,43.930709],"wheelchair":"yes"},{"id":"t-n7522565284","coord":[4.84111,43.930739],"wheelchair":"yes"}],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q76361091","sourceIds":["osm:n6781346986","osm:n7522565284"]},
+{"id":"t-n6781346985","names":{"local":"Barbière"},"altNames":["Barbière - Cap Sud"],"coord":[4.83409,43.930435],"status":"open","opened":"2019-10-19","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n6781346985","coord":[4.834091,43.930422],"wheelchair":"yes"},{"id":"t-n7522565283","coord":[4.834089,43.930448],"wheelchair":"yes"}],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q76361045","sourceIds":["osm:n6781346985","osm:n7522565283"]},
+{"id":"t-n6781295584","names":{"local":"Les Sources"},"altNames":[],"coord":[4.826124,43.930912],"status":"open","opened":"2019-10-19","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n6781295584","coord":[4.826111,43.930923],"wheelchair":"yes"},{"id":"t-n7522585890","coord":[4.826137,43.930901],"wheelchair":"yes"}],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q97386464","sourceIds":["osm:n6781295584","osm:n7522585890"]},
+{"id":"t-n7572410793","names":{"local":"Trillade"},"altNames":["Trillade - Médiathèque"],"coord":[4.819575,43.929351],"status":"open","opened":"2019-10-19","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n7572410793","coord":[4.819821,43.929366]},{"id":"t-n7572410794","coord":[4.819329,43.929337],"wheelchair":"yes"}],"interchangeSec":66,"interchangeBasis":"estimated","wikidata":"Q97386451","sourceIds":["osm:n7572410793","osm:n7572410794"]},
+{"id":"t-n6781295582","names":{"local":"Olivades"},"altNames":[],"coord":[4.813319,43.928712],"status":"open","opened":"2019-10-19","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n6781295582","coord":[4.813319,43.928699],"wheelchair":"yes"},{"id":"t-n7522585886","coord":[4.813319,43.928724]}],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q97386436","sourceIds":["osm:n6781295582","osm:n7522585886"]},
+{"id":"t-n6781295580","names":{"local":"Jouveau"},"altNames":["Jouveau - Stade Baizet"],"coord":[4.809686,43.931782],"status":"open","opened":"2019-10-19","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n6781295580","coord":[4.809717,43.932004],"wheelchair":"yes"},{"id":"t-n7522585885","coord":[4.809656,43.93156],"wheelchair":"yes"}],"interchangeSec":75,"interchangeBasis":"estimated","wikidata":"Q97386425","sourceIds":["osm:n6781295580","osm:n7522585885"]},
+{"id":"t-n6781295579","names":{"local":"Place St-Ruf"},"altNames":[],"coord":[4.810261,43.93639],"status":"open","opened":"2019-10-19","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n6781295579","coord":[4.810244,43.936392],"wheelchair":"yes"},{"id":"t-n7522585888","coord":[4.810277,43.936388],"wheelchair":"yes"}],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q97386419","sourceIds":["osm:n6781295579","osm:n7522585888"]},
+{"id":"t-n7503282779","names":{"local":"Arrousaire"},"altNames":["Arrousaire - St-Ruf"],"coord":[4.80957,43.940656],"status":"open","opened":"2019-10-19","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n7503282779","coord":[4.809606,43.940663],"wheelchair":"yes"},{"id":"t-n7503282780","coord":[4.809533,43.940648],"wheelchair":"yes"}],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q76360692","sourceIds":["osm:n7503282779","osm:n7503282780"]},
+{"id":"t-n6781295576","names":{"local":"Gare Centre"},"altNames":["Gare Centre - République"],"coord":[4.806002,43.942611],"status":"open","opened":"2019-10-19","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n6781295576","coord":[4.806,43.942596],"wheelchair":"yes"},{"id":"t-n7522585887","coord":[4.806004,43.942627],"wheelchair":"yes"}],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q76361061","sourceIds":["osm:n6781295576","osm:n7522585887"]},
+{"id":"t-n6781295575","names":{"local":"St-Roch"},"altNames":["St-Roch - Université des Métiers"],"coord":[4.799937,43.943278],"status":"open","opened":"2019-10-19","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n6781295575","coord":[4.799928,43.943266],"wheelchair":"yes"},{"id":"t-n7522585889","coord":[4.799945,43.943289],"wheelchair":"yes"}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6781295575","osm:n7522585889"]}
+],
+"services":[
+{"id":"t1.1","lineId":"t1","stations":"9,8,7,6,5,4,3,2,1,0","status":"open","headsign":"St-Chamand","sourceIds":["osm:r10181946"]},
+{"id":"t1.2","lineId":"t1","stations":"0,1,2,3,4,5,6,7,8,9","status":"open","headsign":"St-Roch","sourceIds":["osm:r10181947"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"t1":"9,8,93,495,0;8,7,85,426,0;7,6,91,480,0;6,5,95,516,0;5,4,112,666,0;4,3,94,506,0;3,2,101,569,0;2,1,117,710,0;1,0,106,614,0;0,1,106,614,0;1,2,117,710,0;2,3,101,569,0;3,4,94,506,0;4,5,112,666,0;5,6,95,516,0;6,7,91,480,0;7,8,85,426,0;8,9,93,495,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet."],"updated":"2026-12-25"}
+}

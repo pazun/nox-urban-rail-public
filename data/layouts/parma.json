@@ -1,0 +1,13 @@
+{
+"schemaVersion":2,
+"networkId":"parma",
+"origin":"generated",
+"nodes":[
+{"id":"t-n1992853547","stations":["t-n1992853547"],"x":56,"y":0},
+{"id":"t-n2757611846","stations":["t-n2757611846"],"x":0,"y":56}
+],
+"edges":[
+{"a":"t-n1992853547","b":"t-n2757611846","lines":["line"],"points":[]}
+],
+"labels":{}
+}

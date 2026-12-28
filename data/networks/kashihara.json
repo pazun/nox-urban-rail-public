@@ -1,0 +1,50 @@
+{
+"schemaVersion":2,
+"id":"kashihara",
+"city":{"local":"Kashihara-shi","en":"Kashihara","nl":"Kashihara","ru":"Касихара","ar":"كاشيهارا","bg":"Кашихара","cs":"Kašihara","da":"Kashihara","de":"Kashihara","el":"Κασιχάρα","es":"Kashihara","fa":"کاشیهارا","fi":"Kashihara","fr":"Kashihara","hu":"Kasihara","it":"Kashihara","ja":"橿原市","ko":"가시하라시","nb":"Kashihara","pl":"Kashihara","pt":"Kashihara","ro":"Kashihara","sr":"Кашихара","sv":"Kashihara","tr":"Kashihara","uk":"Кашіхара","zh":"橿原市","he":"קאשיהארה"},
+"country":"JP",
+"timezone":"Asia/Tokyo",
+"population":124521,
+"names":{"local":"Kashihara"},
+"aliases":[],
+"center":[135.74108,34.54596],
+"operators":[
+{"id":"op-1","name":"Kintetsu Railway"},
+{"id":"op-2","name":"Kintetsu Railway"}
+],
+"lines":[
+{"id":"i","ref":"I","names":{"local":"近畿日本鉄道田原本線 普通","en":"Kintetsu Tawaramoto Line Local"},"mode":"commuter","status":"open","color":"#fab202","style":"solid","operatorId":"op-2","sourceIds":["osm:r11965814"]},
+{"id":"p","ref":"P","names":{"local":"近畿日本鉄道御所線 普通","en":"Kintetsu Gose Line Local"},"mode":"commuter","status":"open","color":"#028e46","style":"solid","operatorId":"op-1","sourceIds":["osm:r11949789"]}
+],
+"stations":[
+{"id":"r-n7543912111","names":{"local":"新王寺","en":"Shin-Oji"},"altNames":[],"coord":[135.704737,34.597705],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n7543912111"]},
+{"id":"r-n335845824","names":{"local":"大輪田","en":"Owada","ko":"오와다"},"altNames":[],"coord":[135.720123,34.589203],"status":"open","wheelchair":"no","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"r-n335845824","coord":[135.720136,34.58924],"wheelchair":"no"},{"id":"r-n8182542883","coord":[135.720111,34.589166],"wheelchair":"no"}],"interchangeSec":120,"interchangeBasis":"estimated","wikidata":"Q11439290","sourceIds":["osm:n335845824","osm:n8182542883"]},
+{"id":"r-n335845466","names":{"local":"佐味田川","en":"Samitagawa","ko":"사미타가와"},"altNames":[],"coord":[135.731079,34.585286],"status":"open","wheelchair":"no","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q7409577","sourceIds":["osm:n335845466"]},
+{"id":"r-n335846019","names":{"local":"池部","en":"Ikebe","ko":"이케베"},"altNames":[],"coord":[135.737564,34.57869],"status":"open","wheelchair":"no","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q11552292","sourceIds":["osm:n335846019"]},
+{"id":"r-n335845348","names":{"local":"箸尾","en":"Hashio","ko":"하시오"},"altNames":[],"coord":[135.751468,34.570228],"status":"open","wheelchair":"no","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"r-n335845348","coord":[135.751463,34.570211],"wheelchair":"no"},{"id":"r-n8182542880","coord":[135.751474,34.570246],"wheelchair":"no"}],"interchangeSec":120,"interchangeBasis":"estimated","wikidata":"Q5679039","sourceIds":["osm:n335845348","osm:n8182542880"]},
+{"id":"r-n335845289","names":{"local":"但馬","en":"Tajima","ko":"다지마"},"altNames":[],"coord":[135.76808,34.569414],"status":"open","wheelchair":"no","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q11381640","sourceIds":["osm:n335845289"]},
+{"id":"r-n335845263","names":{"local":"黒田","en":"Kuroda","ko":"구로다"},"altNames":[],"coord":[135.777498,34.568536],"status":"open","wheelchair":"no","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q11678723","sourceIds":["osm:n335845263"]},
+{"id":"r-n335845403","names":{"local":"西田原本","en":"Nishi-Tawaramoto","ko":"니시타와라모토"},"altNames":[],"coord":[135.789593,34.553889],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"r-n335845403","coord":[135.789643,34.553894],"wheelchair":"yes"},{"id":"r-n8182542885","coord":[135.789543,34.553885]}],"interchangeSec":120,"interchangeBasis":"estimated","wikidata":"Q7040425","sourceIds":["osm:n335845403","osm:n8182542885"]},
+{"id":"r-n416051146","names":{"local":"近鉄御所","en":"Kintetsu Gose","ko":"긴테쓰고세"},"altNames":[],"coord":[135.732437,34.464613],"status":"open","wheelchair":"limited","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"r-n416051146","coord":[135.732418,34.464612],"wheelchair":"limited"},{"id":"r-n8167624581","coord":[135.732456,34.464613],"wheelchair":"limited"}],"interchangeSec":120,"interchangeBasis":"estimated","wikidata":"Q11639107","sourceIds":["osm:n416051146","osm:n8167624581"]},
+{"id":"r-n416051115","names":{"local":"忍海","en":"Oshimi","ko":"오시미"},"altNames":[],"coord":[135.731969,34.476287],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q7106624","sourceIds":["osm:n416051115"]},
+{"id":"r-n416051112","names":{"local":"近鉄新庄","en":"Kintetsu-Shinjō","ko":"긴테쓰신조"},"altNames":[],"coord":[135.727353,34.48914],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n416051112","coord":[135.727375,34.489139]},{"id":"r-n8167624577","coord":[135.727331,34.48914]}],"interchangeSec":120,"interchangeBasis":"estimated","wikidata":"Q6414374","sourceIds":["osm:n416051112","osm:n8167624577"]},
+{"id":"r-n4053979136","names":{"local":"尺土","en":"Shakudo","ko":"샤쿠도"},"altNames":[],"coord":[135.721013,34.508492],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q7487088","sourceIds":["osm:n4053979136"]}
+],
+"services":[
+{"id":"p.1","lineId":"p","stations":"8,9,10,11","status":"open","headsign":"尺土","sourceIds":["osm:r11949783"]},
+{"id":"p.2","lineId":"p","stations":"11,10,9,8","status":"open","headsign":"近鉄御所","sourceIds":["osm:r11949787"]},
+{"id":"i.1","lineId":"i","stations":"0,1,2,3,4,5,6,7","status":"open","headsign":"西田原本","sourceIds":["osm:r11965804"]},
+{"id":"i.2","lineId":"i","stations":"7,6,5,4,3,2,1,0","status":"open","headsign":"新王寺","sourceIds":["osm:r11965813"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"p":"8,9,138,1299,0;9,10,148,1506,0;10,11,194,2516,0;11,10,194,2516,0;10,9,148,1506,0;9,8,138,1299,0",
+"i":"0,1,165,1890,0;1,2,130,1102,0;2,3,125,997,0;3,4,154,1646,0;4,5,149,1528,0;5,6,119,877,0;6,7,172,2040,0;7,6,172,2040,0;6,5,119,877,0;5,4,149,1528,0;4,3,154,1646,0;3,2,125,997,0;2,1,130,1102,0;1,0,165,1890,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","3 of 12 stations have no step-free access information."],"updated":"2026-12-25"}
+}

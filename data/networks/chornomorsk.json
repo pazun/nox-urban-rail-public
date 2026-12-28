@@ -1,0 +1,40 @@
+{
+"schemaVersion":2,
+"id":"chornomorsk",
+"city":{"local":"Chornomors’k","ru":"Черноморск","ar":"تشورنومورسك","bg":"Иличовск","cs":"Čornomorsk","da":"Tjornomorsk","de":"Tschornomorsk","el":"Τσορνομόρσκ","en":"Chornomorsk","es":"Chornomorsk","fa":"ایلیچیفسک","fi":"Tšornomorsk","fr":"Tchornomorsk","he":"צ'ורנומורסק","hr":"Čornomorsk","hu":"Csornomorszk","it":"Čornomors'k","ja":"コルノモルスク","ko":"초르노모르스크","nb":"Tsjornomorsk","nl":"Chornomorsk","pl":"Czarnomorsk","pt":"Chornomorsk","ro":"Illicivsk","sr":"Иличивск","sv":"Tjornomorsk","tr":"Illichivsk","uk":"Чорноморськ","zh":"乔尔诺莫尔斯克"},
+"country":"UA",
+"timezone":"Europe/Kyiv",
+"population":57983,
+"names":{"local":"Chornomorsk"},
+"aliases":[],
+"center":[30.68345,46.34518],
+"operators":[
+{"id":"op-1","name":"КП «Одесміськелектротранс»"}
+],
+"lines":[
+{"id":"tram-27","ref":"27","names":{"local":"Трамвай 27","en":"Tram 27: Lustdorf - Rybny port (Ferry)"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"op-1","headwaySec":960,"headwayBasis":"published","sourceIds":["osm:r1540804"]}
+],
+"stations":[
+{"id":"t-n1244128199","names":{"local":"Люстдорф","en":"Lustdorf"},"altNames":[],"coord":[30.701846,46.35029],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1244128199","coord":[30.70239,46.350201]},{"id":"t-n5209292302","coord":[30.701301,46.350378]}],"interchangeSec":108,"interchangeBasis":"estimated","sourceIds":["osm:n1244128199","osm:n5209292302"]},
+{"id":"t-n5209398596","names":{"local":"Санаторій ім. Іванова","en":"Sanatorij im. Ivanova"},"altNames":[],"coord":[30.696082,46.349734],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5209398596","coord":[30.695762,46.349701]},{"id":"t-n5209398597","coord":[30.696403,46.349767]}],"interchangeSec":75,"interchangeBasis":"estimated","sourceIds":["osm:n5209398596","osm:n5209398597"]},
+{"id":"t-n5209398593","names":{"local":"Селище Комунарів","en":"Selyshe Komunariv"},"altNames":[],"coord":[30.691944,46.349602],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5209398593","coord":[30.691778,46.349612]},{"id":"t-n5209398594","coord":[30.692109,46.349592]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5209398593","osm:n5209398594"]},
+{"id":"t-n3604749022","names":{"local":"Підстанція","en":"Pidstantsyja","ru":"Подстанция"},"altNames":[],"coord":[30.679553,46.347007],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3604749022","coord":[30.67916,46.346716]},{"id":"t-n5209398587","coord":[30.679946,46.347298]}],"interchangeSec":110,"interchangeBasis":"estimated","sourceIds":["osm:n3604749022","osm:n5209398587"]},
+{"id":"t-n5209429212","names":{"local":"Любительський причал","en":"Ljubytelskyj prychal"},"altNames":[],"coord":[30.676423,46.344467],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5209429212","coord":[30.676389,46.344416]},{"id":"t-n5209429214","coord":[30.676456,46.344517]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5209429212","osm:n5209429214"]},
+{"id":"t-n3604729540","names":{"local":"Пивзавод","en":"Pyvzavod"},"altNames":[],"coord":[30.672023,46.34088],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3604729540","coord":[30.672247,46.341094]},{"id":"t-n5209429191","coord":[30.671799,46.340666]}],"interchangeSec":83,"interchangeBasis":"estimated","sourceIds":["osm:n3604729540","osm:n5209429191"]},
+{"id":"t-n5209429181","names":{"local":"Рибний порт (переправа)","en":"Rybny port (Ferry)","ru":"Рибный порт (переправа)"},"altNames":[],"coord":[30.666245,46.334284],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5209429181"]}
+],
+"services":[
+{"id":"tram-27.1","lineId":"tram-27","stations":"0,1,2,3,4,5,6","status":"open","headsign":"Рибний порт (переправа)","sourceIds":["osm:r1540778"]},
+{"id":"tram-27.2","lineId":"tram-27","stations":"6,5,4,3,2,1,0","status":"open","headsign":"Люстдорф","sourceIds":["osm:r1540803"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"tram-27":"0,1,85,421,0;1,2,73,318,0;2,3,156,1058,0;3,4,79,371,0;4,5,96,523,0;5,6,134,861,0;6,5,134,861,0;5,4,96,523,0;4,3,79,371,0;3,2,156,1058,0;2,1,73,318,0;1,0,85,421,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","7 of 7 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

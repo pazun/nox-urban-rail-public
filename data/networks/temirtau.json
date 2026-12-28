@@ -1,0 +1,45 @@
+{
+"schemaVersion":2,
+"id":"temirtau",
+"city":{"local":"Temirtau","ar":"تميرتاو","bg":"Темиртау","cs":"Temirtau","da":"Temirtau","de":"Temirtau","el":"Τεμιρτάου","en":"Temirtau","es":"Temirtau","fa":"تمیرتائو، قزاقستان","fi":"Temirtaw","fr":"Témirtaou","he":"טמירטאו","hu":"Temirtau","it":"Temirtau","ja":"テミルタウ","kk":"Теміртау","ko":"테미르타우","nb":"Temirtau","nl":"Temirtau","pl":"Temyrtau","pt":"Temirtau","ro":"Temirtau","ru":"Темиртау","sr":"Темиртау","sv":"Temirtau","tr":"Temirtav, Kazakistan","uk":"Темиртау","zh":"鐵米爾套"},
+"country":"KZ",
+"timezone":"Asia/Almaty",
+"population":170600,
+"names":{"local":"Temirtau"},
+"aliases":[],
+"center":[72.97958,50.06006],
+"operators":[],
+"lines":[
+{"id":"tram-4","ref":"4","names":{"local":"Трамвай 4","en":"Tram 4"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","sourceIds":["osm:r19751906"]}
+],
+"stations":[
+{"id":"t-n10280558639","names":{"local":"ЦПП","en":"CPP"},"altNames":[],"coord":[73.020381,50.057806],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n10280558639","coord":[73.020398,50.057834]},{"id":"t-n10280558640","coord":[73.020365,50.057778]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10280558639","osm:n10280558640"]},
+{"id":"t-n10280558612","names":{"local":"8-й Микрорайон","en":"8th Microdistrict"},"altNames":[],"coord":[72.945928,50.047995],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n10280558612","coord":[72.945921,50.048015]},{"id":"t-n10280558613","coord":[72.945935,50.047976]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10280558612","osm:n10280558613"]},
+{"id":"t-n10280558614","names":{"local":"Темиртауская улица","en":"Temirtau street"},"altNames":[],"coord":[72.945502,50.050474],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n10280558614","coord":[72.945518,50.050486]},{"id":"t-n10280558615","coord":[72.945486,50.050462]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10280558614","osm:n10280558615"]},
+{"id":"t-n10280558620","names":{"local":"Площадь Гагарина","en":"Gagarin Square"},"altNames":[],"coord":[72.954361,50.059694],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10280558620"]},
+{"id":"t-n10280558623","names":{"local":"3-й микрорайон","en":"Microdistrict 3"},"altNames":[],"coord":[72.961474,50.064816],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n10280558623","coord":[72.961227,50.06476]},{"id":"t-n10280558624","coord":[72.961721,50.064873]}],"interchangeSec":64,"interchangeBasis":"estimated","sourceIds":["osm:n10280558623","osm:n10280558624"]},
+{"id":"t-n10280558621","names":{"local":"Магазин Башмачок","en":"Bashmachok store"},"altNames":[],"coord":[72.95534,50.06223],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n10280558621","coord":[72.955341,50.062311]},{"id":"t-n10280558622","coord":[72.955339,50.062148]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10280558621","osm:n10280558622"]},
+{"id":"t-n10280558625","names":{"local":"ДК Металлургов","en":"Metallurgists' Cultural Center"},"altNames":[],"coord":[72.968698,50.065117],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10280558625"]},
+{"id":"t-n10280558628","names":{"local":"Кинотеатр Комсомолец","en":"Komsomolets Cinema"},"altNames":[],"coord":[72.982871,50.063545],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10280558628"]},
+{"id":"t-n10280558629","names":{"local":"Народный банк","en":"Halyk bank"},"altNames":[],"coord":[72.987655,50.062989],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n10280558629","coord":[72.987457,50.063031]},{"id":"t-n10280558630","coord":[72.987852,50.062946]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10280558629","osm:n10280558630"]},
+{"id":"t-n10280558635","names":{"local":"Гостиница Миттал","en":"Mittal Hotel"},"altNames":[],"coord":[73.002369,50.058637],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n10280558635","coord":[73.002556,50.058586]},{"id":"t-n10280558636","coord":[73.002182,50.058688]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10280558635","osm:n10280558636"]},
+{"id":"t-n10280558633","names":{"local":"Парк отдыха Восток","en":"Vostok Recreation Park","fr":"Parc d'attractions « Vostok »"},"altNames":[],"coord":[72.998914,50.059849],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n10280558633","coord":[72.999061,50.059814]},{"id":"t-n10280558634","coord":[72.998768,50.059883]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10280558633","osm:n10280558634"]},
+{"id":"t-n10280558626","names":{"local":"Казактелеком","en":"Kazakhtelecom"},"altNames":[],"coord":[72.973055,50.064616],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n10280558626","coord":[72.972985,50.064606]},{"id":"t-n10280558627","coord":[72.973126,50.064626]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10280558626","osm:n10280558627"]},
+{"id":"t-n10280558631","names":{"local":"Экспресс","en":"Express"},"altNames":[],"coord":[72.991815,50.062335],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n10280558631","coord":[72.992024,50.062291]},{"id":"t-n10280558632","coord":[72.991606,50.062379]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10280558631","osm:n10280558632"]},
+{"id":"t-n10280558641","names":{"local":"Промбаза","en":"Prombase"},"altNames":[],"coord":[73.025725,50.060716],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10280558641"]}
+],
+"services":[
+{"id":"tram-4.1","lineId":"tram-4","stations":"0,9,10,12,8,7,11,6,4,5,3,2,1","status":"open","sourceIds":["osm:r19751904"]},
+{"id":"tram-4.2","lineId":"tram-4","stations":"1,2,5,4,11,8,12,10,9,0,13","status":"open","sourceIds":["osm:r19751905"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"tram-4":"0,9,241,1823,0;9,10,69,281,0;10,12,102,577,0;12,8,72,308,0;8,7,77,347,0;7,11,117,711,0;11,6,73,316,0;6,4,98,540,0;4,5,101,569,0;5,3,79,371,0;3,2,226,1689,0;2,1,76,339,0;1,2,76,339,0;2,5,267,2058,0;5,4,101,569,0;4,11,133,856,0;11,8,156,1058,0;8,12,72,308,0;12,10,102,577,0;10,9,69,281,0;9,0,241,1823,0;0,13,94,503,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","2 route variant(s) were put in order from their track because the source lists stops out of order.","14 of 14 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

@@ -1,0 +1,49 @@
+{
+"schemaVersion":2,
+"id":"al-rayyan",
+"city":{"local":"Ar Rayyān","es":"Rayán","pl":"Ar-Rajjan","cs":"ar-Raján","de":"Ar-Rayyan","el":"Αλ Ραγιάν","fr":"Al Rayyan","ja":"ライヤーン","nl":"Ar Rayyan","ru":"Эр-Райян","zh":"赖扬","fa":"ریان","ar":"بلدية الريان","sr":"Рајан","nb":"Al Rayyan","bg":"Райян","en":"Al Rayyan","he":"א-ריאן","hu":"Al-Rajján","kk":"Әл-Райян","sv":"al-Rayyan","uk":"Ер-Раян","it":"Al Rayyan","da":"Al-Rayyan","fi":"Al-Rayyan","ko":"알라이얀","pt":"Al Rayyan","ro":"Al Rayyan","tr":"Er Reyyan"},
+"country":"QA",
+"timezone":"Asia/Qatar",
+"population":272465,
+"names":{"local":"Al Rayyan"},
+"aliases":[],
+"center":[51.43684,25.31412],
+"operators":[],
+"lines":[
+{"id":"blue-line","ref":"Blue Line","names":{"local":"Education City Tram (Blue Line)"},"mode":"tram","status":"open","color":"#1d5fb4","style":"solid","loop":true,"sourceIds":["osm:r10563564"]},
+{"id":"yellow-line","ref":"Yellow Line","names":{"local":"Education City Tram (Yellow Line)"},"mode":"tram","status":"open","color":"#f2c300","style":"solid","sourceIds":["osm:r13475091"]}
+],
+"stations":[
+{"id":"t-n6409037833","names":{"local":"استاد المدينة التعليمية - شمال","en":"Education City Stadium - North"},"altNames":[],"coord":[51.42427,25.312676],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n6409037833","coord":[51.424318,25.31256]},{"id":"t-n6409037838","coord":[51.424223,25.312791]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6409037833","osm:n6409037838"]},
+{"id":"t-n6409037859","names":{"local":"استاد المدينة التعليمية - شرق","en":"Education City Stadium - East"},"altNames":[],"coord":[51.42724,25.312168],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n6409037859","coord":[51.427243,25.312157]},{"id":"t-n7120440202","coord":[51.427237,25.312179]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6409037859","osm:n7120440202"]},
+{"id":"t-n6409038194","names":{"local":"أكاديمية قطر - جنوب","en":"Qatar Academy - South"},"altNames":[],"coord":[51.430132,25.313163],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n6409038194","coord":[51.43014,25.313147]},{"id":"t-n9280145741","coord":[51.430125,25.313179]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6409038194","osm:n9280145741"]},
+{"id":"t-n6409038201","names":{"local":"NorthNest","ar":"نورثنست"},"altNames":[],"coord":[51.432229,25.313887],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n6409038201","coord":[51.432236,25.313873]},{"id":"t-n9280145761","coord":[51.432222,25.313902]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6409038201","osm:n9280145761"]},
+{"id":"t-n6409038405","names":{"local":"أكاديمية قطر - شرق","en":"Qatar Academy - East"},"altNames":[],"coord":[51.43128,25.315936],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6409038405"]},
+{"id":"t-n6409038272","names":{"local":"أكاديمية قطر - شمال","en":"Qatar Academy - North"},"altNames":[],"coord":[51.428431,25.31627],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6409038272"]},
+{"id":"t-n6409037874","names":{"local":"المنطقة الخضراء الأكاديمية","en":"Academy Green Spine"},"altNames":[],"coord":[51.427054,25.31501],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6409037874"]},
+{"id":"t-n6409038603","names":{"local":"Al Shaqab"},"altNames":[],"coord":[51.451476,25.308063],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n6409038603","coord":[51.451358,25.308014]},{"id":"t-n9280145759","coord":[51.451595,25.308113]}],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q25298842","sourceIds":["osm:n6409038603","osm:n9280145759"]},
+{"id":"t-n5897499227","names":{"local":"SouthNest"},"altNames":[],"coord":[51.44988,25.309895],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5897499227","coord":[51.449861,25.309887]},{"id":"t-n9280145752","coord":[51.449899,25.309904]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5897499227","osm:n9280145752"]},
+{"id":"t-n6409038477","names":{"local":"Oxygen Park"},"altNames":[],"coord":[51.448071,25.31303],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n6409038477","coord":[51.447944,25.312982]},{"id":"t-n6409038478","coord":[51.448198,25.313078]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6409038477","osm:n6409038478"]},
+{"id":"t-n6409038451","names":{"local":"Education City Mosque"},"altNames":[],"coord":[51.446472,25.315846],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n6409038451","coord":[51.446454,25.315835]},{"id":"t-n9280145749","coord":[51.446489,25.315857]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6409038451","osm:n9280145749"]},
+{"id":"t-n6409038441","names":{"local":"Al Khater House"},"altNames":[],"coord":[51.443883,25.316681],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n6409038441","coord":[51.443889,25.316665]},{"id":"t-n9280145747","coord":[51.443877,25.316696]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6409038441","osm:n9280145747"]},
+{"id":"t-n6409038432","names":{"local":"Multaqa"},"altNames":["Qatar National Library"],"coord":[51.441797,25.316367],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n6409038432","coord":[51.441798,25.316352]},{"id":"t-n9280145745","coord":[51.441797,25.316382]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6409038432","osm:n9280145745"]},
+{"id":"t-n6409038254","names":{"local":"2015"},"altNames":[],"coord":[51.436602,25.316304],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n6409038254","coord":[51.436602,25.316287]},{"id":"t-n9280145743","coord":[51.436603,25.31632]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6409038254","osm:n9280145743"]},
+{"id":"t-n6409038223","names":{"local":"Ceremonial Gate"},"altNames":[],"coord":[51.433829,25.316538],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n6409038223","coord":[51.433828,25.316522]},{"id":"t-n9280145763","coord":[51.43383,25.316554]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6409038223","osm:n9280145763"]}
+],
+"services":[
+{"id":"blue-line.1","lineId":"blue-line","stations":"0,1,2,3,4,5,6,1,0","status":"open","sourceIds":["osm:r10563564"]},
+{"id":"yellow-line.1","lineId":"yellow-line","stations":"7,8,9,10,11,12,13,14,3,2,1,0","status":"open","sourceIds":["osm:r13475082"]},
+{"id":"yellow-line.2","lineId":"yellow-line","stations":"0,1,2,3,14,13,12,11,10,9,8,7","status":"open","sourceIds":["osm:r13475083"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"blue-line":"0,1,82,394,0;1,2,73,311,0;2,3,63,226,0;3,4,100,557,0;4,5,76,344,0;5,6,65,244,0;6,1,80,379,0;1,0,82,394,0",
+"yellow-line":"7,8,67,260,0;8,9,82,395,0;9,10,77,352,0;10,11,72,305,0;11,12,62,216,0;12,13,109,642,0;13,14,69,282,0;14,3,90,470,0;3,2,63,226,0;2,1,73,311,0;1,0,82,394,0;0,1,82,394,0;1,2,73,311,0;2,3,63,226,0;3,14,90,470,0;14,13,69,282,0;13,12,109,642,0;12,11,62,216,0;11,10,72,305,0;10,9,77,352,0;9,8,82,395,0;8,7,67,260,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","15 of 15 stations have no step-free access information."],"updated":"2026-12-25"}
+}

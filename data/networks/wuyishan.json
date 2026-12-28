@@ -1,0 +1,41 @@
+{
+"schemaVersion":2,
+"id":"wuyishan",
+"city":{"local":"Wuyishan","en":"Wuyishan","fr":"Wuyishan","sv":"Wuyishan","nb":"Wuyishan","ru":"Уишань","uk":"Уїшань","ar":"وايشان","cs":"Wu-i-šan","da":"Wuyishan City","de":"Wuyishan","es":"Ciudad Wuyishan","fa":"وایشان","it":"Wuyishan","ja":"武夷山市","ko":"우이산시","nl":"Wuyishan","pl":"Wuyishan","tr":"Wuyishan","zh":"武夷山市"},
+"country":"CN",
+"timezone":"Asia/Shanghai",
+"population":137133,
+"names":{"local":"Wuyishan"},
+"aliases":[],
+"center":[118.0186,27.55064],
+"operators":[],
+"lines":[
+{"id":"1","ref":"1","names":{"local":"武夷有轨电车1号线"},"mode":"light_rail","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","sourceIds":["osm:r14934588"]}
+],
+"stations":[
+{"id":"t-n9776763644","names":{"local":"武夷山","en":"Wuyishan"},"altNames":[],"coord":[117.984201,27.62874],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n9776763644"]},
+{"id":"t-n9776763653","names":{"local":"南源岭"},"altNames":[],"coord":[117.983418,27.611257],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n9776763653"]},
+{"id":"t-n9776763660","names":{"local":"东山埔"},"altNames":[],"coord":[117.985702,27.597226],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n9776763660"]},
+{"id":"t-n9776763675","names":{"local":"仙店"},"altNames":[],"coord":[117.970257,27.587733],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n9776763675"]},
+{"id":"t-n9776763674","names":{"local":"黄土"},"altNames":[],"coord":[118.004359,27.525517],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n9776763674"]},
+{"id":"t-n9776763673","names":{"local":"兴田"},"altNames":[],"coord":[118.019798,27.52504],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n9776763673"]},
+{"id":"t-n9776763672","names":{"local":"枫坡"},"altNames":[],"coord":[118.028918,27.523897],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n9776763672"]},
+{"id":"t-n9776763671","names":{"local":"城村"},"altNames":[],"coord":[118.04812,27.521948],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n9776763671"]},
+{"id":"t-n9776763670","names":{"local":"固县"},"altNames":[],"coord":[118.075139,27.508964],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n9776763670"]},
+{"id":"t-n9776763669","names":{"local":"南平市高铁站"},"altNames":[],"coord":[118.086108,27.4761],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n9776763669"]}
+],
+"services":[
+{"id":"1.1","lineId":"1","stations":"0,1,2,3,4,5,6,7,8,9","status":"open","headsign":"南平市高铁站","sourceIds":["osm:r14934588"]},
+{"id":"1.2","lineId":"1","stations":"9,8,7,6,5,4,3,2,1,0","status":"open","sourceIds":["osm:r14934588#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"1":"0,1,186,2050,0;1,2,161,1606,0;2,3,188,2087,0;3,4,541,8446,0;4,5,161,1599,0;5,6,122,906,0;6,7,179,1932,0;7,8,253,3255,0;8,9,296,4033,0;9,8,296,4033,0;8,7,253,3255,0;7,6,179,1932,0;6,5,122,906,0;5,4,161,1599,0;4,3,541,8446,0;3,2,188,2087,0;2,1,161,1606,0;1,0,186,2050,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","10 of 10 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one.","9 station(s) have no English or romanised name in the source."],"updated":"2026-12-25"}
+}

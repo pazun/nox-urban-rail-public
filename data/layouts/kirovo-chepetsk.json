@@ -1,0 +1,17 @@
+{
+"schemaVersion":2,
+"networkId":"kirovo-chepetsk",
+"origin":"generated",
+"nodes":[
+{"id":"r-n13625699738","stations":["r-n13625699738"],"x":168,"y":0},
+{"id":"r-n13625699739","stations":["r-n13625699739"],"x":112,"y":0},
+{"id":"r-n13625699747","stations":["r-n13625699747"],"x":56,"y":0},
+{"id":"r-n13625699746","stations":["r-n13625699746"],"x":0,"y":0}
+],
+"edges":[
+{"a":"r-n13625699738","b":"r-n13625699739","lines":["line-1","line-2"],"points":[]},
+{"a":"r-n13625699739","b":"r-n13625699747","lines":["line-1","line-2"],"points":[]},
+{"a":"r-n13625699746","b":"r-n13625699747","lines":["line-1","line-2"],"points":[]}
+],
+"labels":{}
+}

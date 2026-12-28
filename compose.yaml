@@ -1,0 +1,24 @@
+# Local public preview: docker compose up -d --build. See docs/DEPLOYMENT.md.
+name: nox-rail-public-preview
+services:
+  app:
+    build: .
+    image: nox-rail-public-preview:${NOX_VERSION:-latest}
+    restart: unless-stopped
+    init: true
+    # Reachable from this machine only. A reverse proxy with HTTPS stands in front.
+    ports: ["127.0.0.1:${NOX_PORT:-8897}:8797"]
+    environment:
+      NOX_TRUST_PROXY: ${NOX_TRUST_PROXY:-0}
+      NOX_LOG: ${NOX_LOG:-0}
+      NOX_BACKUPS_KEEP: ${NOX_BACKUPS_KEEP:-7}
+    volumes: ["nox-data:/var/lib/nox"]
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 512m
+    stop_grace_period: 15s
+    logging: { driver: json-file, options: { max-size: 5m, max-file: "3" } }
+volumes:
+  nox-data:

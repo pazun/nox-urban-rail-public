@@ -1,0 +1,50 @@
+{
+"schemaVersion":2,
+"id":"cincinnati",
+"city":{"local":"Cincinnati","hr":"Cincinnati","hu":"Cincinnati","nb":"Cincinnati","pt":"Cincinnati","ro":"Cincinnati","sk":"Cincinnati","sv":"Cincinnati","ja":"シンシナティ","ar":"سينسيناتي","ru":"Цинциннати","he":"סינסינטי","kk":"Синсинатти","tr":"Cincinnati","uk":"Цинциннаті","zh":"辛辛那提","fa":"سینسینتی","sr":"Синсинати","bg":"Синсинати","el":"Σινσινάτι","ko":"신시내티","it":"Cincinnati","en":"Cincinnati","nl":"Cincinnati","pl":"Cincinnati","de":"Cincinnati","cs":"Cincinnati","da":"Cincinnati","es":"Cincinnati","fi":"Cincinnati","fr":"Cincinnati"},
+"country":"US",
+"timezone":"America/New_York",
+"population":311097,
+"names":{"local":"Cincinnati"},
+"aliases":[],
+"center":[-84.51431,39.10782],
+"operators":[
+{"id":"transdev","name":"Transdev"}
+],
+"lines":[
+{"id":"tram-100","ref":"100","names":{"local":"Connector"},"mode":"tram","status":"open","color":"#1d5fb4","style":"solid","operatorId":"transdev","loop":true,"sourceIds":["osm:r4117854"]}
+],
+"stations":[
+{"id":"t-n3994656261","names":{"local":"The Banks"},"altNames":[],"coord":[-84.509744,39.098247],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3994656261"]},
+{"id":"t-n4394273096","names":{"local":"4th & Main"},"altNames":[],"coord":[-84.509492,39.100797],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4394273096"]},
+{"id":"t-n4394273097","names":{"local":"6th & Main"},"altNames":[],"coord":[-84.510198,39.103264],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4394273097"]},
+{"id":"t-n4394273104","names":{"local":"8th & Main"},"altNames":[],"coord":[-84.510709,39.105325],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4394273104"]},
+{"id":"t-n4394273098","names":{"local":"Court & Main"},"altNames":[],"coord":[-84.511161,39.107124],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q117824075","sourceIds":["osm:n4394273098"]},
+{"id":"t-n4394278584","names":{"local":"Hanke Exchange"},"altNames":["12th & Main"],"coord":[-84.511489,39.108465],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q117824173","sourceIds":["osm:n4394278584"]},
+{"id":"t-n4394273099","names":{"local":"12th & Vine"},"altNames":[],"coord":[-84.514627,39.108345],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4394273099"]},
+{"id":"t-n4394273094","names":{"local":"14th & Elm"},"altNames":[],"coord":[-84.518501,39.109906],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4394273094"]},
+{"id":"t-n4394273093","names":{"local":"Liberty & Elm"},"altNames":[],"coord":[-84.519253,39.112865],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4394273093"]},
+{"id":"t-n4394273095","names":{"local":"Findlay Market–Elm"},"altNames":[],"coord":[-84.519788,39.114971],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4394273095"]},
+{"id":"t-n4394273092","names":{"local":"Brewery District"},"altNames":[],"coord":[-84.520361,39.117226],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4394273092"]},
+{"id":"t-n4394273103","names":{"local":"Findlay Market–Race"},"altNames":[],"coord":[-84.518353,39.115645],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4394273103"]},
+{"id":"t-n4394279189","names":{"local":"Liberty & Race"},"altNames":[],"coord":[-84.517509,39.112616],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4394279189"]},
+{"id":"t-n5246049346","names":{"local":"Washington Park"},"altNames":[],"coord":[-84.516471,39.108469],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q7972097","sourceIds":["osm:n5246049346"]},
+{"id":"t-n5246049389","names":{"local":"Central Parkway"},"altNames":[],"coord":[-84.514104,39.107151],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5246049389"]},
+{"id":"t-n4394278586","names":{"local":"Public Library"},"altNames":[],"coord":[-84.51238,39.105329],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4394278586"]},
+{"id":"t-n4394279190","names":{"local":"Aronoff Center"},"altNames":["Walnut & 7th"],"coord":[-84.512065,39.104093],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4394279190"]},
+{"id":"t-n8421663046","names":{"local":"Fountain Square"},"altNames":[],"coord":[-84.511295,39.100933],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8421663046"]}
+],
+"services":[
+{"id":"tram-100.1","lineId":"tram-100","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,0","status":"open","headsign":"Cincinnati Cyclones","sourceIds":["osm:r4117854"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"tram-100":"0,1,76,343,0;1,2,69,281,0;2,3,64,233,0;3,4,61,204,0;4,5,55,152,0;5,6,71,297,0;6,7,96,520,0;7,8,75,335,0;8,9,65,239,0;9,10,66,256,0;10,11,86,433,0;11,12,76,345,0;12,13,90,470,0;13,14,77,347,0;14,15,75,329,0;15,16,54,140,0;16,17,78,358,0;17,0,81,384,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","17 of 18 stations have no step-free access information."],"updated":"2026-12-25"}
+}

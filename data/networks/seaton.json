@@ -1,0 +1,34 @@
+{
+"schemaVersion":2,
+"id":"seaton",
+"city":{"local":"Seaton","en":"Seaton","fr":"Seaton","bg":"Сийтън","de":"Seaton","es":"Seaton","fa":"سیتون، دوون","hu":"Seaton","it":"Seaton","ja":"シートン","ko":"시턴","nb":"Seaton","nl":"Seaton","pl":"Seaton","pt":"Seaton","ro":"Seaton","ru":"Ситон","sv":"Seaton, Devon","tr":"Seaton, Devon","zh":"锡顿"},
+"country":"GB",
+"timezone":"Europe/London",
+"population":7100,
+"names":{"local":"Seaton"},
+"aliases":[],
+"center":[-3.06259,50.72511],
+"operators":[],
+"lines":[
+{"id":"seaton-tramway","ref":"Seaton Tramway","names":{"local":"Seaton Tramway"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","heritage":true,"sourceIds":["osm:r163554"]}
+],
+"stations":[
+{"id":"t-n10983813312","names":{"local":"Colyton"},"altNames":[],"coord":[-3.062083,50.74148],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q107883209","sourceIds":["osm:n10983813312"]},
+{"id":"t-n313304402","names":{"local":"Colyford"},"altNames":[],"coord":[-3.057947,50.72875],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q107770602","sourceIds":["osm:n313304402"]},
+{"id":"t-n313304412","names":{"local":"Seaton"},"altNames":[],"coord":[-3.067731,50.705091],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q2262420","sourceIds":["osm:n313304412"]}
+],
+"services":[
+{"id":"seaton-tramway.1","lineId":"seaton-tramway","stations":"0,1,2","status":"open","sourceIds":["osm:r163554"]},
+{"id":"seaton-tramway.2","lineId":"seaton-tramway","stations":"2,1,0","status":"open","sourceIds":["osm:r163554#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"seaton-tramway":"0,1,200,1457,0;1,2,382,3095,0;2,1,382,3095,0;1,0,200,1457,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","3 of 3 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

@@ -1,0 +1,40 @@
+{
+"schemaVersion":2,
+"id":"aalborg",
+"city":{"local":"Aalborg","da":"Aalborg","ru":"Ольборг","uk":"Ольборг","de":"Aalborg","en":"Aalborg","it":"Aalborg","ro":"Aalborg","cs":"Aalborg","ar":"آلبورغ","bg":"Олбор","el":"Άλμποργκ","fa":"آلبورگ","he":"אולבורג","ja":"オールボー","kk":"Ольборг","ko":"올보르","sk":"Aalborg","sr":"Олборг","sv":"Ålborg","zh":"奥尔堡"},
+"country":"DK",
+"timezone":"Europe/Copenhagen",
+"population":142937,
+"names":{"local":"Aalborg"},
+"aliases":[],
+"center":[9.88788,56.98159],
+"operators":[
+{"id":"dsb","name":"DSB"}
+],
+"lines":[
+{"id":"72","ref":"72","names":{"local":"Aalborg Nærbane"},"mode":"commuter","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"dsb","sourceIds":["osm:r3712899"]}
+],
+"stations":[
+{"id":"r-n4321533397","names":{"local":"Lindholm"},"altNames":[],"coord":[9.904741,57.067044],"status":"open","code":"Lih","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q12324548","sourceIds":["osm:n4321533397"]},
+{"id":"r-n57355241","names":{"local":"Aalborg Vestby"},"altNames":[],"coord":[9.908454,57.05301],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n57355241","ref":"2","coord":[9.908454,57.05301]}],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q9137918","sourceIds":["osm:n57355241"]},
+{"id":"r-n1040023949","names":{"local":"Aalborg"},"altNames":[],"coord":[9.916571,57.042839],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n1040023949","ref":"4","coord":[9.916571,57.042839]}],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q2204904","sourceIds":["osm:n1040023949"]},
+{"id":"r-n255126148","names":{"local":"Skalborg"},"altNames":[],"coord":[9.897856,57.007898],"status":"open","code":"Og","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q9337516","sourceIds":["osm:n255126148"]},
+{"id":"r-n252631111","names":{"local":"Svenstrup"},"altNames":["Svenstrup Jylland"],"coord":[9.856217,56.97208],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q2534443","sourceIds":["osm:n252631111"]},
+{"id":"r-n255126147","names":{"local":"Støvring"},"altNames":[],"coord":[9.843943,56.892038],"status":"open","code":"Sr","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q12337636","sourceIds":["osm:n255126147"]},
+{"id":"r-n252632187","names":{"local":"Skørping"},"altNames":[],"coord":[9.887346,56.836251],"status":"open","code":"Sø","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q12335980","sourceIds":["osm:n252632187"]}
+],
+"services":[
+{"id":"72.1","lineId":"72","stations":"0,1,2,3,4,5,6","status":"open","headsign":"Skørping","platforms":["","2","4","","","",""],"sourceIds":["osm:r3712899"]},
+{"id":"72.2","lineId":"72","stations":"6,5,4,3,2,1,0","status":"open","sourceIds":["osm:r3712899#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"72":"0,1,160,1778,0;1,2,129,1099,0;2,3,263,4047,0;3,4,301,4871,0;4,5,521,9704,0;5,6,386,6741,0;6,5,386,6741,0;5,4,521,9704,0;4,3,301,4871,0;3,2,263,4047,0;2,1,129,1099,0;1,0,160,1778,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"partial","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":false,"text":"4 section(s) have no mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","6 of 7 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

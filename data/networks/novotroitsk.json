@@ -1,0 +1,76 @@
+{
+"schemaVersion":2,
+"id":"novotroitsk",
+"city":{"local":"Novotroitsk","de":"Nowotroizk","en":"Novotroitsk","nl":"Novotroitsk","ru":"Новотроицк","uk":"Новотроїцьк","ar":"نوفوترويتسك","bg":"Новотроицк","cs":"Novotroick","da":"Novotroitsk","es":"Novotroitsk","fa":"نوووترویسک","fi":"Novotroitsk","fr":"Novotroïtsk","he":"נובוטרויצק","hr":"Novotroick","it":"Novotroick","ja":"ノヴォトロイツク","kk":"Новотроицк","nb":"Novotroitsk","pl":"Nowotroick","ro":"Novotroițk","sr":"Новотроицк","sv":"Novotroitsk","tr":"Novotroytsk","zh":"新特羅伊茨克","hu":"Novotroick"},
+"country":"RU",
+"timezone":"Asia/Yekaterinburg",
+"population":106186,
+"names":{"local":"Novotroitsk"},
+"aliases":[],
+"center":[58.3156,51.20015],
+"operators":[
+{"id":"op-1","name":"МУП «Новгортранс»"},
+{"id":"op-2","name":"МУП «Новгортранс»"},
+{"id":"op-3","name":"МУП «Новгортранс»"},
+{"id":"op-4","name":"МУП «Новгортранс»"},
+{"id":"op-5","name":"МУП «Новгортранс»"}
+],
+"lines":[
+{"id":"tram-1","ref":"1","names":{"local":"Трамвай №1: ТУ – КХП"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"op-1","sourceIds":["osm:r1675754"]},
+{"id":"tram-2","ref":"2","names":{"local":"Трамвай №2: Рынок – ФЛЦ"},"mode":"tram","status":"open","color":"#d4a514","colorAssigned":true,"style":"solid","operatorId":"op-3","sourceIds":["osm:r11650415"]},
+{"id":"tram-3","ref":"3","names":{"local":"Трамвай №3: ТУ – Рынок"},"mode":"tram","status":"open","color":"#a06fd6","colorAssigned":true,"style":"solid","operatorId":"op-2","sourceIds":["osm:r1675774"]},
+{"id":"tram-4","ref":"4","names":{"local":"Трамвай №4: ТУ – ФЛЦ"},"mode":"tram","status":"open","color":"#d62f3a","colorAssigned":true,"style":"solid","operatorId":"op-4","sourceIds":["osm:r11650416"]},
+{"id":"tram-5","ref":"5","names":{"local":"Трамвай №5: Рынок – КХП"},"mode":"tram","status":"open","color":"#1f9148","colorAssigned":true,"style":"solid","operatorId":"op-5","sourceIds":["osm:r11748857"]}
+],
+"stations":[
+{"id":"t-n1369903369","names":{"local":"КХП"},"altNames":[],"coord":[58.372104,51.214275],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1369903369","coord":[58.371967,51.214329]},{"id":"t-n7927498063","coord":[58.372242,51.214222]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1369903369","osm:n7927498063"]},
+{"id":"t-n4373533590","names":{"local":"Силикатный завод"},"altNames":[],"coord":[58.368161,51.210335],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n4373533590","coord":[58.368162,51.210308]},{"id":"t-n4373533789","coord":[58.36816,51.210363]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4373533590","osm:n4373533789"]},
+{"id":"t-n4716037074","names":{"local":"Автоматика"},"altNames":[],"coord":[58.358728,51.206016],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n4716037074","coord":[58.358794,51.206059]},{"id":"t-n4716037076","coord":[58.358663,51.205972]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4716037074","osm:n4716037076"]},
+{"id":"t-n4716037536","names":{"local":"Автовокзал"},"altNames":[],"coord":[58.34872,51.202986],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n4716037536","coord":[58.348787,51.203009]},{"id":"t-n4716037537","coord":[58.348652,51.202963]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n4716037536","osm:n4716037537"]},
+{"id":"t-n3440476110","names":{"local":"Железнодорожный вокзал"},"altNames":[],"coord":[58.340951,51.201529],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3440476110","coord":[58.340841,51.20148]},{"id":"t-n3440476111","coord":[58.341061,51.201579]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3440476110","osm:n3440476111"]},
+{"id":"t-n3440472743","names":{"local":"Улица Пушкина"},"altNames":[],"coord":[58.331773,51.1975],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3440472743","coord":[58.331741,51.197456]},{"id":"t-n3440472744","coord":[58.331805,51.197544]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3440472743","osm:n3440472744"]},
+{"id":"t-n3440461415","names":{"local":"Площадь Металлургов"},"altNames":["Парковая площадь"],"coord":[58.324542,51.19567],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3440461415","coord":[58.324913,51.195674]},{"id":"t-n3440461416","coord":[58.324172,51.195667]}],"interchangeSec":77,"interchangeBasis":"estimated","sourceIds":["osm:n3440461415","osm:n3440461416"]},
+{"id":"t-n1419899281","names":{"local":"Строительный техникум"},"altNames":[],"coord":[58.3136,51.195962],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1419899281","coord":[58.313765,51.19597]},{"id":"t-n1419899362","coord":[58.313436,51.195954]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1419899281","osm:n1419899362"]},
+{"id":"t-n11597532342","names":{"local":"Unnamed stop"},"altNames":[],"coord":[58.307458,51.196148],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"group":"t-n11597532341","interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11597532342"]},
+{"id":"t-n3440420604","names":{"local":"Улица Марии Корецкой"},"altNames":[],"coord":[58.296774,51.194148],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3440420604","coord":[58.296685,51.194086]},{"id":"t-n3440420605","coord":[58.296864,51.194211]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3440420604","osm:n3440420605"]},
+{"id":"t-n1425855336","names":{"local":"Городской рынок"},"altNames":["Дом быта"],"coord":[58.290447,51.191968],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1425855336","coord":[58.290584,51.191994]},{"id":"t-n3439306689","coord":[58.290311,51.191942]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1425855336","osm:n3439306689"]},
+{"id":"t-n1426871067","names":{"local":"Улица Гагарина"},"altNames":[],"coord":[58.285553,51.191553],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1426871067","coord":[58.285477,51.191532]},{"id":"t-n1426871068","coord":[58.285629,51.191575]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1426871067","osm:n1426871068"]},
+{"id":"t-n3439311312","names":{"local":"Универмаг «Новотроицк»"},"altNames":[],"coord":[58.278513,51.190953],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3439311312","coord":[58.278394,51.190927]},{"id":"t-n3440419333","coord":[58.278632,51.190978]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3439311312","osm:n3440419333"]},
+{"id":"t-n3440420729","names":{"local":"Улица Винокурова"},"altNames":[],"coord":[58.272196,51.19041],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3440420729","coord":[58.272071,51.190385]},{"id":"t-n3440420730","coord":[58.272321,51.190435]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3440420729","osm:n3440420730"]},
+{"id":"t-n1369903370","names":{"local":"Трамвайное управление"},"altNames":[],"coord":[58.269798,51.194537],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1369903370","coord":[58.269766,51.194568]},{"id":"t-n3440423446","coord":[58.26983,51.194507]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1369903370","osm:n3440423446"]},
+{"id":"t-n11597532341","names":{"local":"Unnamed stop"},"altNames":[],"coord":[58.30715,51.196134],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"group":"t-n11597532341","interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11597532341"]},
+{"id":"t-n1369924134","names":{"local":"Рынок"},"altNames":[],"coord":[58.304302,51.210164],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1369924134","coord":[58.304595,51.210359]},{"id":"t-n3440445058","coord":[58.304009,51.209968]}],"interchangeSec":84,"interchangeBasis":"estimated","sourceIds":["osm:n1369924134","osm:n3440445058"]},
+{"id":"t-n3440444364","names":{"local":"Улица Ломоносова"},"altNames":[],"coord":[58.299594,51.208822],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3440444364","coord":[58.299784,51.209072]},{"id":"t-n3440444365","coord":[58.299405,51.208573]}],"interchangeSec":86,"interchangeBasis":"estimated","sourceIds":["osm:n3440444364","osm:n3440444365"]},
+{"id":"t-n3440434367","names":{"local":"Улица Свистунова"},"altNames":[],"coord":[58.299116,51.204968],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3440434367","coord":[58.299139,51.204915]},{"id":"t-n3440434368","coord":[58.299094,51.205021]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3440434367","osm:n3440434368"]},
+{"id":"t-n3440432277","names":{"local":"Железнодорожная улица"},"altNames":[],"coord":[58.300323,51.19862],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3440432277","coord":[58.300369,51.198591]},{"id":"t-n3440432278","coord":[58.300276,51.198649]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3440432277","osm:n3440432278"]},
+{"id":"t-n1369937941","names":{"local":"ФЛЦ"},"altNames":[],"coord":[58.357804,51.210448],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1369937941","coord":[58.357904,51.210502]},{"id":"t-n4716037528","coord":[58.357704,51.210395]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1369937941","osm:n4716037528"]}
+],
+"services":[
+{"id":"tram-1.1","lineId":"tram-1","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12,13,14","status":"open","headsign":"ТУ","sourceIds":["osm:r1675752"]},
+{"id":"tram-1.2","lineId":"tram-1","stations":"14,13,12,11,10,9,15,7,6,5,4,3,2,1,0","status":"open","headsign":"КХП","sourceIds":["osm:r1675753"]},
+{"id":"tram-3.1","lineId":"tram-3","stations":"16,17,18,19,9,10,11,12,13,14","status":"open","headsign":"ТУ","sourceIds":["osm:r1675772"]},
+{"id":"tram-3.2","lineId":"tram-3","stations":"14,13,12,11,10,9,19,18,17,16","status":"open","headsign":"Рынок","sourceIds":["osm:r11650414"]},
+{"id":"tram-2.1","lineId":"tram-2","stations":"16,17,18,19,15,7,6,5,4,3,2,20","status":"open","headsign":"ФЛЦ","sourceIds":["osm:r1675773"]},
+{"id":"tram-2.2","lineId":"tram-2","stations":"20,2,3,4,5,6,7,8,19,18,17,16","status":"open","headsign":"Рынок","sourceIds":["osm:r11650413"]},
+{"id":"tram-4.1","lineId":"tram-4","stations":"20,2,3,4,5,6,7,8,9,10,11,12,13,14","status":"open","headsign":"ТУ","sourceIds":["osm:r11650411"]},
+{"id":"tram-4.2","lineId":"tram-4","stations":"14,13,12,11,10,9,15,7,6,5,4,3,2,20","status":"open","headsign":"ФЛЦ","sourceIds":["osm:r11650412"]},
+{"id":"tram-5.1","lineId":"tram-5","stations":"16,17,18,19,15,7,6,5,4,3,2,1,0","status":"open","headsign":"КХП","sourceIds":["osm:r11748855"]},
+{"id":"tram-5.2","lineId":"tram-5","stations":"0,1,2,3,4,5,6,7,8,19,18,17,16","status":"open","headsign":"Рынок","sourceIds":["osm:r11748856"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"tram-1":"0,1,95,517,0;1,2,129,823,0;2,3,125,781,0;3,4,101,570,0;4,5,126,789,0;5,6,104,594,0;6,7,123,763,0;7,8,86,428,0;8,9,130,827,0;9,10,96,518,0;10,11,76,344,0;11,12,93,495,0;12,13,87,444,0;13,14,102,572,0;14,13,102,572,0;13,12,87,444,0;12,11,93,495,0;11,10,76,344,0;10,9,96,518,0;9,15,127,804,0;15,7,88,450,0;7,6,123,763,0;6,5,104,594,0;5,4,126,789,0;4,3,101,570,0;3,2,125,781,0;2,1,129,823,0;1,0,95,517,0",
+"tram-3":"16,17,81,384,0;17,18,86,430,0;18,19,119,730,0;19,9,114,680,0;9,10,95,517,0;10,11,76,344,0;11,12,93,495,0;12,13,87,444,0;13,14,102,572,0;14,13,102,572,0;13,12,87,444,0;12,11,93,495,0;11,10,76,344,0;10,9,95,517,0;9,19,114,680,0;19,18,119,730,0;18,17,86,430,0;17,16,81,384,0",
+"tram-2":"16,17,80,381,0;17,18,86,430,0;18,19,119,730,0;19,15,109,635,0;15,7,88,450,0;7,6,123,763,0;6,5,104,593,0;5,4,126,789,0;4,3,101,570,0;3,2,125,781,0;2,20,108,629,0;20,2,108,629,0;2,3,125,781,0;3,4,101,570,0;4,5,126,789,0;5,6,104,593,0;6,7,123,763,0;7,8,86,428,0;8,19,111,653,0;19,18,119,730,0;18,17,86,430,0;17,16,80,381,0",
+"tram-4":"20,2,108,629,0;2,3,125,781,0;3,4,101,570,0;4,5,126,789,0;5,6,104,594,0;6,7,123,763,0;7,8,86,428,0;8,9,130,827,0;9,10,96,518,0;10,11,76,344,0;11,12,93,495,0;12,13,87,444,0;13,14,102,572,0;14,13,102,572,0;13,12,87,444,0;12,11,93,495,0;11,10,76,344,0;10,9,96,518,0;9,15,127,804,0;15,7,88,450,0;7,6,123,763,0;6,5,104,594,0;5,4,126,789,0;4,3,101,570,0;3,2,125,781,0;2,20,108,629,0",
+"tram-5":"16,17,80,381,0;17,18,86,430,0;18,19,119,730,0;19,15,109,635,0;15,7,88,450,0;7,6,123,763,0;6,5,104,593,0;5,4,126,789,0;4,3,101,570,0;3,2,125,781,0;2,1,129,823,0;1,0,95,517,0;0,1,95,517,0;1,2,129,823,0;2,3,125,781,0;3,4,101,570,0;4,5,126,789,0;5,6,104,593,0;6,7,123,763,0;7,8,86,428,0;8,19,111,653,0;19,18,119,730,0;18,17,86,430,0;17,16,80,381,0"
+}},
+"transfers":[
+{"from":"t-n11597532341","to":"t-n11597532342","seconds":90,"meters":22,"basis":"estimated","kind":"in-station","evidence":"inferred","wheelchair":"unknown"}
+],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"partial","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":false,"text":"2 stop(s) have no name in the source"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","21 of 21 stations have no step-free access information.","5 line(s) have no operator colour in the source; Nox Urban Rail assigned one.","1 walking transfer(s) are inferred from names and distance, not mapped.","19 station(s) have no English or romanised name in the source."],"updated":"2026-12-25"}
+}

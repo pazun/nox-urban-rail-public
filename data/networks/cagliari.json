@@ -1,0 +1,63 @@
+{
+"schemaVersion":2,
+"id":"cagliari",
+"city":{"local":"Cagliari","en":"Cagliari"},
+"country":"IT",
+"timezone":"Europe/Rome",
+"population":149257,
+"names":{"local":"Cagliari"},
+"aliases":[],
+"center":[9.09851,39.25816],
+"operators":[
+{"id":"arst","name":"ARST"},
+{"id":"trenitalia","name":"Trenitalia"},
+{"id":"arst-spa","name":"ARST SpA"}
+],
+"lines":[
+{"id":"1","ref":"1","names":{"local":"Tram 1"},"mode":"light_rail","status":"open","color":"#d8232a","style":"solid","operatorId":"arst","sourceIds":["osm:r5252357"]},
+{"id":"2","ref":"2","names":{"local":"Tram 2"},"mode":"light_rail","status":"open","color":"#1d5fb4","style":"solid","operatorId":"arst-spa","sourceIds":["osm:r5252358"]},
+{"id":"servizio-ferroviario-metropolitano","ref":"Servizio ferroviario metropolitano","names":{"local":"Servizio ferroviario metropolitano"},"mode":"commuter","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"trenitalia","sourceIds":["osm:r11932005"]}
+],
+"stations":[
+{"id":"r-n1325794893","names":{"local":"Cagliari Santa Gilla"},"altNames":["Cagliari S.Gilla"],"coord":[9.09759,39.226388],"status":"open","opened":"2008","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n1325794893","coord":[9.097574,39.226433]},{"id":"r-n1517924173","coord":[9.097607,39.226344]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n1325794893","osm:n1517924173"]},
+{"id":"r-n2333535834","names":{"local":"Elmas Aeroporto"},"altNames":[],"coord":[9.062931,39.25721],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n2333535834","coord":[9.062912,39.257189]},{"id":"r-n4569991246","coord":[9.062949,39.257232]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n2333535834","osm:n4569991246"]},
+{"id":"r-n1518089023","names":{"local":"Cagliari Elmas"},"altNames":[],"coord":[9.045276,39.264356],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n1518089023","coord":[9.04529,39.264378]},{"id":"r-n8157663029","coord":[9.045262,39.264333]}],"interchangeSec":120,"interchangeBasis":"estimated","wikidata":"Q3969147","sourceIds":["osm:n1518089023","osm:n8157663029"]},
+{"id":"r-n1325790227","names":{"local":"Assemini Carmine"},"altNames":[],"coord":[9.014043,39.281721],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n1325790227","coord":[9.014037,39.281711]},{"id":"r-n8157606172","coord":[9.014049,39.281731]}],"interchangeSec":120,"interchangeBasis":"estimated","wikidata":"Q3968921","sourceIds":["osm:n1325790227","osm:n8157606172"]},
+{"id":"r-n367868170","names":{"local":"Assemini"},"altNames":[],"coord":[8.998006,39.287617],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n367868170","coord":[8.997998,39.287599]},{"id":"r-n8157585739","coord":[8.998013,39.287635]}],"interchangeSec":120,"interchangeBasis":"estimated","wikidata":"Q3968918","sourceIds":["osm:n367868170","osm:n8157585739"]},
+{"id":"r-n1325790225","names":{"local":"Assemini Santa Lucia"},"altNames":["Assemini S. Lucia"],"coord":[8.989372,39.291019],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n1325790225","coord":[8.989356,39.291009]},{"id":"r-n8157505406","coord":[8.989387,39.291029]}],"interchangeSec":120,"interchangeBasis":"estimated","wikidata":"Q3968922","sourceIds":["osm:n1325790225","osm:n8157505406"]},
+{"id":"r-n1518083024","names":{"local":"Decimomannu"},"altNames":[],"coord":[8.965826,39.304713],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n1518083024","coord":[8.965815,39.304698]},{"id":"r-n1518083051","coord":[8.965837,39.304727]}],"interchangeSec":120,"interchangeBasis":"estimated","wikidata":"Q3969517","sourceIds":["osm:n1518083024","osm:n1518083051"]},
+{"id":"t-n1478021796","names":{"local":"Repubblica"},"altNames":[],"coord":[9.125259,39.21734],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1478021796"]},
+{"id":"t-n3577240403","names":{"local":"Gennari"},"altNames":[],"coord":[9.131268,39.220245],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n3577240403","coord":[9.131272,39.220229],"wheelchair":"yes"},{"id":"t-n3577240404","coord":[9.131264,39.22026],"wheelchair":"yes"}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3577240403","osm:n3577240404"]},
+{"id":"t-n3577240405","names":{"local":"Genneruxi"},"altNames":[],"coord":[9.131962,39.225934],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3577240405","coord":[9.131999,39.225922]},{"id":"t-n3577240406","coord":[9.131925,39.225947]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3577240405","osm:n3577240406"]},
+{"id":"t-n3577240409","names":{"local":"Mercalli"},"altNames":[],"coord":[9.136618,39.232299],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3577240409","coord":[9.136651,39.232278]},{"id":"t-n3577240410","coord":[9.136585,39.23232]}],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q18785588","sourceIds":["osm:n3577240409","osm:n3577240410"]},
+{"id":"t-n3577240414","names":{"local":"Vesalio"},"altNames":[],"coord":[9.137,39.241664],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3577240414","coord":[9.137025,39.241651]},{"id":"t-n3577240415","coord":[9.136975,39.241677]}],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q18785592","sourceIds":["osm:n3577240414","osm:n3577240415"]},
+{"id":"t-n12969308729","names":{"local":"Centro Commerciale"},"altNames":[],"coord":[9.135381,39.247018],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"t-n12969308729","coord":[9.135416,39.247036],"wheelchair":"yes"},{"id":"t-n2161325702","coord":[9.135345,39.247],"wheelchair":"yes"}],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q18785586","sourceIds":["osm:n12969308729","osm:n2161325702"]},
+{"id":"t-n3577240400","names":{"local":"Caracalla"},"altNames":[],"coord":[9.134214,39.252809],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3577240400","coord":[9.134219,39.252785]},{"id":"t-n3577240401","coord":[9.13421,39.252832]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3577240400","osm:n3577240401"]},
+{"id":"t-n3577240413","names":{"local":"Redentore"},"altNames":[],"coord":[9.13792,39.258995],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q18785606","sourceIds":["osm:n3577240413"]},
+{"id":"t-n1669040924","names":{"local":"San Gottardo"},"altNames":[],"coord":[9.141847,39.263938],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1669040924","coord":[9.141858,39.263987]},{"id":"t-n3577240408","coord":[9.141845,39.263927]},{"id":"t-n3577240407","coord":[9.141837,39.263901]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1669040924","osm:n3577240408","osm:n3577240407"]},
+{"id":"t-n1820877165","names":{"local":"Dell'Argine"},"altNames":[],"coord":[9.134581,39.264083],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1820877165","coord":[9.134537,39.264047]},{"id":"t-n3577240402","coord":[9.134624,39.264119]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1820877165","osm:n3577240402"]},
+{"id":"t-n3577240412","names":{"local":"Policlinico"},"altNames":[],"coord":[9.126415,39.269495],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3577240412"]},
+{"id":"t-n3836150796","names":{"local":"Settimo San Pietro"},"altNames":[],"coord":[9.176875,39.289364],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3836150796"]},
+{"id":"t-n1334013700","names":{"local":"Selargius Camelie"},"altNames":[],"coord":[9.147743,39.267008],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q26700172","sourceIds":["osm:n1334013700"]}
+],
+"services":[
+{"id":"1.1","lineId":"1","stations":"7,8,9,10,11,12,13,14,15,16,17","status":"open","headsign":"Policlinico","sourceIds":["osm:r386395"]},
+{"id":"1.2","lineId":"1","stations":"17,16,15,14,13,12,11,10,9,8,7","status":"open","headsign":"Repubblica","sourceIds":["osm:r2176550"]},
+{"id":"servizio-ferroviario-metropolitano.1","lineId":"servizio-ferroviario-metropolitano","stations":"0,1,2,3,4,5,6","status":"open","headsign":"Decimomannu","sourceIds":["osm:r2176198"]},
+{"id":"servizio-ferroviario-metropolitano.2","lineId":"servizio-ferroviario-metropolitano","stations":"6,5,4,3,2,1,0","status":"open","headsign":"Cagliari","sourceIds":["osm:r2176199"]},
+{"id":"2.1","lineId":"2","stations":"18,15,19","status":"open","headsign":"Policlinico","sourceIds":["osm:r5252355"]},
+{"id":"2.2","lineId":"2","stations":"15,18,19","status":"open","headsign":"Settimo San Pietro","sourceIds":["osm:r5252356"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"1":"7,8,106,620,0;8,9,120,861,0;9,10,118,820,0;10,11,132,1089,0;11,12,106,618,0;12,13,115,777,0;13,14,114,759,0;14,15,114,754,0;15,16,108,655,0;16,17,130,1050,0;17,16,130,1050,0;16,15,108,655,0;15,14,114,754,0;14,13,114,759,0;13,12,115,777,0;12,11,106,618,0;11,10,132,1089,0;10,9,118,820,0;9,8,120,861,0;8,7,106,620,0",
+"2":"18,15,307,4229,0;15,19,109,657,0;15,18,307,4229,0;18,19,270,3572,0",
+"servizio-ferroviario-metropolitano":"0,1,297,4780,0;1,2,157,1716,0;2,3,231,3342,0;3,4,149,1532,0;4,5,118,851,0;5,6,196,2565,0;6,5,196,2565,0;5,4,118,851,0;4,3,149,1532,0;3,2,231,3342,0;2,1,157,1716,0;1,0,297,4780,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","17 of 20 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

@@ -1,0 +1,46 @@
+{
+"schemaVersion":2,
+"id":"joao-pessoa",
+"city":{"local":"João Pessoa","en":"João Pessoa","nl":"João Pessoa","ro":"João Pessoa","sv":"João Pessoa"},
+"country":"BR",
+"timezone":"America/Fortaleza",
+"population":817511,
+"names":{"local":"João Pessoa"},
+"aliases":[],
+"center":[-34.88324,-7.07266],
+"operators":[
+{"id":"cbtu","name":"CBTU"}
+],
+"lines":[
+{"id":"cbtu","ref":"CBTU","names":{"local":"Santa Rita/Cabedelo"},"mode":"light_rail","status":"open","color":"#1f8a3b","style":"solid","operatorId":"cbtu","sourceIds":["osm:r10570416"]}
+],
+"stations":[
+{"id":"t-n7123565397","names":{"local":"Santa Rita"},"altNames":[],"coord":[-34.980238,-7.124943],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","wikidata":"Q18475783","sourceIds":["osm:n7123565397"]},
+{"id":"t-n921663459","names":{"local":"Várzea Nova"},"altNames":[],"coord":[-34.955446,-7.11997],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n921663459"]},
+{"id":"t-n2111531413","names":{"local":"Bayeux"},"altNames":[],"coord":[-34.928012,-7.127445],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n2111531413"]},
+{"id":"t-n11718195492","names":{"local":"Alto do Mateus"},"altNames":[],"coord":[-34.91289,-7.130387],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n11718195492"]},
+{"id":"t-n670611259","names":{"local":"Ilha do Bispo"},"altNames":[],"coord":[-34.901571,-7.127204],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n670611259"]},
+{"id":"t-n5212428248","names":{"local":"João Pessoa"},"altNames":[],"coord":[-34.890674,-7.115129],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5212428248"]},
+{"id":"t-n1672898551","names":{"local":"Mandacaru"},"altNames":[],"coord":[-34.863892,-7.100022],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1672898551","coord":[-34.863867,-7.100071]},{"id":"t-n8807184850","coord":[-34.863917,-7.099972]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1672898551","osm:n8807184850"]},
+{"id":"t-n1672897885","names":{"local":"Renascer"},"altNames":[],"coord":[-34.855237,-7.075184],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1672897885"]},
+{"id":"t-n8807164309","names":{"local":"Jacaré"},"altNames":[],"coord":[-34.850326,-7.036443],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8807164309"]},
+{"id":"t-n1675100079","names":{"local":"Poço"},"altNames":[],"coord":[-34.841572,-7.019615],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1675100079"]},
+{"id":"t-n8807152026","names":{"local":"Jardim Camboinha"},"altNames":["Nova 4 - IFPB"],"coord":[-34.833559,-7.003932],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8807152026"]},
+{"id":"t-n1675101552","names":{"local":"Jardim Manguinhos"},"altNames":[],"coord":[-34.832693,-6.990218],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1675101552"]},
+{"id":"t-n1675102261","names":{"local":"Cabedelo"},"altNames":[],"coord":[-34.835958,-6.974118],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1675102261"]}
+],
+"services":[
+{"id":"cbtu.1","lineId":"cbtu","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12","status":"open","headsign":"Cabedelo","sourceIds":["osm:r3182693"]},
+{"id":"cbtu.2","lineId":"cbtu","stations":"12,11,10,9,8,7,6,5,4,3,2,1,0","status":"open","headsign":"Santa Rita","sourceIds":["osm:r10570415"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"cbtu":"0,1,231,2865,0;1,2,254,3276,0;2,3,169,1742,0;3,4,149,1386,0;4,5,180,1945,0;5,6,270,3566,0;6,7,263,3438,0;7,8,316,4391,0;8,9,190,2116,0;9,10,182,1975,0;10,11,159,1565,0;11,12,173,1826,0;12,11,173,1826,0;11,10,159,1565,0;10,9,182,1975,0;9,8,190,2116,0;8,7,316,4391,0;7,6,263,3438,0;6,5,270,3566,0;5,4,180,1945,0;4,3,149,1386,0;3,2,169,1742,0;2,1,254,3276,0;1,0,231,2865,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","13 of 13 stations have no step-free access information."],"updated":"2026-12-25"}
+}

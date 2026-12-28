@@ -1,0 +1,60 @@
+{
+"schemaVersion":2,
+"id":"el-paso",
+"city":{"local":"El Paso","es":"El Paso","en":"El Paso","cs":"El Paso","bg":"Ел Пасо","ru":"Эль-Пасо","uk":"Ель-Пасо","de":"El Paso","fi":"El Paso","sv":"El Paso","da":"El Paso","fr":"El Paso","hr":"El Paso","hu":"El Paso","it":"El Paso","nb":"El Paso","nl":"El Paso","pl":"El Paso","pt":"El Paso","ro":"El Paso","sk":"El Paso","fa":"ال پاسو","tr":"El Paso","ar":"إل باسو","el":"Ελ Πάσο","he":"אל פאסו","ja":"エル・パソ","kk":"Эл Пасо","ko":"엘패소","sr":"Ел Пасо","zh":"艾爾帕索"},
+"country":"US",
+"timezone":"America/Denver",
+"population":678815,
+"names":{"local":"El Paso"},
+"aliases":[],
+"center":[-106.49334,31.76489],
+"operators":[
+{"id":"sun-metro","name":"Sun Metro"}
+],
+"lines":[
+{"id":"el-paso-streetcar","ref":"El Paso Streetcar","names":{"local":"El Paso Streetcar"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"sun-metro","sourceIds":["osm:r12353655"]}
+],
+"stations":[
+{"id":"t-n6051513184","names":{"local":"Glory Road Transit Center"},"altNames":[],"coord":[-106.504407,31.776813],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6051513184"]},
+{"id":"t-n8450226331","names":{"local":"Boston"},"altNames":[],"coord":[-106.502311,31.774436],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8450226331"]},
+{"id":"t-n7370258545","names":{"local":"University"},"altNames":[],"coord":[-106.501136,31.773089],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7370258545"]},
+{"id":"t-n8450226330","names":{"local":"Hague"},"altNames":[],"coord":[-106.499487,31.771224],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8450226330"]},
+{"id":"t-n8450226329","names":{"local":"Schuster"},"altNames":[],"coord":[-106.498069,31.769603],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8450226329"]},
+{"id":"t-n8450226328","names":{"local":"Cliff"},"altNames":[],"coord":[-106.496507,31.767843],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8450226328"]},
+{"id":"t-n8450226327","names":{"local":"Rio Grande"},"altNames":[],"coord":[-106.493333,31.764215],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8450226327"]},
+{"id":"t-n8450226326","names":{"local":"Yandell"},"altNames":[],"coord":[-106.492209,31.762949],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8450226326"]},
+{"id":"t-n8450226325","names":{"local":"Arts District"},"altNames":[],"coord":[-106.49043,31.760985],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8450226325"]},
+{"id":"t-n8450226345","names":{"local":"San Jacinto"},"altNames":[],"coord":[-106.488727,31.761202],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8450226345"]},
+{"id":"t-n8450226344","names":{"local":"City Hall"},"altNames":[],"coord":[-106.48556,31.760056],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8450226344"]},
+{"id":"t-n8450226343","names":{"local":"Courthouse"},"altNames":[],"coord":[-106.484747,31.758271],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8450226343"]},
+{"id":"t-n8450226342","names":{"local":"1st Avenue"},"altNames":[],"coord":[-106.484281,31.756744],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8450226342"]},
+{"id":"t-n8450226341","names":{"local":"Stanton"},"altNames":[],"coord":[-106.484071,31.753281],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8450226341"]},
+{"id":"t-n8450226340","names":{"local":"El Paso"},"altNames":[],"coord":[-106.487676,31.752464],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8450226340"]},
+{"id":"t-n8450226348","names":{"local":"Downtown Transit Center"},"altNames":[],"coord":[-106.488598,31.753],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8450226348"]},
+{"id":"t-n8450226347","names":{"local":"Overland"},"altNames":[],"coord":[-106.489755,31.756675],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8450226347"]},
+{"id":"t-n8450226346","names":{"local":"Convention Center"},"altNames":[],"coord":[-106.490329,31.757967],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8450226346"]},
+{"id":"t-n7370300194","names":{"local":"Cleveland Square"},"altNames":[],"coord":[-106.490916,31.759772],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7370300194"]},
+{"id":"t-n8450226339","names":{"local":"Missouri"},"altNames":[],"coord":[-106.489034,31.762515],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8450226339"]},
+{"id":"t-n8450226338","names":{"local":"Montana"},"altNames":[],"coord":[-106.490364,31.764021],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8450226338"]},
+{"id":"t-n8450226337","names":{"local":"Arizona"},"altNames":[],"coord":[-106.492271,31.766081],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8450226337"]},
+{"id":"t-n8450226336","names":{"local":"Cathedral"},"altNames":[],"coord":[-106.493552,31.767555],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8450226336"]},
+{"id":"t-n8450226335","names":{"local":"Rim"},"altNames":[],"coord":[-106.496745,31.771153],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8450226335"]},
+{"id":"t-n8450226334","names":{"local":"Kern"},"altNames":[],"coord":[-106.499929,31.774791],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8450226334"]},
+{"id":"t-n8450226333","names":{"local":"Cincinnati"},"altNames":[],"coord":[-106.502221,31.777388],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8450226333"]},
+{"id":"t-n8450226332","names":{"local":"Baltimore"},"altNames":[],"coord":[-106.503553,31.777849],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8450226332"]}
+],
+"services":[
+{"id":"el-paso-streetcar.1","lineId":"el-paso-streetcar","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15","status":"open","headsign":"Downtown Transit Center","sourceIds":["osm:r12353653"]},
+{"id":"el-paso-streetcar.2","lineId":"el-paso-streetcar","stations":"15,16,17,18,9,19,20,21,22,23,24,25,26,0","status":"open","headsign":"Glory Road Transit Center","sourceIds":["osm:r12353654"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"el-paso-streetcar":"0,1,75,330,0;1,2,59,186,0;2,3,67,259,0;3,4,63,225,0;4,5,65,245,0;5,6,94,503,0;6,7,58,176,0;7,8,69,276,0;8,9,61,211,0;9,10,86,436,0;10,11,63,223,0;11,12,57,175,0;12,13,88,450,0;13,14,77,353,0;14,15,54,144,0;15,16,85,423,0;16,17,55,155,0;17,18,68,266,0;18,9,67,261,0;9,19,59,188,0;19,20,61,209,0;20,21,70,292,0;21,22,61,204,0;22,23,94,501,0;23,24,94,504,0;24,25,78,361,0;25,26,58,180,0;26,0,57,169,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","27 of 27 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

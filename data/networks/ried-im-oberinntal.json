@@ -1,0 +1,37 @@
+{
+"schemaVersion":2,
+"id":"ried-im-oberinntal",
+"city":{"local":"Ried im Oberinntal","en":"Ried im Oberinntal","sv":"Ried im Oberinntal"},
+"country":"AT",
+"timezone":"Europe/Vienna",
+"population":1365,
+"names":{"local":"Ried im Oberinntal"},
+"aliases":[],
+"center":[10.60622,47.03897],
+"operators":[
+{"id":"seilbahn-komperdell-gmbh","name":"Seilbahn Komperdell GmbH"}
+],
+"lines":[
+{"id":"u","ref":"U","names":{"local":"U-Bahn Serfaus"},"mode":"metro","status":"open","color":"#156ab8","style":"solid","operatorId":"seilbahn-komperdell-gmbh","sourceIds":["osm:r9673853"]}
+],
+"stations":[
+{"id":"r-n1684036704","names":{"local":"Serfaus Parkplatz"},"altNames":["Serfaus Parkplatz (U)"],"coord":[10.613767,47.038311],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"r-n1684036704","coord":[10.613773,47.038327],"wheelchair":"yes"},{"id":"r-w301135263","coord":[10.613761,47.038294]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n1684036704","osm:w301135263"]},
+{"id":"r-n240129157","names":{"local":"Serfaus Kirche"},"altNames":["Serfaus Kirche (U)"],"coord":[10.608403,47.038238],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"r-n240129157","coord":[10.60842,47.038249],"wheelchair":"yes"},{"id":"r-w301135257","coord":[10.608385,47.038226],"wheelchair":"yes"}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n240129157","osm:w301135257"]},
+{"id":"r-n240129222","names":{"local":"Serfaus Zentrum"},"altNames":["Serfaus Zentrum (U)"],"coord":[10.604967,47.03869],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"r-n240129222","coord":[10.605006,47.038698],"wheelchair":"yes"},{"id":"r-w301135265","coord":[10.604928,47.038682],"wheelchair":"yes"}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n240129222","osm:w301135265"]},
+{"id":"r-n240129620","names":{"local":"Serfaus Seilbahn"},"altNames":["Serfaus Seilbahn (U)"],"coord":[10.597734,47.04065],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"r-n240129620","coord":[10.597763,47.040656],"wheelchair":"yes"},{"id":"r-w301135261","coord":[10.597705,47.040645],"wheelchair":"yes"}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n240129620","osm:w301135261"]}
+],
+"services":[
+{"id":"u.1","lineId":"u","stations":"0,1,2,3","status":"open","headsign":"Serfaus Seilbahn","sourceIds":["osm:r2728509"]},
+{"id":"u.2","lineId":"u","stations":"3,2,1,0","status":"open","headsign":"Serfaus Parkplatz","sourceIds":["osm:r4004190"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"u":"0,1,78,429,0;1,2,67,267,0;2,3,87,593,0;3,2,87,593,0;2,1,67,267,0;1,0,78,429,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet."],"updated":"2026-12-25"}
+}

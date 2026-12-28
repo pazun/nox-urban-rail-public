@@ -1,0 +1,53 @@
+{
+"schemaVersion":2,
+"id":"yokkaichi",
+"city":{"local":"Yokkaichi","en":"Yokkaichi","ja":"四日市市","ar":"يوكايتشي","bg":"Йокаичи","cs":"Jokkaiči","da":"Yokkaichi","de":"Yokkaichi","el":"Γιοκαίτσι","es":"Yokkaichi","fa":"یوکایچی، میه","fi":"Yokkaichi","fr":"Yokkaichi","hu":"Jokkaicsi","it":"Yokkaichi","ko":"욧카이치시","nb":"Yokkaichi","nl":"Yokkaichi","pl":"Yokkaichi","pt":"Yokkaichi","ro":"Yokkaichi","ru":"Йоккаити","sr":"Јокаичи","sv":"Yokkaichi","tr":"Yokkaichi","uk":"Йоккаїчі","zh":"四日市市"},
+"country":"JP",
+"timezone":"Asia/Tokyo",
+"population":305424,
+"names":{"local":"Yokkaichi"},
+"aliases":[],
+"center":[136.55766,34.95258],
+"operators":[
+{"id":"op-1","name":"Kintetsu Railway"},
+{"id":"op-2","name":"Kintetsu Railway"}
+],
+"lines":[
+{"id":"k","ref":"K","names":{"local":"近畿日本鉄道湯の山線 普通","en":"Kintetsu Yunoyama Line Local"},"mode":"commuter","status":"open","color":"#153f97","style":"solid","operatorId":"op-1","sourceIds":["osm:r11955287"]},
+{"id":"l","ref":"L","names":{"local":"近畿日本鉄道鈴鹿線 普通","en":"Kintetsu Suzuka line Local"},"mode":"commuter","status":"open","color":"#153f97","style":"solid","operatorId":"op-2","sourceIds":["osm:r11958688"]}
+],
+"stations":[
+{"id":"r-n416052684","names":{"local":"湯の山温泉","en":"Yunoyama-Onsen","ko":"유노야마온천"},"altNames":[],"coord":[136.474034,35.011795],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q8061376","sourceIds":["osm:n416052684"]},
+{"id":"r-n416052462","names":{"local":"大羽根園","en":"Obaneen","ko":"오바네엔"},"altNames":[],"coord":[136.494455,35.012586],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q8081423","sourceIds":["osm:n416052462"]},
+{"id":"r-n416052488","names":{"local":"中菰野","en":"Naka-Komono","ko":"나카코모노"},"altNames":[],"coord":[136.504333,35.012298],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q3894757","sourceIds":["osm:n416052488"]},
+{"id":"r-n416052440","names":{"local":"菰野","en":"Komono","ko":"고모노"},"altNames":[],"coord":[136.517754,35.008658],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n416052440","coord":[136.517757,35.008674]},{"id":"r-n8172711068","coord":[136.517752,35.008643]}],"interchangeSec":120,"interchangeBasis":"estimated","wikidata":"Q3894746","sourceIds":["osm:n416052440","osm:n8172711068"]},
+{"id":"r-n416052625","names":{"local":"桜","en":"Sakura","ko":"사쿠라"},"altNames":[],"coord":[136.541635,34.99656],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n416052625","coord":[136.541622,34.996546]},{"id":"r-n8172711057","coord":[136.541649,34.996574]}],"interchangeSec":120,"interchangeBasis":"estimated","wikidata":"Q7403173","sourceIds":["osm:n416052625","osm:n8172711057"]},
+{"id":"r-n416052925","names":{"local":"高角","en":"Takatsuno","ko":"다카쓰노"},"altNames":[],"coord":[136.554259,34.983446],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n416052925","coord":[136.55424,34.983433]},{"id":"r-n8172711052","coord":[136.554277,34.98346]}],"interchangeSec":120,"interchangeBasis":"estimated","wikidata":"Q4142974","sourceIds":["osm:n416052925","osm:n8172711052"]},
+{"id":"r-n416052460","names":{"local":"伊勢川島","en":"Ise-Kawashima","ko":"이세카와시마"},"altNames":[],"coord":[136.566733,34.97765],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n416052460","coord":[136.566736,34.977632]},{"id":"r-n8172711037","coord":[136.566731,34.977668]}],"interchangeSec":120,"interchangeBasis":"estimated","wikidata":"Q4142954","sourceIds":["osm:n416052460","osm:n8172711037"]},
+{"id":"r-n416052549","names":{"local":"伊勢松本","en":"Ise-Matsumoto","ko":"이세마쓰모토"},"altNames":[],"coord":[136.590576,34.969789],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n416052549","coord":[136.590559,34.969764]},{"id":"r-n8172711112","coord":[136.590593,34.969815]}],"interchangeSec":120,"interchangeBasis":"estimated","wikidata":"Q4142990","sourceIds":["osm:n416052549","osm:n8172711112"]},
+{"id":"r-n416052442","names":{"local":"中川原","en":"Nakagawara","ko":"나카가와라"},"altNames":[],"coord":[136.603227,34.969351],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n416052442","coord":[136.603222,34.969366]},{"id":"r-n8172711116","coord":[136.603231,34.969335]}],"interchangeSec":120,"interchangeBasis":"estimated","wikidata":"Q4142961","sourceIds":["osm:n416052442","osm:n8172711116"]},
+{"id":"r-n2562569372","names":{"local":"近鉄四日市","en":"Kintetsu-Yokkaichi"},"altNames":[],"coord":[136.618293,34.966551],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"r-n2562569372","coord":[136.618228,34.966548],"wheelchair":"yes"},{"id":"r-n8132552994","coord":[136.618359,34.966554],"wheelchair":"yes"}],"interchangeSec":120,"interchangeBasis":"estimated","wikidata":"Q6414379","sourceIds":["osm:n2562569372","osm:n8132552994"]},
+{"id":"r-n289283511","names":{"local":"平田町","en":"Hiratacho","ko":"히라타초"},"altNames":[],"coord":[136.541899,34.874943],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q5769516","sourceIds":["osm:n289283511"]},
+{"id":"r-n289283482","names":{"local":"三日市","en":"Mikkaichi","ko":"밋카이치"},"altNames":[],"coord":[136.562022,34.880221],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q6849914","sourceIds":["osm:n289283482"]},
+{"id":"r-n289283420","names":{"local":"鈴鹿市","en":"Suzukashi","ko":"스즈카시"},"altNames":[],"coord":[136.582544,34.884107],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n289283420","coord":[136.582529,34.884096]},{"id":"r-n8175919305","coord":[136.58256,34.884118]}],"interchangeSec":120,"interchangeBasis":"estimated","wikidata":"Q11649493","sourceIds":["osm:n289283420","osm:n8175919305"]},
+{"id":"r-n289283385","names":{"local":"柳","en":"Yanagi","ko":"야나기"},"altNames":[],"coord":[136.596297,34.871149],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q8048223","sourceIds":["osm:n289283385"]},
+{"id":"r-n1920200958","names":{"local":"伊勢若松","en":"Ise-Wakamatsu"},"altNames":[],"coord":[136.616774,34.869642],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","wikidata":"Q6079535","sourceIds":["osm:n1920200958"]}
+],
+"services":[
+{"id":"k.1","lineId":"k","stations":"0,1,2,3,4,5,6,7,8,9","status":"open","headsign":"近鉄四日市","sourceIds":["osm:r11955276"]},
+{"id":"k.2","lineId":"k","stations":"9,8,7,6,5,4,3,2,1,0","status":"open","headsign":"湯の山温泉","sourceIds":["osm:r11955286"]},
+{"id":"l.1","lineId":"l","stations":"10,11,12,13,14","status":"open","headsign":"伊勢若松","sourceIds":["osm:r11958682"]},
+{"id":"l.2","lineId":"l","stations":"14,13,12,11,10","status":"open","headsign":"平田町","sourceIds":["osm:r11958687"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"k":"0,1,165,1874,0;1,2,121,919,0;2,3,139,1321,0;3,4,198,2599,0;4,5,165,1891,0;5,6,144,1426,0;6,7,191,2452,0;7,8,134,1205,0;8,9,157,1696,0;9,8,157,1696,0;8,7,134,1205,0;7,6,191,2452,0;6,5,144,1426,0;5,4,165,1891,0;4,3,198,2599,0;3,2,139,1321,0;2,1,121,919,0;1,0,165,1874,0",
+"l":"10,11,167,1928,0;11,12,177,2156,0;12,13,167,1933,0;13,14,179,2187,0;14,13,179,2187,0;13,12,167,1933,0;12,11,177,2156,0;11,10,167,1928,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","14 of 15 stations have no step-free access information."],"updated":"2026-12-25"}
+}

@@ -1,0 +1,43 @@
+{
+"schemaVersion":2,
+"id":"cheryomushki",
+"city":{"local":"Cherëmushki","en":"Cheryomushki","nl":"Tsjerjomoesjki","ru":"Черёмушки","de":"Tscherjomuschki","fr":"Tcheremouchki","hu":"Cserjomuski","ja":"チェリョームシキ","pl":"Czeriomuszki","zh":"切廖穆什基_(哈卡斯共和国)"},
+"country":"RU",
+"timezone":"Asia/Krasnoyarsk",
+"population":9011,
+"names":{"local":"Cheryomushki"},
+"aliases":[],
+"center":[91.4062,52.84766],
+"operators":[],
+"lines":[
+{"id":"line-1","ref":"Черёмушкинский трамвай: ","names":{"local":"Черёмушкинский трамвай: на север"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","sourceIds":["osm:r2345458"]},
+{"id":"line-2","ref":"Черёмушкинский трамвай: ","names":{"local":"Черёмушкинский трамвай: на юг"},"mode":"tram","status":"open","color":"#d62f3a","colorAssigned":true,"style":"solid","sourceIds":["osm:r2345459"]}
+],
+"stations":[
+{"id":"t-n1263169446","names":{"local":"СШГЭС"},"altNames":[],"coord":[91.37434,52.829997],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1263169446"]},
+{"id":"t-n1263169471","names":{"local":"ОРУ-500"},"altNames":[],"coord":[91.383402,52.834425],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1263169471"]},
+{"id":"t-n1259495601","names":{"local":"Пожарное депо"},"altNames":[],"coord":[91.404655,52.842174],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1259495601"]},
+{"id":"t-n1263169598","names":{"local":"Трамвайное депо"},"altNames":[],"coord":[91.409953,52.845525],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1263169598"]},
+{"id":"t-n1263169430","names":{"local":"Центральная"},"altNames":[],"coord":[91.416368,52.850037],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1263169430"]},
+{"id":"t-n1263169536","names":{"local":"Баня"},"altNames":[],"coord":[91.419758,52.853698],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1263169536"]},
+{"id":"t-n1263169526","names":{"local":"Рабочая"},"altNames":[],"coord":[91.421219,52.86123],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1263169526"]},
+{"id":"t-n1263169502","names":{"local":"Вторая терасса"},"altNames":[],"coord":[91.419929,52.864196],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1263169502"]}
+],
+"services":[
+{"id":"line-1.1","lineId":"line-1","stations":"0,1,2,3,4,5,6,7","status":"open","headsign":"Вторая терасса","sourceIds":["osm:r2345458"]},
+{"id":"line-1.2","lineId":"line-1","stations":"7,6,5,4,3,2,1,0","status":"open","sourceIds":["osm:r2345458#reverse"]},
+{"id":"line-2.1","lineId":"line-2","stations":"@1:0:8","status":"open","headsign":"СШГЭС","sourceIds":["osm:r2345459"]},
+{"id":"line-2.2","lineId":"line-2","stations":"@0:0:8","status":"open","sourceIds":["osm:r2345459#reverse"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"line-1":"0,1,126,790,0;1,2,227,1701,0;2,3,95,516,0;3,4,112,663,0;4,5,90,466,0;5,6,135,871,0;6,7,76,343,0;7,6,76,343,0;6,5,135,871,0;5,4,90,466,0;4,3,112,663,0;3,2,95,516,0;2,1,227,1701,0;1,0,126,790,0",
+"line-2":"7,6,76,343,0;6,5,135,871,0;5,4,90,466,0;4,3,112,663,0;3,2,95,516,0;2,1,227,1701,0;1,0,126,790,0;0,1,126,790,0;1,2,227,1701,0;2,3,95,516,0;3,4,112,663,0;4,5,90,466,0;5,6,135,871,0;6,7,76,343,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","8 of 8 stations have no step-free access information.","2 line(s) have no operator colour in the source; Nox Urban Rail assigned one.","8 station(s) have no English or romanised name in the source."],"updated":"2026-12-25"}
+}

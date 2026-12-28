@@ -1,0 +1,49 @@
+{
+"schemaVersion":2,
+"id":"wonsan",
+"city":{"local":"Wŏnsan","zh":"元山市","ar":"وونسان","bg":"Уънсан","cs":"Wonsan","da":"Wonsan","de":"Wŏnsan","el":"Ουόνσαν","en":"Wonsan","es":"Wŏnsan","fa":"ونسان","fi":"Wŏnsan","fr":"Wonsan","he":"וונסן","hu":"Vonszan","it":"Wŏnsan","ja":"元山市","ko":"원산시","nb":"Wonsan","nl":"Wŏnsan","pl":"Wŏnsan","pt":"Wonsan","ro":"Wonsan","ru":"Вонсан","sk":"Wonsan","sr":"Вонсан","sv":"Wonsan","tr":"Wonsan","uk":"Вонсан"},
+"country":"KP",
+"timezone":"Asia/Pyongyang",
+"population":329207,
+"names":{"local":"Wonsan"},
+"aliases":[],
+"center":[127.49263,39.16749],
+"operators":[
+{"id":"op-1","name":"원산갈마해안관광지구 궤도전차"}
+],
+"lines":[
+{"id":"line-1","ref":"원산갈마해안관광지구 궤도전차","names":{"local":"원산갈마해안관광지구 궤도전차"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"op-1","sourceIds":["osm:r12222192"]}
+],
+"stations":[
+{"id":"t-n10038364722","names":{"local":"Unnamed stop"},"altNames":[],"coord":[127.510311,39.153685],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10038364722"]},
+{"id":"t-n10038364723","names":{"local":"Unnamed stop"},"altNames":[],"coord":[127.501489,39.158774],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"group":"t-n10038364723","interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10038364723"]},
+{"id":"t-n10038364724","names":{"local":"Unnamed stop"},"altNames":[],"coord":[127.495032,39.163852],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"group":"t-n10038364724","interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10038364724"]},
+{"id":"t-n10038364725","names":{"local":"Unnamed stop"},"altNames":[],"coord":[127.488865,39.171164],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"group":"t-n10038364725","interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10038364725"]},
+{"id":"t-n10038364726","names":{"local":"Unnamed stop"},"altNames":[],"coord":[127.484765,39.178058],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10038364726"]},
+{"id":"t-n10038364727","names":{"local":"Unnamed stop"},"altNames":[],"coord":[127.481511,39.185727],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10038364727"]},
+{"id":"t-n10038364728","names":{"local":"Unnamed stop"},"altNames":[],"coord":[127.476664,39.182552],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10038364728"]},
+{"id":"t-n10038364729","names":{"local":"Unnamed stop"},"altNames":[],"coord":[127.482802,39.175458],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10038364729"]},
+{"id":"t-n10038364730","names":{"local":"Unnamed stop"},"altNames":[],"coord":[127.488268,39.169887],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"group":"t-n10038364725","interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10038364730"]},
+{"id":"t-n10038364731","names":{"local":"Unnamed stop"},"altNames":[],"coord":[127.494649,39.162148],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"group":"t-n10038364724","interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10038364731"]},
+{"id":"t-n10038364732","names":{"local":"Unnamed stop"},"altNames":[],"coord":[127.499107,39.158447],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"group":"t-n10038364723","interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10038364732"]},
+{"id":"t-n10038364733","names":{"local":"Unnamed stop"},"altNames":[],"coord":[127.508108,39.150092],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n10038364733"]}
+],
+"services":[
+{"id":"line-1.1","lineId":"line-1","stations":"0,1,2,3,4,5","status":"open","headsign":"명사십리","sourceIds":["osm:r12222190"]},
+{"id":"line-1.2","lineId":"line-1","stations":"6,7,8,9,10,11","status":"open","headsign":"룡천","sourceIds":["osm:r12222191"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"line-1":"0,1,143,948,0;1,2,126,795,0;2,3,146,972,0;3,4,132,845,0;4,5,138,898,0;6,7,144,954,0;7,8,126,791,0;8,9,151,1021,0;9,10,101,566,0;10,11,175,1229,0"
+}},
+"transfers":[
+{"from":"t-n10038364723","to":"t-n10038364732","seconds":250,"meters":209,"basis":"estimated","kind":"in-station","evidence":"inferred","wheelchair":"unknown"},
+{"from":"t-n10038364724","to":"t-n10038364731","seconds":235,"meters":192,"basis":"estimated","kind":"in-station","evidence":"inferred","wheelchair":"unknown"},
+{"from":"t-n10038364725","to":"t-n10038364730","seconds":197,"meters":151,"basis":"estimated","kind":"in-station","evidence":"inferred","wheelchair":"unknown"}
+],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"partial","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":false,"text":"12 stop(s) have no name in the source"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","12 of 12 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one.","3 walking transfer(s) are inferred from names and distance, not mapped."],"updated":"2026-12-25"}
+}

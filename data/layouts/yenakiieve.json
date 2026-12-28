@@ -1,0 +1,15 @@
+{
+"schemaVersion":2,
+"networkId":"yenakiieve",
+"origin":"generated",
+"nodes":[
+{"id":"t-n1567553201","stations":["t-n1567553201"],"x":0,"y":53.5},
+{"id":"t-n1567553271","stations":["t-n1567553271"],"x":0,"y":0},
+{"id":"t-n1348970444","stations":["t-n1348970444"],"x":56,"y":0}
+],
+"edges":[
+{"a":"t-n1567553201","b":"t-n1567553271","lines":["tram-1"],"points":[]},
+{"a":"t-n1348970444","b":"t-n1567553271","lines":["tram-3"],"points":[]}
+],
+"labels":{}
+}

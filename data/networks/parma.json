@@ -1,0 +1,33 @@
+{
+"schemaVersion":2,
+"id":"parma",
+"city":{"local":"Parma","en":"Parma","it":"Parma","ja":"パーマ","es":"Parma","pl":"Parma","fr":"Parma","nl":"Parma","ru":"Парма","nb":"Parma","cs":"Parma","da":"Parma","fi":"Parma","hu":"Parma","pt":"Parma","sk":"Parma","sr":"Парма","sv":"Parma","tr":"Parma","ar":"بارما","fa":"پارما","kk":"Парма","ko":"파마","uk":"Парма","zh":"帕爾馬","he":"פארמה","el":"Πάρμα","de":"Parma, OH"},
+"country":"US",
+"timezone":"America/New_York",
+"population":79937,
+"names":{"local":"Parma"},
+"aliases":[],
+"center":[-81.71523,41.44518],
+"operators":[],
+"lines":[
+{"id":"line","ref":"Line","names":{"local":"Line"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","headwaySec":1200,"headwayBasis":"published","sourceIds":["osm:r19807284","osm:r19807285"]}
+],
+"stations":[
+{"id":"t-n1992853547","names":{"local":"African Elephant Crossing Stop"},"altNames":[],"coord":[-81.713256,41.446523],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1992853547"]},
+{"id":"t-n2757611846","names":{"local":"Primate, Cat & Aquatics Stop"},"altNames":[],"coord":[-81.717201,41.443842],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n2757611846"]}
+],
+"services":[
+{"id":"line.1","lineId":"line","stations":"0,1","status":"open","headsign":"Primate, Cat & Aquatics Stop","sourceIds":["osm:r19807284"]},
+{"id":"line.2","lineId":"line","stations":"1,0","status":"open","headsign":"African Elephant Crossing Stop","sourceIds":["osm:r19807285"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"line":"0,1,119,727,0;1,0,119,727,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","2 of 2 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

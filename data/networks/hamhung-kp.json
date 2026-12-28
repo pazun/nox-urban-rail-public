@@ -1,0 +1,42 @@
+{
+"schemaVersion":2,
+"id":"hamhung-kp",
+"city":{"local":"Hŭngnam","en":"Hamhung","nb":"Hungnam","bg":"Хъннам","cs":"Hŭngnam","da":"Hungnam","de":"Hŭngnam","es":"Hŭngnam","fr":"Hŭngnam","he":"הנגנאם","it":"Hŭngnam","ja":"興南区域","ko":"흥남구역","nl":"Hungnam","pl":"Hŭngnam","ru":"Хыннам","sv":"Hungnam","tr":"Hungnam","zh":"興南區域"},
+"country":"KP",
+"timezone":"Asia/Pyongyang",
+"population":346082,
+"names":{"local":"Hamhung"},
+"aliases":[],
+"center":[127.58508,39.85937],
+"operators":[
+{"id":"op-1","name":"함흥"}
+],
+"lines":[
+{"id":"soho-line-northbound","ref":"서호선","names":{"en":"Sŏho Line","local":"서호선 (西湖線)","ru":"Сохо (North)","zh":"西湖线","fr":"ligne SOHO"},"mode":"light_rail","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"op-1","sourceIds":["osm:r12247286"]}
+],
+"stations":[
+{"id":"t-n14356360376","names":{"local":"서호역","en":"Soho","ru":"Сохо","zh":"西湖站","fr":"Sœho"},"altNames":[],"coord":[127.649154,39.829199],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n14356360376"]},
+{"id":"t-n10023350019","names":{"local":"하덕역","en":"Hadŏk","ru":"Хадук","zh":"荷德站","fr":"Hadœk"},"altNames":[],"coord":[127.629461,39.842134],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n10023350019","coord":[127.629717,39.841982]},{"id":"t-n2583431151","coord":[127.629205,39.842286]}],"interchangeSec":80,"interchangeBasis":"estimated","sourceIds":["osm:n10023350019","osm:n2583431151"]},
+{"id":"t-n10023350018","names":{"local":"룡성역","en":"Ryongsŏng","ru":"Рйонгсунг","zh":"龙城站","fr":"Ryonsung"},"altNames":[],"coord":[127.605609,39.826782],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n10023350018","coord":[127.605225,39.826594]},{"id":"t-n2583861448","coord":[127.605994,39.82697]}],"interchangeSec":101,"interchangeBasis":"estimated","sourceIds":["osm:n10023350018","osm:n2583861448"]},
+{"id":"t-n10023350017","names":{"local":"운성","en":"Unsŏng","ru":"Унсонг","zh":"云城","ko":"운중","fr":"Ounsung"},"altNames":["운성역"],"coord":[127.591451,39.834496],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n10023350017","coord":[127.591266,39.83478]},{"id":"t-n2583325429","coord":[127.591636,39.834212]}],"interchangeSec":94,"interchangeBasis":"estimated","sourceIds":["osm:n10023350017","osm:n2583325429"]},
+{"id":"t-n14356349872","names":{"local":"흥덕역","en":"Hŭngdŏk","ru":"Хындок","zh":"兴德站","fr":"Heungduk"},"altNames":[],"coord":[127.585521,39.852947],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n14356349872","coord":[127.585221,39.853142]},{"id":"t-n14356349873","coord":[127.58582,39.852753]}],"interchangeSec":91,"interchangeBasis":"estimated","sourceIds":["osm:n14356349872","osm:n14356349873"]},
+{"id":"t-n10023345716","names":{"local":"성천역","en":"Sŏngch'ŏn","ru":"Сонгчонг","zh":"城川站","fr":"Sonchun"},"altNames":[],"coord":[127.570911,39.864884],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n10023345716","coord":[127.570201,39.865405]},{"id":"t-n2583309586","coord":[127.571622,39.864363]}],"interchangeSec":182,"interchangeBasis":"estimated","sourceIds":["osm:n10023345716","osm:n2583309586"]},
+{"id":"t-n14357603144","names":{"local":"상수역","en":"Sangsu","ru":"Сансу","zh":"上水站"},"altNames":[],"coord":[127.557439,39.883267],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n14357603144","coord":[127.557569,39.883101]},{"id":"t-n8388865102","coord":[127.557308,39.883433]}],"interchangeSec":69,"interchangeBasis":"estimated","sourceIds":["osm:n14357603144","osm:n8388865102"]},
+{"id":"t-n10023345714","names":{"local":"사포역","en":"Sapo","ru":"Сапхо","zh":"沙浦站","fr":"Sapeau"},"altNames":[],"coord":[127.539839,39.896919],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n10023345714","coord":[127.539295,39.897325]},{"id":"t-n4620120036","coord":[127.540383,39.896513]}],"interchangeSec":148,"interchangeBasis":"estimated","sourceIds":["osm:n10023345714","osm:n4620120036"]},
+{"id":"t-n10023345715","names":{"local":"서함흥","en":"West Hamhŭng","ru":"Хамхын УЖД","zh":"西咸兴站","fr":"Hamheung de Ouest"},"altNames":[],"coord":[127.536357,39.903719],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n10023345715","coord":[127.536091,39.90352]},{"id":"t-n1809511157","coord":[127.536623,39.903918]}],"interchangeSec":88,"interchangeBasis":"estimated","wikidata":"Q16171977","sourceIds":["osm:n10023345715","osm:n1809511157"]}
+],
+"services":[
+{"id":"soho-line-northbound.1","lineId":"soho-line-northbound","stations":"0,1,2,3,4,5,6,7,8","status":"open","headsign":"함흥","sourceIds":["osm:r6895077"]},
+{"id":"soho-line-northbound.2","lineId":"soho-line-northbound","stations":"8,7,6,5,4,3,2,1,0","status":"open","headsign":"서호역","sourceIds":["osm:r12249551"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"soho-line-northbound":"0,1,211,2494,0;1,2,252,3232,0;2,3,183,1991,0;3,4,202,2336,0;4,5,173,1822,0;5,6,205,2390,0;6,7,200,2309,0;7,8,129,1024,0;8,7,129,1024,0;7,6,200,2309,0;6,5,205,2390,0;5,4,173,1822,0;4,3,202,2336,0;3,2,183,1991,0;2,1,252,3232,0;1,0,211,2494,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","9 of 9 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

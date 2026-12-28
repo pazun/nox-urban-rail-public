@@ -1,0 +1,55 @@
+{
+"schemaVersion":2,
+"id":"cuenca",
+"city":{"local":"Cuenca","de":"Tumipampa","en":"Cuenca","es":"Tomebamba","he":"טומבמבה","it":"Tumebamba","ja":"トゥメバンバ","nl":"Tumebamba","ru":"Тумебамба","sv":"Tomebamba","uk":"Томебамба","zh":"圖米班巴"},
+"country":"EC",
+"timezone":"America/Guayaquil",
+"population":636996,
+"names":{"local":"Cuenca"},
+"aliases":[],
+"center":[-79.0145,-2.89618],
+"operators":[
+{"id":"alcaldia-de-cuenca","name":"Alcaldía de Cuenca"}
+],
+"lines":[
+{"id":"tram-1","ref":"1","names":{"local":"Cuatro Ríos"},"mode":"tram","status":"open","color":"#1c6dd0","colorAssigned":true,"style":"solid","operatorId":"alcaldia-de-cuenca","sourceIds":["osm:r9562449"]}
+],
+"stations":[
+{"id":"t-n7563926086","names":{"local":"Tranvía - Nº 20 - Parque Industrial"},"altNames":[],"coord":[-78.975257,-2.882168],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n7563926086","coord":[-78.975348,-2.882148]},{"id":"t-n7632596887","coord":[-78.975165,-2.882188]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7563926086","osm:n7632596887"]},
+{"id":"t-n7564764386","names":{"local":"Tranvía - Nº 19 - Milchichig"},"altNames":[],"coord":[-78.983457,-2.885957],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n7564764386","coord":[-78.983514,-2.885984]},{"id":"t-n7632596888","coord":[-78.9834,-2.88593]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7564764386","osm:n7632596888"]},
+{"id":"t-n7563926388","names":{"local":"Tranvía - Nº 18 - Aeropuerto"},"altNames":[],"coord":[-78.987766,-2.88953],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n7563926388","coord":[-78.987845,-2.889557]},{"id":"t-n7632596889","coord":[-78.987688,-2.889503]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7563926388","osm:n7632596889"]},
+{"id":"t-n7564009785","names":{"local":"Tranvía - Nº 17 - Terminal Terrestre"},"altNames":[],"coord":[-78.992514,-2.892735],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n7564009785","coord":[-78.992564,-2.892739]},{"id":"t-n7632596890","coord":[-78.992465,-2.892731]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7564009785","osm:n7632596890"]},
+{"id":"t-n7564009885","names":{"local":"Tranvía - Nº 16 - Chola Cuencana"},"altNames":[],"coord":[-78.995824,-2.894972],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n7564009885","coord":[-78.995842,-2.894946]},{"id":"t-n7632596891","coord":[-78.995805,-2.894998]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7564009885","osm:n7632596891"]},
+{"id":"t-n7563926085","names":{"local":"Tranvía - Nº 12s - Santo Domingo"},"altNames":[],"coord":[-79.006346,-2.895375],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7563926085"]},
+{"id":"t-n7563880194","names":{"local":"Tranvía - Nº 10s - Corazón de Jesús"},"altNames":[],"coord":[-79.015013,-2.893106],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7563880194"]},
+{"id":"t-n6141137480","names":{"local":"Tranvía - Nº 9s - Unidad Nacional"},"altNames":[],"coord":[-79.019113,-2.89195],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6141137480"]},
+{"id":"t-n6141142267","names":{"local":"Tranvía - Nº 8s - Gran Colombia"},"altNames":[],"coord":[-79.022619,-2.891382],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n6141142267"]},
+{"id":"t-n7563873588","names":{"local":"Tranvía - Nº 7 - Río Tomebamba"},"altNames":[],"coord":[-79.02494,-2.895109],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n7563873588","coord":[-79.024924,-2.895057]},{"id":"t-n7632596896","coord":[-79.024956,-2.895161]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7563873588","osm:n7632596896"]},
+{"id":"t-n7563873587","names":{"local":"Tranvía - Nº 6 - El Arenal"},"altNames":[],"coord":[-79.026256,-2.898296],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n7563873587","coord":[-79.026301,-2.898329]},{"id":"t-n7564009788","coord":[-79.02621,-2.898263]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7563873587","osm:n7564009788"]},
+{"id":"t-n7563873586","names":{"local":"Tranvía - Nº 5 - Av. México"},"altNames":[],"coord":[-79.030317,-2.902676],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n7563873586","coord":[-79.030246,-2.902662]},{"id":"t-n7632596895","coord":[-79.030388,-2.90269]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7563873586","osm:n7632596895"]},
+{"id":"t-n7563873385","names":{"local":"Tranvía - Nº 4 - Río Yanuncay"},"altNames":[],"coord":[-79.032768,-2.905734],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7563873385"]},
+{"id":"t-n7563873485","names":{"local":"Tranvía - Nº 3 - Misicata"},"altNames":[],"coord":[-79.035336,-2.910439],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n7563873485","coord":[-79.035282,-2.910407]},{"id":"t-n7632596893","coord":[-79.035389,-2.910472]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7563873485","osm:n7632596893"]},
+{"id":"t-n7563873585","names":{"local":"Tranvía - Nº 2 - El Salado"},"altNames":[],"coord":[-79.037472,-2.914417],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n7563873585","coord":[-79.037383,-2.914327]},{"id":"t-n7632596892","coord":[-79.03756,-2.914508]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7563873585","osm:n7632596892"]},
+{"id":"t-n7564010186","names":{"local":"Tranvía - Nº 1 - Río Tarqui"},"altNames":[],"coord":[-79.038989,-2.919475],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7564010186"]},
+{"id":"t-n7564009889","names":{"local":"Tranvía - Nº 8n - Ordoñez Lazo"},"altNames":[],"coord":[-79.024534,-2.891629],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7564009889"]},
+{"id":"t-n7564010385","names":{"local":"Tranvía - Nº 09n - Parque del Molinero"},"altNames":[],"coord":[-79.02144,-2.889893],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7564010385"]},
+{"id":"t-n7564009787","names":{"local":"Tranvía - Nº 10n - Sector la Cuadra"},"altNames":[],"coord":[-79.017839,-2.891196],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7564009787"]},
+{"id":"t-n7564009888","names":{"local":"Tranvía - Nº 11n - Convención del 45"},"altNames":[],"coord":[-79.015128,-2.892116],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7564009888"]},
+{"id":"t-n7564010185","names":{"local":"Tranvía - Nº 12n - M. 3 de Noviembre"},"altNames":[],"coord":[-79.009985,-2.89341],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7564010185"]},
+{"id":"t-n7564009887","names":{"local":"Tranvía - Nº 13n - Padre Aguirre"},"altNames":[],"coord":[-79.006116,-2.894382],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n7564009887"]}
+],
+"services":[
+{"id":"tram-1.1","lineId":"tram-1","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15","status":"open","headsign":"Río Tarqui","sourceIds":["osm:r9562447"]},
+{"id":"tram-1.2","lineId":"tram-1","stations":"15,14,13,11,10,9,16,17,18,19,20,21,4,3,2,1,0","status":"open","headsign":"Río Tarqui","sourceIds":["osm:r9562448"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"tram-1":"0,1,163,1128,0;1,2,107,622,0;2,3,109,636,0;3,4,87,444,0;4,5,200,1461,0;5,6,149,996,0;6,7,91,475,0;7,8,82,394,0;8,9,106,608,0;9,10,81,391,0;10,11,113,671,0;11,12,87,438,0;12,13,104,596,0;13,14,94,502,0;14,15,105,600,0;15,14,105,600,0;14,13,94,502,0;13,11,153,1036,0;11,10,113,671,0;10,9,81,391,0;9,16,82,393,0;16,17,94,505,0;17,18,85,426,0;18,19,74,320,0;19,20,103,589,0;20,21,87,443,0;21,4,178,1256,0;4,3,87,444,0;3,2,109,636,0;2,1,107,622,0;1,0,163,1128,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","1 route variant(s) were put in order from their track because the source lists stops out of order.","22 of 22 stations have no step-free access information.","1 line(s) have no operator colour in the source; Nox Urban Rail assigned one."],"updated":"2026-12-25"}
+}

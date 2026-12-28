@@ -1,0 +1,56 @@
+{
+"schemaVersion":2,
+"id":"zhytomyr",
+"city":{"local":"Zhytomyr","pl":"Żytomierz","ru":"Житомир","en":"Zhytomyr","uk":"Житомир","sr":"Житомир","ar":"جيتومير","bg":"Житомир","cs":"Žytomyr","da":"Zjytomyr","de":"Schytomyr","el":"Ζιτόμιρ","es":"Zhitómir","fa":"ژیتومیر","fi":"Žytomyr","fr":"Jytomyr","he":"ז'יטומיר","hr":"Žitomir","hu":"Zsitomir","it":"Žytomyr","ja":"ジトームィル","kk":"Житомир","ko":"지토미르","nb":"Zjytomyr","nl":"Zjytomyr","pt":"Jitomir","ro":"Jitomir","sk":"Žytomyr","sv":"Zjytomyr","tr":"Jıtomır","zh":"日托米爾"},
+"country":"UA",
+"timezone":"Europe/Kyiv",
+"population":261624,
+"names":{"local":"Zhytomyr"},
+"aliases":[],
+"center":[28.69071,50.25444],
+"operators":[
+{"id":"op-1","name":"КП \"Житомирське ТТУ\""}
+],
+"lines":[
+{"id":"line-1","ref":"Т","names":{"local":"Трамвай Т"},"mode":"tram","status":"open","color":"#fb7e7e","style":"solid","operatorId":"op-1","openingHours":"Mo-Fr 06:13-21:04; Sa-Su 06:26-20:49","headwaySec":660,"headwayBasis":"published","sourceIds":["osm:r19778857"]}
+],
+"stations":[
+{"id":"t-n355015369","names":{"local":"Майдан Перемоги","ru":"Площадь Победы","latin":"Maidan Peremohy"},"altNames":[],"coord":[28.659194,50.257481],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n355015369"]},
+{"id":"t-n761722536","names":{"local":"Вул. Покровська","ru":"Ул. Покровская"},"altNames":[],"coord":[28.661879,50.260027],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n761722536","coord":[28.662239,50.260157]},{"id":"t-n762067847","coord":[28.66152,50.259898]}],"interchangeSec":83,"interchangeBasis":"estimated","sourceIds":["osm:n761722536","osm:n762067847"]},
+{"id":"t-n5425314762","names":{"local":"Вул. Михайла Грушевського","ru":"Ул. Михаила Грушевского"},"altNames":[],"coord":[28.66675,50.261313],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5425314762","coord":[28.666757,50.261274]},{"id":"t-n761722542","coord":[28.666742,50.261352]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5425314762","osm:n761722542"]},
+{"id":"t-n761722522","names":{"local":"Вул. Київська","ru":"Ул. Киевская"},"altNames":[],"coord":[28.669234,50.258132],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n761722522","coord":[28.669428,50.25791]},{"id":"t-n761722531","coord":[28.66904,50.258353]}],"interchangeSec":81,"interchangeBasis":"estimated","sourceIds":["osm:n761722522","osm:n761722531"]},
+{"id":"t-n1262426992","names":{"local":"Вул. Бориса Лятошинського","ru":"Ул. Бориса Лятошинского"},"altNames":[],"coord":[28.67068,50.256203],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1262426992"]},
+{"id":"t-n761722549","names":{"local":"Вул. Бориса Тена","ru":"Ул. Бориса Тена"},"altNames":[],"coord":[28.672764,50.254354],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n761722549"]},
+{"id":"t-n762067845","names":{"local":"Вул. Бориса Тена","ru":"Ул. Бориса Тена"},"altNames":[],"coord":[28.685824,50.258635],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n762067845"]},
+{"id":"t-n3139864555","names":{"local":"Вул. Князів Острозьких","ru":"Ул. Князей Острожских"},"altNames":[],"coord":[28.679277,50.256476],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3139864555","coord":[28.679464,50.256551]},{"id":"t-n3139867167","coord":[28.679091,50.256401]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3139864555","osm:n3139867167"]},
+{"id":"t-n3139864029","names":{"local":"Вул. Івана Мазепи","ru":"Ул. Ивана Мазепы"},"altNames":[],"coord":[28.682896,50.257659],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3139864029","coord":[28.682664,50.257567]},{"id":"t-n3161501555","coord":[28.683128,50.25775]}],"interchangeSec":65,"interchangeBasis":"estimated","sourceIds":["osm:n3139864029","osm:n3161501555"]},
+{"id":"t-n1262427045","names":{"local":"Вул. Східна","ru":"Ул. Восточная"},"altNames":[],"coord":[28.690808,50.253194],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1262427045"]},
+{"id":"t-n762067844","names":{"local":"Вул. Східна","ru":"Ул. Восточная"},"altNames":[],"coord":[28.686714,50.258538],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n762067844"]},
+{"id":"t-n3153259767","names":{"local":"Вул. Шевченка","ru":"Ул. Шевченка"},"altNames":[],"coord":[28.689062,50.255492],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n3153259767","coord":[28.68907,50.255447]},{"id":"t-n3153260365","coord":[28.689053,50.255537]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n3153259767","osm:n3153260365"]},
+{"id":"t-n1262426917","names":{"local":"Вул. Корольова","ru":"Ул. Королёва"},"altNames":[],"coord":[28.690848,50.253068],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1262426917"]},
+{"id":"t-n1262426806","names":{"local":"Ботанічний сад (на вимогу)"},"altNames":[],"coord":[28.697389,50.252875],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1262426806","coord":[28.697389,50.252863]},{"id":"t-n3424479632","coord":[28.697389,50.252887]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1262426806","osm:n3424479632"]},
+{"id":"t-n1262427005","names":{"local":"Вул. Вітрука","ru":"Ул. Витрука"},"altNames":[],"coord":[28.704101,50.252696],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1262427005","coord":[28.703848,50.252708]},{"id":"t-n1262427013","coord":[28.704353,50.252685]}],"interchangeSec":63,"interchangeBasis":"estimated","sourceIds":["osm:n1262427005","osm:n1262427013"]},
+{"id":"t-n1262426805","names":{"local":"Пров. Шкільний"},"altNames":[],"coord":[28.70866,50.252719],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1262426805","coord":[28.708549,50.252732]},{"id":"t-n5425314761","coord":[28.708771,50.252705]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1262426805","osm:n5425314761"]},
+{"id":"t-n5425314757","names":{"local":"Хінчанка"},"altNames":[],"coord":[28.717714,50.251176],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5425314757","coord":[28.717638,50.251211]},{"id":"t-n5425314758","coord":[28.71779,50.251141]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5425314757","osm:n5425314758"]},
+{"id":"t-n5425314759","names":{"local":"\"Верстатуніверсалмаш\""},"altNames":[],"coord":[28.722403,50.250252],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5425314759","coord":[28.722473,50.25023]},{"id":"t-n5425314760","coord":[28.722334,50.250273]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5425314759","osm:n5425314760"]},
+{"id":"t-n1262426816","names":{"local":"Вул. Сергія Параджанова"},"altNames":[],"coord":[28.727446,50.249838],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1262426816","coord":[28.727421,50.249862]},{"id":"t-n1262426843","coord":[28.727472,50.249814]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1262426816","osm:n1262426843"]},
+{"id":"t-n1262426984","names":{"local":"Льонокомбінат"},"altNames":[],"coord":[28.727439,50.245213],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1262426984","coord":[28.727468,50.24506]},{"id":"t-n5425401836","coord":[28.727411,50.245366]}],"interchangeSec":61,"interchangeBasis":"estimated","sourceIds":["osm:n1262426984","osm:n5425401836"]},
+{"id":"t-n1262427016","names":{"local":"Професійне училище (на вимогу)"},"altNames":[],"coord":[28.727422,50.246954],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1262427016"]},
+{"id":"t-n761722539","names":{"local":"Вул. Хлібна","ru":"Ул. Хлебная"},"altNames":[],"coord":[28.675762,50.255352],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n761722539"]},
+{"id":"t-n761722532","names":{"local":"Вул. Небесної Сотні","ru":"Ул. Небесной Сотни"},"altNames":[],"coord":[28.672093,50.254474],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n761722532"]}
+],
+"services":[
+{"id":"line-1.1","lineId":"line-1","stations":"0,1,2,3,4,5,7,8,10,11,12,13,14,15,16,17,18,19,20","status":"open","headsign":"Льонокомбінат","sourceIds":["osm:r8169280"]},
+{"id":"line-1.2","lineId":"line-1","stations":"19,18,17,16,15,14,13,9,11,6,8,7,21,22,3,2,1,0","status":"open","headsign":"майдан Перемоги","sourceIds":["osm:r18271769"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"line-1":"0,1,87,439,0;1,2,81,391,0;2,3,82,395,0;3,4,64,238,0;4,5,69,280,0;5,7,96,520,0;7,8,70,289,0;8,10,73,311,0;10,11,80,378,0;11,12,71,298,0;12,13,90,471,0;13,14,91,478,0;14,15,74,324,0;15,16,113,679,0;16,17,77,351,0;17,18,80,376,0;18,19,95,514,0;19,20,60,194,0;19,18,95,514,0;18,17,80,376,0;17,16,77,351,0;16,15,113,679,0;15,14,74,324,0;14,13,91,478,0;13,9,92,482,0;9,11,70,284,0;11,6,89,459,0;6,8,64,235,0;8,7,70,289,0;7,21,69,279,0;21,22,71,297,0;22,3,89,455,0;3,2,82,395,0;2,1,81,391,0;1,0,87,439,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","23 of 23 stations have no step-free access information.","22 station(s) have no English or romanised name in the source."],"updated":"2026-12-25"}
+}

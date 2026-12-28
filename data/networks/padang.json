@@ -1,0 +1,57 @@
+{
+"schemaVersion":2,
+"id":"padang",
+"city":{"local":"Padang","hu":"Padang","ar":"بادنغ","bg":"Паданг","el":"Πάντανγκ","fa":"پادنگ، اندونزی","he":"פדאנג","ko":"파당","uk":"Паданг","zh":"巴東","en":"Padang","ja":"パダン","cs":"Padang","da":"Padang","de":"Padang","es":"Padang","fi":"Padang","fr":"Padang","hr":"Padang","it":"Padang","nb":"Padang","nl":"Padang","pl":"Padang","pt":"Padang","ro":"Padang","sk":"Padang","sv":"Padang","tr":"Padang","ru":"Паданг"},
+"country":"ID",
+"timezone":"Asia/Jakarta",
+"population":942938,
+"names":{"local":"Padang"},
+"aliases":[],
+"center":[100.29538,-0.77445],
+"operators":[
+{"id":"kai","name":"KAI"}
+],
+"lines":[
+{"id":"l","ref":"L","names":{"local":"Lembah Anai"},"mode":"commuter","status":"open","color":"#a74343","style":"solid","operatorId":"kai","sourceIds":["osm:r21522280"]},
+{"id":"m","ref":"M","names":{"local":"Minangkabau Ekspres"},"mode":"commuter","status":"open","color":"#33a076","style":"solid","operatorId":"kai","sourceIds":["osm:r21522498"]},
+{"id":"p","ref":"P","names":{"local":"Pariaman Ekspres"},"mode":"commuter","status":"open","color":"#1c275a","style":"solid","operatorId":"kai","sourceIds":["osm:r21520608"]}
+],
+"stations":[
+{"id":"r-n14256080649","names":{"local":"Pauh Lima"},"altNames":[],"coord":[100.434978,-0.937897],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n14256080649","coord":[100.435093,-0.938322]},{"id":"r-n14256080650","coord":[100.434864,-0.937471]}],"interchangeSec":164,"interchangeBasis":"estimated","sourceIds":["osm:n14256080649","osm:n14256080650"]},
+{"id":"r-n14256083037","names":{"local":"Kampung Juar"},"altNames":[],"coord":[100.41277,-0.965126],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n14256083037","coord":[100.412391,-0.965427]},{"id":"r-n14256083043","coord":[100.41315,-0.964824]}],"interchangeSec":173,"interchangeBasis":"estimated","sourceIds":["osm:n14256083037","osm:n14256083043"]},
+{"id":"r-n14256436645","names":{"local":"Padang"},"altNames":[],"coord":[100.374026,-0.942245],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n14256436645","coord":[100.374639,-0.943631]},{"id":"r-n7098227679","coord":[100.374205,-0.942753]},{"id":"r-n6575881937","coord":[100.373632,-0.941324]},{"id":"r-n6575881936","coord":[100.374054,-0.942184]},{"id":"r-n14256436648","coord":[100.373592,-0.941336]},{"id":"r-n14256436647","coord":[100.374031,-0.942244]}],"interchangeSec":330,"interchangeBasis":"estimated","sourceIds":["osm:n14256436645","osm:n7098227679","osm:n6575881937","osm:n6575881936","osm:n14256436648","osm:n14256436647"]},
+{"id":"r-n14256531584","names":{"local":"Alai"},"altNames":[],"coord":[100.366015,-0.925889],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n14256531584","coord":[100.365744,-0.92542]},{"id":"r-n14256531585","coord":[100.366285,-0.926358]}],"interchangeSec":184,"interchangeBasis":"estimated","sourceIds":["osm:n14256531584","osm:n14256531585"]},
+{"id":"r-n14256531589","names":{"local":"Air Tawar"},"altNames":[],"coord":[100.351135,-0.900985],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n14256531589","coord":[100.351303,-0.901579]},{"id":"r-n4676158347","coord":[100.350966,-0.90039]}],"interchangeSec":200,"interchangeBasis":"estimated","sourceIds":["osm:n14256531589","osm:n4676158347"]},
+{"id":"r-n14256563707","names":{"local":"Tabing"},"altNames":[],"coord":[100.342333,-0.866764],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n14256563707","coord":[100.342563,-0.867204]},{"id":"r-n14256563713","coord":[100.342103,-0.866323]}],"interchangeSec":175,"interchangeBasis":"estimated","sourceIds":["osm:n14256563707","osm:n14256563713"]},
+{"id":"r-n14256563732","names":{"local":"Lubuk Buaya"},"altNames":[],"coord":[100.327726,-0.834153],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n14256563732","coord":[100.327716,-0.83368]},{"id":"r-n1626783319","coord":[100.327737,-0.834627]}],"interchangeSec":171,"interchangeBasis":"estimated","sourceIds":["osm:n14256563732","osm:n1626783319"]},
+{"id":"r-n14256608257","names":{"local":"Duku"},"altNames":[],"coord":[100.316919,-0.787],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n14256608257","coord":[100.316928,-0.787264]},{"id":"r-n14256608260","coord":[100.316909,-0.786738]},{"id":"r-n14256608259","coord":[100.316951,-0.786737]},{"id":"r-n14256608258","coord":[100.316887,-0.787262]}],"interchangeSec":128,"interchangeBasis":"estimated","sourceIds":["osm:n14256608257","osm:n14256608260","osm:n14256608259","osm:n14256608258"]},
+{"id":"r-n14259385209","names":{"local":"Pasar Usang"},"altNames":[],"coord":[100.310454,-0.736486],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n14259385209","coord":[100.310494,-0.736942]},{"id":"r-n6322286979","coord":[100.310414,-0.73603]}],"interchangeSec":168,"interchangeBasis":"estimated","sourceIds":["osm:n14259385209","osm:n6322286979"]},
+{"id":"r-n14259385247","names":{"local":"Lubuk Alung"},"altNames":[],"coord":[100.289149,-0.67832],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n14259385247","coord":[100.289372,-0.678769]},{"id":"r-n4260254436","coord":[100.288949,-0.677704]},{"id":"r-n14259385278","coord":[100.288988,-0.678023]},{"id":"r-n14259385252","coord":[100.289285,-0.678784]}],"interchangeSec":191,"interchangeBasis":"estimated","sourceIds":["osm:n14259385247","osm:n4260254436","osm:n14259385278","osm:n14259385252"]},
+{"id":"r-n14259391483","names":{"local":"Pauh Kambar"},"altNames":[],"coord":[100.21956,-0.651363],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n14259391483","coord":[100.219985,-0.651524]},{"id":"r-n14259391484","coord":[100.219134,-0.651203]}],"interchangeSec":167,"interchangeBasis":"estimated","sourceIds":["osm:n14259391483","osm:n14259391484"]},
+{"id":"r-n14265252438","names":{"local":"Kurai Taji"},"altNames":[],"coord":[100.17018,-0.633078],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n14265252438","coord":[100.169807,-0.632802]},{"id":"r-n1626779492","coord":[100.170553,-0.633355]}],"interchangeSec":169,"interchangeBasis":"estimated","sourceIds":["osm:n14265252438","osm:n1626779492"]},
+{"id":"r-n14265252453","names":{"local":"Cimparuh"},"altNames":[],"coord":[100.139492,-0.631281],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n14265252453","coord":[100.139339,-0.631301]},{"id":"r-n3093747033","coord":[100.139645,-0.63126]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n14265252453","osm:n3093747033"]},
+{"id":"r-n14265252469","names":{"local":"Pariaman"},"altNames":[],"coord":[100.116431,-0.626956],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n14265252469","coord":[100.116467,-0.627284]},{"id":"r-n14265252484","coord":[100.116394,-0.626628]}],"interchangeSec":142,"interchangeBasis":"estimated","sourceIds":["osm:n14265252469","osm:n14265252484"]},
+{"id":"r-n14265252519","names":{"local":"Naras"},"altNames":[],"coord":[100.097891,-0.571077],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n14265252519","coord":[100.097697,-0.570661]},{"id":"r-n14265252520","coord":[100.098084,-0.571493]}],"interchangeSec":168,"interchangeBasis":"estimated","sourceIds":["osm:n14265252519","osm:n14265252520"]},
+{"id":"r-n12495380438","names":{"local":"Sicincin"},"altNames":[],"coord":[100.277898,-0.566082],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n12495380438","coord":[100.27802,-0.565959]},{"id":"r-n14265358160","coord":[100.277777,-0.566205]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n12495380438","osm:n14265358160"]},
+{"id":"r-n14265368643","names":{"local":"Kayu Tanam"},"altNames":[],"coord":[100.331045,-0.548015],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n14265368643","coord":[100.331207,-0.547838]},{"id":"r-n14265368644","coord":[100.330882,-0.548192]}],"interchangeSec":124,"interchangeBasis":"estimated","sourceIds":["osm:n14265368643","osm:n14265368644"]},
+{"id":"r-n14256436677","names":{"local":"Pulau Aie"},"altNames":[],"coord":[100.365983,-0.960741],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n14256436677","coord":[100.36631,-0.960467]},{"id":"r-n14256531546","coord":[100.365655,-0.961015]}],"interchangeSec":161,"interchangeBasis":"estimated","sourceIds":["osm:n14256436677","osm:n14256531546"]},
+{"id":"r-n14256531550","names":{"local":"Tarandam"},"altNames":[],"coord":[100.368295,-0.951143],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n14256531550","coord":[100.368185,-0.951503]},{"id":"r-n14256531551","coord":[100.368406,-0.950783]}],"interchangeSec":151,"interchangeBasis":"estimated","sourceIds":["osm:n14256531550","osm:n14256531551"]}
+],
+"services":[
+{"id":"p.1","lineId":"p","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12,13,14","status":"open","headsign":"Naras","sourceIds":["osm:r21520606","osm:r21520607"]},
+{"id":"l.1","lineId":"l","stations":"2,3,4,5,6,7,8,9,15,16","status":"open","headsign":"Kayu Tanam","sourceIds":["osm:r21522278","osm:r21522279"]},
+{"id":"m.1","lineId":"m","stations":"17,18,2,3,4,5,6,7","status":"open","headsign":"Bandara Internasional Minangkabau","sourceIds":["osm:r21522496","osm:r21522497"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"p":"0,1,286,4538,0;1,2,463,8445,0;2,3,171,2026,0;3,4,226,3229,0;4,5,265,4085,0;5,6,262,4017,0;6,7,340,5732,0;7,8,343,5808,0;8,9,434,7805,0;9,10,462,8408,0;10,11,354,6034,0;11,12,236,3451,0;12,13,213,2947,0;13,14,397,6995,0",
+"l":"2,3,171,2020,0;3,4,226,3229,0;4,5,265,4085,0;5,6,262,4017,0;6,7,340,5732,0;7,8,343,5808,0;8,9,434,7805,0;9,15,692,13472,0;15,16,393,6903,0",
+"m":"17,18,132,1153,0;18,2,143,1392,0;2,3,172,2026,0;3,4,226,3229,0;4,5,265,4085,0;5,6,262,4017,0;6,7,340,5732,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","3 line(s) are mapped in one direction only.","19 of 19 stations have no step-free access information."],"updated":"2026-12-25"}
+}

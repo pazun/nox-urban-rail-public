@@ -1,0 +1,66 @@
+{
+"schemaVersion":2,
+"id":"memphis",
+"city":{"local":"Memphis","en":"Memphis","fr":"Memphis","nl":"Memphis","da":"Memphis","de":"Memphis","es":"Memphis","fi":"Memphis","hu":"Memphis","it":"Memphis","nb":"Memphis","pl":"Memphis","pt":"Memphis","ro":"Memphis","sv":"Memphis","tr":"Memphis","ar":"ممفيس","ja":"メンフィス","el":"Μέμφις","bg":"Мемфис","cs":"Memphis","fa":"ممفیس","he":"ממפיס","hr":"Memphis","kk":"Мемфис","ko":"멤피스","ru":"Мемфис","sk":"Memphis","sr":"Мемфис","uk":"Мемфіс","zh":"孟菲斯"},
+"country":"US",
+"timezone":"America/Chicago",
+"population":633104,
+"names":{"local":"Memphis"},
+"aliases":[],
+"center":[-90.04971,35.14362],
+"operators":[
+{"id":"mata","name":"MATA"}
+],
+"lines":[
+{"id":"mata-trolley-madison-avenue-line","ref":"MATA Trolley Madison Ave","names":{"local":"MATA Trolley Madison Avenue Line"},"mode":"tram","status":"open","color":"#ffba00","style":"solid","operatorId":"mata","sourceIds":["osm:r12313127"]},
+{"id":"mata-trolley-main-street-line","ref":"MATA Trolley Main Street","names":{"local":"MATA Trolley Main Street Line"},"mode":"tram","status":"open","color":"#ff00ff","style":"solid","operatorId":"mata","sourceIds":["osm:r12313126"]},
+{"id":"mata-trolley-riverfront-loop","ref":"MATA Trolley Riverfront ","names":{"local":"MATA Trolley Riverfront Loop"},"mode":"tram","status":"open","color":"#228b22","style":"solid","operatorId":"mata","loop":true,"sourceIds":["osm:r278701"]}
+],
+"stations":[
+{"id":"t-n5729031553","names":{"local":"Central Station"},"altNames":[],"coord":[-90.059403,35.132299],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5729031553","coord":[-90.059812,35.1328]},{"id":"t-n8421309081","coord":[-90.058994,35.131798]}],"interchangeSec":152,"interchangeBasis":"estimated","sourceIds":["osm:n5729031553","osm:n8421309081"]},
+{"id":"t-n5729036624","names":{"local":"Butler"},"altNames":[],"coord":[-90.058964,35.134118],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5729036624","coord":[-90.058933,35.133942]},{"id":"t-n5729037146","coord":[-90.058995,35.134294]}],"interchangeSec":66,"interchangeBasis":"estimated","sourceIds":["osm:n5729036624","osm:n5729037146"]},
+{"id":"t-n5729036418","names":{"local":"Huling"},"altNames":[],"coord":[-90.058266,35.135491],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5729036418","coord":[-90.05821,35.135627]},{"id":"t-n5729036419","coord":[-90.058321,35.135354]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5729036418","osm:n5729036419"]},
+{"id":"t-n5729036412","names":{"local":"Dr. Martin Luther King, Jr."},"altNames":[],"coord":[-90.055774,35.13893],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5729036412","coord":[-90.055846,35.138769]},{"id":"t-n5729036413","coord":[-90.055703,35.139091]}],"interchangeSec":65,"interchangeBasis":"estimated","sourceIds":["osm:n5729036412","osm:n5729036413"]},
+{"id":"t-n5729036406","names":{"local":"Beale Street"},"altNames":[],"coord":[-90.054723,35.140512],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5729036406","coord":[-90.054797,35.140453]},{"id":"t-n5729036407","coord":[-90.054649,35.140572]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5729036406","osm:n5729036407"]},
+{"id":"t-n5729036404","names":{"local":"Peabody Place"},"altNames":[],"coord":[-90.054267,35.141602],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5729036404","coord":[-90.0543,35.141585]},{"id":"t-n5729036405","coord":[-90.054234,35.141619]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5729036404","osm:n5729036405"]},
+{"id":"t-n5729036398","names":{"local":"Union"},"altNames":[],"coord":[-90.053616,35.143228],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5729036398","coord":[-90.053592,35.143355]},{"id":"t-n5729036399","coord":[-90.05364,35.143101]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5729036398","osm:n5729036399"]},
+{"id":"t-n5729037033","names":{"local":"Madison"},"altNames":[],"coord":[-90.052869,35.145023],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5729037033"]},
+{"id":"t-n5729031581","names":{"local":"North Court"},"altNames":[],"coord":[-90.052265,35.14653],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5729031581"]},
+{"id":"t-n5729031572","names":{"local":"Civic Center Plaza"},"altNames":[],"coord":[-90.051225,35.149219],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5729031572","coord":[-90.051189,35.149243]},{"id":"t-n5729031573","coord":[-90.051262,35.149194]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5729031572","osm:n5729031573"]},
+{"id":"t-n5729031566","names":{"local":"Convention Center"},"altNames":[],"coord":[-90.050171,35.151842],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5729031566","coord":[-90.05022,35.151803]},{"id":"t-n5729031567","coord":[-90.050122,35.151881]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5729031566","osm:n5729031567"]},
+{"id":"t-n5729031560","names":{"local":"Overton"},"altNames":[],"coord":[-90.048837,35.155154],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5729031560","coord":[-90.048856,35.155004]},{"id":"t-n5729031561","coord":[-90.048818,35.155305]}],"interchangeSec":61,"interchangeBasis":"estimated","sourceIds":["osm:n5729031560","osm:n5729031561"]},
+{"id":"t-n1433956453","names":{"local":"North End"},"altNames":[],"coord":[-90.048194,35.156751],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1433956453"]},
+{"id":"t-n1433956459","names":{"local":"Pyramid"},"altNames":[],"coord":[-90.051362,35.154441],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1433956459"]},
+{"id":"t-n621032502","names":{"local":"Jefferson Avenue"},"altNames":[],"coord":[-90.054497,35.147334],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n621032502"]},
+{"id":"t-n1433956450","names":{"local":"Union Avenue"},"altNames":[],"coord":[-90.056224,35.143587],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1433956450"]},
+{"id":"t-n621032519","names":{"local":"Beale Street Landing"},"altNames":[],"coord":[-90.05852,35.140135],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n621032519"]},
+{"id":"t-n1433956418","names":{"local":"Huling Avenue"},"altNames":[],"coord":[-90.060742,35.137058],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1433956418"]},
+{"id":"t-n5729035812","names":{"local":"Cleveland Street"},"altNames":[],"coord":[-90.017468,35.139027],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5729035812","coord":[-90.01737,35.138986]},{"id":"t-n5729035813","coord":[-90.017566,35.139069]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5729035812","osm:n5729035813"]},
+{"id":"t-n5729036332","names":{"local":"Pauline"},"altNames":[],"coord":[-90.028822,35.140112],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5729036332","coord":[-90.028899,35.140151]},{"id":"t-n5729036333","coord":[-90.028746,35.140073]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5729036332","osm:n5729036333"]},
+{"id":"t-n5729036355","names":{"local":"Dunlap"},"altNames":[],"coord":[-90.032381,35.140456],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5729036355","coord":[-90.032495,35.140491]},{"id":"t-n5729036356","coord":[-90.032266,35.140421]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5729036355","osm:n5729036356"]},
+{"id":"t-n5729017252","names":{"local":"Orleans"},"altNames":[],"coord":[-90.0374,35.14106],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5729017252","coord":[-90.037326,35.141007]},{"id":"t-n5729036370","coord":[-90.037475,35.141113]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5729017252","osm:n5729036370"]},
+{"id":"t-n5495215813","names":{"local":"Danny Thomas"},"altNames":[],"coord":[-90.042935,35.142855],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5495215813","coord":[-90.042709,35.142631]},{"id":"t-n5495216937","coord":[-90.043162,35.14308]}],"interchangeSec":89,"interchangeBasis":"estimated","sourceIds":["osm:n5495215813","osm:n5495216937"]},
+{"id":"t-n5729036429","names":{"local":"Third Street"},"altNames":[],"coord":[-90.048913,35.144168],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n5729036429","coord":[-90.048831,35.144115]},{"id":"t-n5729036430","coord":[-90.048996,35.144222]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5729036429","osm:n5729036430"]},
+{"id":"t-n5729031584","names":{"local":"South Court"},"altNames":[],"coord":[-90.052588,35.145862],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5729031584"]},
+{"id":"t-n5729031578","names":{"local":"Jefferson"},"altNames":[],"coord":[-90.051998,35.147331],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n5729031578"]}
+],
+"services":[
+{"id":"mata-trolley-riverfront-loop.1","lineId":"mata-trolley-riverfront-loop","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,0","status":"open","headsign":"Central Station","sourceIds":["osm:r278701"]},
+{"id":"mata-trolley-madison-avenue-line.1","lineId":"mata-trolley-madison-avenue-line","stations":"18,19,20,21,22,23,24","status":"open","headsign":"South Court","sourceIds":["osm:r278702"]},
+{"id":"mata-trolley-madison-avenue-line.2","lineId":"mata-trolley-madison-avenue-line","stations":"24,23,22,21,20,19,18","status":"open","headsign":"Cleveland Avenue","sourceIds":["osm:r8417679"]},
+{"id":"mata-trolley-main-street-line.1","lineId":"mata-trolley-main-street-line","stations":"12,11,10,9,25,24,6,5,4,3,2,1,0","status":"open","headsign":"Central Station","sourceIds":["osm:r278703"]},
+{"id":"mata-trolley-main-street-line.2","lineId":"mata-trolley-main-street-line","stations":"@0:0:13","status":"open","headsign":"North End","sourceIds":["osm:r8417681"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"mata-trolley-riverfront-loop":"0,1,57,170,0;1,2,56,166,0;2,3,87,444,0;3,4,60,201,0;4,5,52,128,0;5,6,59,190,0;6,7,61,211,0;7,8,58,176,0;8,9,73,314,0;9,10,72,307,0;10,11,81,388,0;11,12,59,187,0;12,13,117,715,0;13,14,132,842,0;14,15,88,446,0;15,16,87,437,0;16,17,82,397,0;17,0,126,795,0",
+"mata-trolley-madison-avenue-line":"18,19,154,1040,0;19,20,74,326,0;20,21,90,464,0;21,22,98,544,0;22,23,101,570,0;23,24,87,439,0;24,23,87,439,0;23,22,101,570,0;22,21,98,544,0;21,20,90,464,0;20,19,74,326,0;19,18,154,1040,0",
+"mata-trolley-main-street-line":"12,11,59,187,0;11,10,81,388,0;10,9,72,307,0;9,25,63,221,0;25,24,57,172,0;24,6,72,307,0;6,5,59,190,0;5,4,52,128,0;4,3,60,201,0;3,2,87,444,0;2,1,57,170,0;1,0,60,202,0;0,1,60,202,0;1,2,57,170,0;2,3,87,444,0;3,4,60,201,0;4,5,52,128,0;5,6,59,190,0;6,7,61,211,0;7,8,58,176,0;8,9,73,314,0;9,10,72,307,0;10,11,81,388,0;11,12,59,187,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","26 of 26 stations have no step-free access information."],"updated":"2026-12-25"}
+}

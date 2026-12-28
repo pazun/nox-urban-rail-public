@@ -1,0 +1,58 @@
+{
+"schemaVersion":2,
+"id":"little-rock",
+"city":{"local":"Little Rock","ro":"Little Rock","sk":"Little Rock","uk":"Літл-Рок","zh":"小岩城","en":"Little Rock","fa":"لیتل راک","fr":"Little Rock","he":"ליטל רוק","ru":"Литл-Рок","ar":"ليتل روك","da":"Little Rock","de":"Little Rock","es":"Little Rock","it":"Little Rock","nb":"Little Rock","nl":"Little Rock","pl":"Little Rock","pt":"Little Rock","sv":"Little Rock","tr":"Little Rock","sr":"Литл Рок","bg":"Литъл Рок","cs":"Little Rock","el":"Λιτλ Ροκ","fi":"Little Rock","hr":"Little Rock","hu":"Little Rock","ja":"リトル・ロック","ko":"리틀록"},
+"country":"US",
+"timezone":"America/Chicago",
+"population":202591,
+"names":{"local":"Little Rock"},
+"aliases":[],
+"center":[-92.26787,34.75046],
+"operators":[
+{"id":"rock-region-metro","name":"Rock Region Metro"}
+],
+"lines":[
+{"id":"blue","ref":"Blue","names":{"local":"Metro Streetcar Blue Line"},"mode":"tram","status":"open","color":"#00aae4","style":"solid","operatorId":"rock-region-metro","sourceIds":["osm:r12340243"]},
+{"id":"green","ref":"Green","names":{"local":"Metro Streetcar Green Line"},"mode":"tram","status":"open","color":"#66ff00","style":"solid","operatorId":"rock-region-metro","sourceIds":["osm:r12340244"]}
+],
+"stations":[
+{"id":"t-n1433678502","names":{"local":"Main Street & Bishop Lindsey Avenue"},"altNames":[],"coord":[-92.267563,34.759818],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1433678502"]},
+{"id":"t-n1433678501","names":{"local":"Maple Street & 6th Street"},"altNames":[],"coord":[-92.268893,34.759245],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1433678501"]},
+{"id":"t-n872664076","names":{"local":"Maple Street & Broadway Street"},"altNames":[],"coord":[-92.26902,34.756348],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n872664076"]},
+{"id":"t-n1433678497","names":{"local":"120 Main Street"},"altNames":[],"coord":[-92.267718,34.755083],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1433678497","coord":[-92.267713,34.755179]},{"id":"t-n8439607597","coord":[-92.267723,34.754988]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1433678497","osm:n8439607597"]},
+{"id":"t-n1433678494","names":{"local":"Scott Street & Markham Street"},"altNames":[],"coord":[-92.269002,34.748102],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"t-n1433678494","coord":[-92.26899,34.748157]},{"id":"t-n8439607596","coord":[-92.269015,34.748046]}],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1433678494","osm:n8439607596"]},
+{"id":"t-n1433669393","names":{"local":"President Clinton Avenue & River Market Avenue"},"altNames":[],"coord":[-92.265609,34.747178],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1433669393"]},
+{"id":"t-n1433678498","names":{"local":"River Market Avenue & 3rd Street"},"altNames":["3rd Street & River Market Avenue"],"coord":[-92.2659,34.745817],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"group":"t-n1433678498","interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1433678498"]},
+{"id":"t-n1433154168","names":{"local":"World Avenue & 3rd Street"},"altNames":[],"coord":[-92.258818,34.74458],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1433154168"]},
+{"id":"t-n1433678513","names":{"local":"West Markham Street & Spring Street"},"altNames":[],"coord":[-92.273323,34.748483],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1433678513"]},
+{"id":"t-n1433678507","names":{"local":"West Markham Street & Scott Street"},"altNames":[],"coord":[-92.269504,34.747942],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1433678507"]},
+{"id":"t-n8439607595","names":{"local":"2nd Street & Rock Street"},"altNames":[],"coord":[-92.267195,34.746682],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n8439607595"]},
+{"id":"t-n1433678496","names":{"local":"2nd Street & Scott Street"},"altNames":[],"coord":[-92.268955,34.746939],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1433678496"]},
+{"id":"t-n1433678505","names":{"local":"2nd Street & Center Street"},"altNames":[],"coord":[-92.273191,34.747489],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1433678505"]},
+{"id":"t-n872656068","names":{"local":"3rd Street & River Market Avenue"},"altNames":[],"coord":[-92.265628,34.745489],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"group":"t-n1433678498","interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n872656068"]},
+{"id":"t-n1433678515","names":{"local":"Main Street & 5th Street"},"altNames":[],"coord":[-92.267661,34.757639],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":60,"interchangeBasis":"estimated","sourceIds":["osm:n1433678515"]}
+],
+"services":[
+{"id":"blue.1","lineId":"blue","stations":"0,1,2,3,4,5,6,7","status":"open","headsign":"World Avenue & 3rd Street","sourceIds":["osm:r4788274"]},
+{"id":"blue.2","lineId":"blue","stations":"@0:0:6","status":"open","headsign":"President Clinton Avenue & River Market Avenue","sourceIds":["osm:r12340226"]},
+{"id":"blue.3","lineId":"blue","stations":"5,10,11,12,8,9,4,3,14,0","status":"open","headsign":"Main Street & Bishop Lindsey Avenue","sourceIds":["osm:r12340227"]},
+{"id":"blue.4","lineId":"blue","stations":"7,13,10,11,12,8,9,4,3,14,0","status":"open","headsign":"Main Street & Bishop Lindsey Avenue","sourceIds":["osm:r12340228"]},
+{"id":"green.1","lineId":"green","stations":"8,9,5","status":"open","headsign":"President Clinton Avenue & River Market Avenue","sourceIds":["osm:r12340222"]},
+{"id":"green.2","lineId":"green","stations":"@2:0:5","status":"open","headsign":"West Markham Street & Spring Street","sourceIds":["osm:r12340223"]},
+{"id":"green.3","lineId":"green","stations":"8,9,5,6,7","status":"open","headsign":"World Avenue & 3rd Street","sourceIds":["osm:r12340224"]},
+{"id":"green.4","lineId":"green","stations":"@3:0:6","status":"open","headsign":"West Markham Street & Spring Street","sourceIds":["osm:r12340225"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"blue":"0,1,63,226,0;1,2,74,322,0;2,3,65,243,0;3,4,127,805,0;4,5,78,359,0;5,6,55,154,0;6,7,118,721,0;5,10,61,206,0;10,11,56,163,0;11,12,82,392,0;12,8,63,225,0;8,9,77,354,0;9,4,44,59,0;4,3,127,805,0;3,14,70,284,0;14,0,65,242,0;7,13,112,664,0;13,10,66,253,0",
+"green":"8,9,77,354,0;9,5,81,386,0;5,10,61,206,0;10,11,56,163,0;11,12,82,392,0;12,8,63,224,0;5,6,55,154,0;6,7,118,721,0;7,13,112,664,0;13,10,66,253,0"
+}},
+"transfers":[
+{"from":"t-n1433678498","to":"t-n872656068","seconds":100,"meters":44,"basis":"estimated","kind":"in-station","evidence":"mapped","wheelchair":"unknown"}
+],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","15 of 15 stations have no step-free access information."],"updated":"2026-12-25"}
+}

@@ -1,0 +1,51 @@
+{
+"schemaVersion":2,
+"id":"cordoba",
+"city":{"local":"Córdoba","sk":"Córdoba","zh":"科尔多瓦","pt":"Córdova","sr":"Кордоба","bg":"Кордоба","ja":"コルドバ","el":"Κόρδοβα","fa":"کوردوبا، آرژانتین","ko":"코르도바","ro":"Córdoba, Argentina","es":"Córdoba","nl":"Córdoba","en":"Córdoba","nb":"Córdoba","he":"קורדובה","it":"Córdoba","ru":"Кордова","uk":"Кордова","de":"Córdoba","fr":"Córdoba","pl":"Córdoba","sv":"Córdoba","tr":"Córdoba","ar":"قرطبة","cs":"Córdoba","da":"Córdoba","fi":"Córdoba","hr":"Córdoba","hu":"Córdoba"},
+"country":"AR",
+"timezone":"America/Argentina/Cordoba",
+"population":2106734,
+"names":{"local":"Córdoba"},
+"aliases":[],
+"center":[-64.34706,-31.31847],
+"operators":[
+{"id":"trenes-argentinos","name":"Trenes Argentinos"}
+],
+"lines":[
+{"id":"ts","ref":"TS","names":{"local":"Tren de las Sierras"},"mode":"commuter","status":"open","color":"#37bbed","style":"solid","operatorId":"trenes-argentinos","openingHours":"Mo-Fr 08:00-18:30","sourceIds":["osm:r5371511","osm:r5371512","osm:r13578656"]}
+],
+"stations":[
+{"id":"r-n7444010691","names":{"local":"Córdoba"},"altNames":[],"coord":[-64.174655,-31.420816],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n7444010691"]},
+{"id":"r-n9000020303","names":{"local":"Hospital Neonatal"},"altNames":[],"coord":[-64.211222,-31.369285],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n9000020303"]},
+{"id":"r-n9000020304","names":{"local":"Rodríguez del Busto"},"altNames":[],"coord":[-64.22077,-31.363832],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n9000020304"]},
+{"id":"r-n9000020307","names":{"local":"La Tablada"},"altNames":[],"coord":[-64.237781,-31.351999],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n9000020307"]},
+{"id":"r-n9000020308","names":{"local":"Argüello"},"altNames":[],"coord":[-64.257073,-31.339464],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n9000020308"]},
+{"id":"r-n9000020309","names":{"local":"Tristán Narvaja"},"altNames":[],"coord":[-64.289427,-31.336142],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n9000020309"]},
+{"id":"r-n9000020310","names":{"local":"Dumesnil"},"altNames":[],"coord":[-64.332095,-31.327027],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n9000020310"]},
+{"id":"r-n6516964121","names":{"local":"La Calera"},"altNames":[],"coord":[-64.338336,-31.343294],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n6516964121","coord":[-64.337818,-31.343031]},{"id":"r-n6516964135","ref":"2","coord":[-64.338855,-31.343556]}],"interchangeSec":179,"interchangeBasis":"estimated","sourceIds":["osm:n6516964121","osm:n6516964135"]},
+{"id":"r-n9000020313","names":{"local":"Casa Bamba"},"altNames":[],"coord":[-64.403484,-31.346968],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n9000020313"]},
+{"id":"r-n9000020315","names":{"local":"Cassaffousth"},"altNames":[],"coord":[-64.441885,-31.373247],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n9000020315"]},
+{"id":"r-n9000020316","names":{"local":"San Roque"},"altNames":[],"coord":[-64.46056,-31.345391],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n9000020316"]},
+{"id":"r-n9000022517","names":{"local":"Bialet Massé"},"altNames":[],"coord":[-64.462681,-31.30822],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n9000022517"]},
+{"id":"r-n9000022518","names":{"local":"Santa María"},"altNames":[],"coord":[-64.462673,-31.278266],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n9000022518"]},
+{"id":"r-n6534396625","names":{"local":"Cosquín"},"altNames":[],"coord":[-64.467803,-31.243427],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n6534396625"]},
+{"id":"r-n9000022522","names":{"local":"Casa Grande"},"altNames":[],"coord":[-64.472558,-31.153321],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n9000022522"]},
+{"id":"r-n11598349483","names":{"local":"Unnamed stop"},"altNames":[],"coord":[-64.485654,-31.115568],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n11598349483"]},
+{"id":"r-n9000022519","names":{"local":"Alta Córdoba"},"altNames":[],"coord":[-64.181362,-31.397742],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n9000022519"]}
+],
+"services":[
+{"id":"ts.1","lineId":"ts","stations":"0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15","status":"open","headsign":"Valle Hermoso","platforms":["","","","","","","","2","","","","","","","",""],"sourceIds":["osm:r5371511"]},
+{"id":"ts.2","lineId":"ts","stations":"15,14,13,12,11,10,9,8,7,6,5,4,3,2,1,0","status":"open","headsign":"Córdoba","sourceIds":["osm:r5371512"]},
+{"id":"ts.3","lineId":"ts","stations":"15,14,13,12,11,10,9,8,7,6,5,4,3,2,1,16","status":"open","headsign":"Alta Córdoba","sourceIds":["osm:r13578656"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"ts":"0,1,466,8513,0;1,2,129,1099,0;2,3,174,2083,0;3,4,184,2303,0;4,5,231,3328,0;5,6,351,5980,0;6,7,171,2007,0;7,8,622,11936,0;8,9,389,6809,0;9,10,264,4069,0;10,11,289,4605,0;11,12,243,3600,0;12,13,264,4050,0;13,14,572,10831,0;14,15,326,5427,0;15,14,326,5427,0;14,13,572,10831,0;13,12,264,4050,0;12,11,243,3600,0;11,10,289,4605,0;10,9,264,4069,0;9,8,389,6809,0;8,7,622,11936,0;7,6,171,2007,0;6,5,351,5980,0;5,4,231,3328,0;4,3,184,2303,0;3,2,174,2083,0;2,1,129,1099,0;1,0,466,8513,0;1,16,315,5175,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"partial","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":false,"text":"1 stop(s) have no name in the source"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","17 of 17 stations have no step-free access information."],"updated":"2026-12-25"}
+}

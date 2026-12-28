@@ -1,0 +1,39 @@
+{
+"schemaVersion":2,
+"id":"sodertalje",
+"city":{"local":"Södertälje","sv":"Södertälje","nl":"Södertälje","ru":"Сёдертелье","uk":"Седертельє","en":"Södertälje","he":"סדרחלייה","cs":"Södertälje","da":"Södertälje","de":"Södertälje","es":"Södertälje","fi":"Södertälje","fr":"Södertälje","hr":"Södertälje","hu":"Södertälje","it":"Södertälje","nb":"Södertälje","pl":"Södertälje","pt":"Södertälje","ro":"Södertälje","sk":"Södertälje","ar":"سودرتاليا","bg":"Сьодертеле","el":"Σαντερτέλγε","fa":"سودتلیا","ja":"セーデルテリエ","kk":"Сёдертелье","ko":"쇠데르텔리에","sr":"Седертеље","tr":"Södertälje","zh":"南泰利耶"},
+"country":"SE",
+"timezone":"Europe/Stockholm",
+"population":70777,
+"names":{"local":"Södertälje"},
+"aliases":[],
+"center":[17.53653,59.12063],
+"operators":[
+{"id":"sl","name":"SL"}
+],
+"lines":[
+{"id":"48","ref":"48","names":{"local":"Pendeltåg 48"},"mode":"commuter","status":"open","color":"#f166a7","style":"solid","operatorId":"sl","headwaySec":3600,"headwayBasis":"published","sourceIds":["osm:r241414"]}
+],
+"stations":[
+{"id":"r-n2510987008","names":{"local":"Gnesta"},"altNames":[],"coord":[17.312508,59.048467],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[],"interchangeSec":130,"interchangeBasis":"estimated","sourceIds":["osm:n2510987008"]},
+{"id":"r-n2510987009","names":{"local":"Mölnbo"},"altNames":[],"coord":[17.419057,59.047562],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n2510987009","ref":"1","coord":[17.419077,59.047533]},{"id":"r-n433498","ref":"2","coord":[17.419037,59.04759]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n2510987009","osm:n433498"]},
+{"id":"r-n1552277327","names":{"local":"Järna"},"altNames":[],"coord":[17.568055,59.093729],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"r-n1552277327","coord":[17.56799,59.093614],"wheelchair":"yes"},{"id":"r-n38336499","coord":[17.56812,59.093844],"wheelchair":"yes"}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n1552277327","osm:n38336499"]},
+{"id":"r-n2517299166","names":{"local":"Södertälje syd"},"altNames":["Södertälje syd undre"],"coord":[17.645572,59.163502],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"r-n2517299166","coord":[17.645602,59.163488],"wheelchair":"yes"},{"id":"r-n519343282","coord":[17.645541,59.163516],"wheelchair":"yes"}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n2517299166","osm:n519343282"]},
+{"id":"r-n2083101253","names":{"local":"Södertälje hamn"},"altNames":[],"coord":[17.646765,59.178623],"status":"open","wheelchair":"yes","accessibilitySource":"osm","entrances":[],"platforms":[{"id":"r-n2083101253","ref":"3","coord":[17.646767,59.178575],"wheelchair":"yes"},{"id":"r-n2083101260","coord":[17.646763,59.17867]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n2083101253","osm:n2083101260"]},
+{"id":"r-n1019727410","names":{"local":"Södertälje centrum"},"altNames":[],"coord":[17.627226,59.191868],"status":"open","wheelchair":"unknown","entrances":[],"platforms":[{"id":"r-n1019727410","coord":[17.627138,59.191838]},{"id":"r-n1019727419","coord":[17.627314,59.191897]}],"interchangeSec":120,"interchangeBasis":"estimated","sourceIds":["osm:n1019727410","osm:n1019727419"]}
+],
+"services":[
+{"id":"48.1","lineId":"48","stations":"0,1,2,3,4,5","status":"open","headsign":"Södertälje centrum","platforms":["","2","","","3",""],"sourceIds":["osm:r3304344"]},
+{"id":"48.2","lineId":"48","stations":"5,4,3,2,1,0","status":"open","headsign":"Gnesta","platforms":["","","","","1",""],"sourceIds":["osm:r3304345"]}
+],
+"segments":{"codes":[["estimated"]],"lines":{
+"48":"0,1,383,6670,0;1,2,562,10620,0;2,3,503,9328,0;3,4,166,1911,0;4,5,167,1930,0;5,4,167,1930,0;4,3,166,1911,0;3,2,503,9328,0;2,1,562,10620,0;1,0,383,6670,0"
+}},
+"transfers":[],
+"sources":[
+{"id":"osm","title":"OpenStreetMap contributors","url":"https://www.openstreetmap.org/copyright","license":"ODbL-1.0","retrieved":"2026-12-25"},
+{"id":"geonames","title":"GeoNames (city position, population and time zone)","url":"https://www.geonames.org","license":"CC-BY-4.0","retrieved":"2026-12-25"},
+{"id":"wikidata","title":"Wikidata (city names)","url":"https://www.wikidata.org","license":"CC0-1.0","retrieved":"2026-12-25"}
+],
+"coverage":{"status":"checked","checks":[{"id":"routes","ok":true,"text":"Every imported route has its stops in travel order"},{"id":"names","ok":true,"text":"Every stop has a name"},{"id":"track","ok":true,"text":"Every section follows mapped track"}],"gaps":["All running times are estimated from track length; no official timetable feed is connected yet.","3 of 6 stations have no step-free access information."],"updated":"2026-12-25"}
+}
